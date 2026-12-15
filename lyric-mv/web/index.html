@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lyric MV · 制作预览</title>
+<style>
+:root{color-scheme:dark;--base:#141518;--raised:#1e2024;--line:#32343a;--quiet:#a1a5ad;--accent:#ffad69;--ink:#f2f2f3;--mono:'SFMono-Regular',Consolas,monospace;font:14px/1.5 system-ui,"Microsoft YaHei",sans-serif;background:var(--base);color:var(--ink)}
+*{box-sizing:border-box}
+body,h1,p{margin:0}
+button,select{cursor:pointer;color:inherit;font:inherit;border:none;background:transparent;border-radius:6px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0}
+button:hover:not(:disabled),select:hover{background:#ffffff10;color:white}
+button:disabled{opacity:.37;cursor:default}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+[hidden]{display:none!important}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header,.brand,.meta,.group,nav,.side-footer,.timing{display:flex;align-items:center}
+header{height:58px;gap:20px;padding:0 clamp(16px,2vw,44px);background:#1a1b1f;border-bottom:1px solid var(--line)}
+.brand{font-size:17px;letter-spacing:-.35px;white-space:nowrap;gap:10px;font-weight:650}
+.brand svg{width:29px;height:29px;stroke:none;fill:var(--accent)}
+h1{font-size:15px;font-weight:520;border-left:1px solid #414349;padding-left:20px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.meta{margin-left:auto;gap:16px;color:var(--quiet);font:12px var(--mono);white-space:nowrap}
+#keys{font:13px system-ui,sans-serif;color:#d3d5da;white-space:nowrap;padding:7px 9px}
+main{max-width:2600px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) clamp(288px,23vw,405px);grid-template-rows:minmax(306px,1fr) auto;gap:15px;height:calc(100dvh - 58px);padding:18px clamp(16px,2vw,44px)}
+#screen,aside,#deck{border:1px solid var(--line);border-radius:9px;overflow:hidden;min-width:0}
+#screen{position:relative;background:#090a0d;display:grid;place-items:center;min-height:0}
+#view{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:pointer}
+#notice{position:absolute;max-width:85%;padding:10px 14px;border-radius:5px;background:#19191de8;color:#ffc084;overflow-wrap:anywhere;pointer-events:none;bottom:9%}
+aside{display:flex;flex-direction:column;background:var(--raised);min-height:0}
+nav{height:54px;border-bottom:1px solid var(--line);padding:0 15px;gap:22px;flex-shrink:0}
+nav button{font-size:14px;position:relative;height:100%;font-weight:550;color:var(--quiet)}
+nav button[aria-pressed=true]{color:var(--ink)}
+nav button[aria-pressed=true]::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--accent)}
+nav small,.timing b{font:12px var(--mono);color:var(--quiet)}
+#list{min-height:0;overflow:auto;scrollbar-color:#43454a transparent;scrollbar-width:thin;padding:8px;flex:1}
+.row{display:grid;grid-template-columns:30px 1fr;align-items:start;width:100%;padding:15px 12px;text-align:left;gap:5px 7px;overflow-wrap:anywhere;margin-bottom:3px;position:relative;border:1px solid transparent}
+.row .number{font:12px/22px var(--mono);color:var(--quiet);grid-row:1/3}
+.row .headline{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px;font-weight:570}
+.row .duration,.row .stamp{font:12px var(--mono);color:var(--quiet)}
+.row .intent{font-size:13px;line-height:1.7;color:#bec1c8}
+.row.active{background:#372d27;border-color:#584234}
+.row.active .number,.row.active .headline,.row.active .stamp{color:var(--accent)}
+.row.active .intent{color:#efded1}
+.row.lyric{grid-template-columns:68px 1fr;padding:13px 10px;align-items:baseline}
+.lineText,#current{white-space:pre-line;min-width:0}
+.row.lyric:disabled{opacity:.65}
+.row.lyric.active{opacity:1}
+.side-footer{border-top:1px solid var(--line);padding:14px 18px;font-size:13px;color:#dedfe3;gap:12px;min-height:56px}
+.side-footer svg{color:var(--accent);width:17px}
+#current{max-height:4.5em;overflow:auto;overflow-wrap:anywhere}
+.timing{gap:5px;padding:10px;border-top:1px solid var(--line);flex-wrap:wrap}
+.timing button{padding:8px;font-size:13px}
+#mark{flex:1;background:var(--accent);color:#281a0e}
+#dl{color:var(--accent)}
+#tip{font-size:12px;color:#b8bac1;width:100%;padding:3px}
+#deck{grid-column:1/-1;background:var(--raised)}
+#control{padding:10px 17px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.group{gap:4px}
+.right{justify-self:end}
+#control button{width:36px;height:36px;border-radius:50%;color:#dbdde0}
+#control button:hover{color:var(--accent)}
+#control button[aria-pressed=true]{color:var(--accent)}
+#control #play{background:var(--accent);color:#1f1c19;width:40px;height:40px;margin:0 9px}
+#play svg{fill:currentColor;stroke:none}
+#control #play:hover{filter:brightness(1.1)}
+.timecode{font:13px var(--mono);color:var(--quiet);white-space:nowrap;display:flex;align-items:baseline;gap:9px}
+#time{color:var(--accent);font-size:18px}
+#speed{font:13px var(--mono);padding:6px 3px}
+option{background:#22252a}
+.track{height:100px;position:relative;margin:0 19px 12px}
+.track canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#seek{cursor:crosshair}
+dialog{border-radius:11px;background:#222429;border:1px solid #3f4249;width:min(410px,93vw);padding:24px}
+dialog::backdrop{background:#050607b8}
+dialog div{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-weight:600;font-size:16px}
+dialog button{width:30px;height:30px}
+dialog p{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:8px 0;color:#d4d5dd;border-top:1px solid var(--line)}
+kbd{font:13px/1.5 var(--mono);color:var(--accent)}
+@media(max-height:780px){header{height:50px}main{height:calc(100dvh - 50px);padding:12px 18px;gap:12px}.track{height:80px}#control{padding:7px 14px}}
+@media(max-width:950px){main{display:flex;flex-direction:column;height:auto;gap:12px;padding:12px}#screen{aspect-ratio:16/9}#deck{order:1}aside{order:2;max-height:60dvh}#list{min-height:136px}.row{padding:12px}.meta{gap:8px}header{padding:0 12px;gap:12px}h1{padding-left:12px}.track{height:86px}}
+@media(max-width:740px){#spec,#keys span,.brand span{display:none}#control{grid-template-columns:1fr auto;gap:4px;padding:7px 10px 2px}.transport{grid-row:2;grid-column:1/-1;justify-self:center;gap:9px}.timecode{font-size:11px;gap:4px}#time{font-size:14px}#control .right button{width:27px;height:33px}.right{gap:2px}#speed{font-size:12px;max-width:60px}.track{margin:0 10px 7px}#tempo{font-size:11px}main{padding:8px;gap:8px}#notice{font-size:12px;padding:6px 8px}}
+@media(max-width:380px){#tempo,#total,.sep{display:none}}
+:fullscreen header,:fullscreen aside{display:none}
+:fullscreen main{padding:0;display:grid;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;height:100dvh;gap:0;max-width:none}
+:fullscreen #screen,:fullscreen #deck{border:0;border-radius:0;aspect-ratio:auto}
+:fullscreen #screen{background:black}
+:fullscreen .track{height:65px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1 6h5v20H1zm8-4h5v28H9zm8 1 15 13-15 13z"/></svg><span>Lyric MV</span></div>
+  <h1 id="title">制作预览</h1>
+  <div class="meta"><span id="tempo"></span><span id="spec"></span><button id="keys" title="快捷键" aria-label="快捷键"><svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="2"/><path d="M5 9h.4m4 0h.4m4 0h.4m4 0h.4M5 12h.4m4 0h.4m4 0h.4m4 0h.4M7 15h10"/></svg><span>快捷键</span></button></div>
+</header>
+<main>
+  <section id="screen" aria-label="画面预览">
+    <canvas id="view" width="1280" height="720"></canvas>
+    <div id="notice" role="status">正在载入分镜…</div>
+  </section>
+  <aside>
+    <nav><button id="shots" aria-pressed="true">分镜<small id="count"></small></button><button id="lyrics" aria-pressed="false">歌词</button><button id="align" aria-pressed="false" hidden>打轴</button></nav>
+    <div id="list"></div>
+    <div class="side-footer" id="live"><svg viewBox="0 0 24 24"><path d="M8 17V5l12-2v12M8 9l12-2"/><ellipse cx="5" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg><span id="current"></span></div>
+    <div class="timing" id="timing" hidden><div id="tip"></div><button id="mark">标记当前行</button><button id="undo">撤销</button><button id="dl">下载 LRC</button></div>
+  </aside>
+  <section id="deck" aria-label="播放与定位">
+    <div id="control">
+      <div class="timecode"><span id="time">00:00.000</span><span class="sep">/</span><span id="total">--:--.---</span></div>
+      <div class="group transport"><button id="prev"></button><button id="back"></button><button id="play"></button><button id="forward"></button><button id="next"></button></div>
+      <div class="group right">
+        <select id="speed" aria-label="播放速度"><option value=".5">0.5×</option><option value=".75">0.75×</option><option selected value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select>
+        <button id="mute"></button><button id="cc"></button><button id="full"></button>
+      </div>
+    </div>
+    <div class="track"><canvas id="wave"></canvas><canvas id="seek" role="slider" tabindex="0" aria-label="播放位置" aria-valuemin="0"></canvas></div>
+  </section>
+</main>
+<audio id="audio" src="/audio.wav" preload="auto" hidden></audio>
+<dialog id="help">
+  <div>快捷键<button id="close" aria-label="关闭">✕</button></div>
+  <p>播放或暂停<kbd>Space</kbd></p><p>上一帧或下一帧<kbd>,　.</kbd></p>
+  <p>前后 1 秒<kbd>←　→</kbd></p><p>前后 5 秒<kbd>Shift + ← / →</kbd></p>
+  <p>跳至首尾<kbd>Home / End</kbd></p><p>显隐字幕 · 静音 · 全屏<kbd>C　M　F</kbd></p>
+  <p id="timingKeys">打轴 · 撤销<kbd>Enter　Ctrl + Z</kbd></p>
+  <p>波形显示归一化 RMS，竖线为切点，菱形为动作落点。</p>
+  <p>打开快捷键<kbd>?</kbd></p>
+</dialog>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<script type="module" src="/web/player.mjs"></script>
+</body>
+</html>
+

@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "lead",
+      "op": "import",
+      "source": "moon/source/assets/iris-e7a8e662e9c80a93.png",
+      "origin": {
+        "source": "《借一盏月光》示范工程 iris-e7a8e662e9c80a93.png",
+        "method": "内置 ImageGen 生成的原创教学图",
+        "rights": "随工程提供的教学素材，限本地学习与演示。",
+        "reusable": false
+      }
+    },
+    {
+      "id": "reference",
+      "op": "import",
+      "source": "moon/source/assets/model-8a3a56b8b8f51402.png",
+      "origin": {
+        "source": "《借一盏月光》示范工程 model-8a3a56b8b8f51402.png",
+        "method": "内置 ImageGen 生成的原创教学图",
+        "rights": "随工程提供的教学素材，限本地学习与演示。",
+        "reusable": false
+      }
+    },
+    {
+      "id": "study",
+      "op": "image",
+      "from": "lead",
+      "resize": [
+        960,
+        540
+      ],
+      "fit": "contain"
+    },
+    {
+      "id": "pair",
+      "op": "atlas",
+      "from": [
+        "lead",
+        "reference"
+      ],
+      "cell": [
+        640,
+        360
+      ],
+      "columns": 2
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "pointOfView": "先听见钟表匠的听觉，最后看到她让夜晚重启的原因。",
+  "motif": "同心圆从齿轮、耳坠、翅膀上的月斑走到真月。",
+  "material": "手绘树脂蓝、青金、铜与欧泊。反射里保留室内的冷天光和琥珀主灯。",
+  "arc": [
+    "发条收紧",
+    "觉察",
+    "离巢",
+    "目送",
+    "归还"
+  ],
+  "light": "工作台左下的主光逐渐远去，成为山谷高处的月。亮处尽量只保留一个。",
+  "sound": "三连细分像钟摆，八小节完成一次呼吸。擒纵和弦振随光移近再远去。",
+  "delivery": "16 秒技术与艺术验证，不含商用音乐、演唱或外部授权角色。",
+  "references": [
+    {
+      "file": "@model",
+      "observation": "角色固定识别物与衣领比例，完整人物仅作为设定。"
+    },
+    {
+      "file": "@valley",
+      "observation": "收束处 16:9 城市负空间，月和倒影另做。"
+    }
+  ],
+  "assets": [
+    {
+      "id": "expressions",
+      "type": "actor",
+      "performance": true,
+      "route": "五张原画分区换姿和受光叠加"
+    },
+    {
+      "id": "moth",
+      "type": "actor",
+      "spatial": true,
+      "performance": true,
+      "articulated": true,
+      "route": "独立三维几何、双侧前后翅铰链和滞后"
+    },
+    {
+      "id": "valley",
+      "type": "background",
+      "route": "独立 AI 场景原画与分层水面反射"
+    },
+    {"id": "dial", "type": "prop", "spatial": true, "route": "立体齿轮、刻度与擒纵，光线穿过景深前的空间"},
+    {"id": "escapement", "type": "sound"},
+    {"id": "silk", "type": "sound"},
+    {"id": "halo", "type": "sound"},
+    {"id": "wind", "type": "sound"}
+  ],
+  "risks": [
+    "睫毛细纹与画面抖动",
+    "高光溢出",
+    "飞蛾出入画路径",
+    "水面反射强度"
+  ]
+}

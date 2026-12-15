@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.mp4
+.env
+.env.*
+/lyric-mv/projects/
+/lyric-mv/library/
+/lyric-mv/showcase/
+/lyric-mv/docs/audit/
+/lyric-mv/packaging/pack-*/
+.DS_Store
+Thumbs.db
+.pack/

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "iris",
+    "method": "OpenAI image_gen (built-in)",
+    "prompt": "Use case: illustration-story. A film production keyframe for an original, lyrical, finely drawn 2D animated short about a nocturnal clockmaker giving a small mechanical moth its light. Make one single full bleed 16:9 widescreen film frame, 3840 x 2160, no bars, no letters or text anywhere. Intimate close-up. On the RIGHT 62% of frame a beautiful, very specific 27-year-old East Asian adult woman, the clockmaker, in clean left-facing near-profile, chin slightly down, her ONE visible elegant open almond-shaped eye in sharp focus just right of center, deep sea green iris, glancing down and LEFT at a tiny source of golden light out of frame. Keep the entire visible eye and a margin of the skin around the eyelids clear of stray bangs for the animators. The far eye is hidden by the bridge of her nose. Thoughtful tenderness, small calm closed lips. Natural, sculpturally coherent jaw, bridge and ear anatomy. Her ink black bobbed hair with Prussian blue reflections is swept back in a small low knot, wispy ends. One long fine brass needle hairpin with a small brass four-pointed star and a slim golden crescent drop earring on her visible ear. Deep petrol high collared work jacket with a narrow edge of muted brass at bottom right. Light: peach reflected glow grazing nose, lips, cheek and lashes from lower left, narrow cool moonlit rim on hair, gorgeous cool side shadows. On the left 38% leave quiet, spacious, mostly dark desaturated ultramarine workshop air with a soft defocused midnight window, a few architectural blurs in dusty blue and a restrained bokeh light. No moth or clock in this exposure; these will be animated separately. Elevated animated feature art direction, graceful calligraphic line weights, precise crisp hand-inked drawing, intentional graphic shapes of shadow with delicate, brushy gouache pigment, porcelain lit skin with quiet natural blush, layered depth and a beautiful silhouette. Slight handmade printed texture. Restrained color harmony, no cyberpunk, no stereotypical glossy doll eyes, no garish bloom or glitter effects, no 3D plastic, no photorealism, no hands, no logo or writing.",
+    "inputs": []
+  },
+  {
+    "id": "rest",
+    "method": "OpenAI image_gen (built-in)",
+    "prompt": "Precise animation keyframe edit of the provided original artwork. Change only both eyelids, closing both eyes completely, mid blink. This is an exact adjacent animation cel with her eyelashes describing elegant closed arcs meeting the lower lids, her gaze resting. Keep the identical exact camera framing, pixel position and angle of face, eyebrow position, skin tones, mouth, hair, brass crescent earring, jacket, pin, background window, brushwork, grain and fine detail as the supplied image. Do not alter the size or position of the head at all. One full bleed 16:9 frame without text, no collage.",
+    "inputs": [
+      "iris"
+    ]
+  },
+  {
+    "id": "opening",
+    "method": "OpenAI image_gen (built-in)",
+    "prompt": "Use case: identity-preserve. Draw one inbetween animation cel between Image 1 (closed eyes) and Image 2 (eyes down) of my original character. Exactly one landscape image. Edit Image 1 only inside the eye areas. The upper eyelid is barely lifted off the lower lid, just ONE QUARTER open, showing a very thin slit of dark iris visible below the lashes; the eyelashes should sit midway between Image 1 and Image 2. The far eye barely cracks open as well. The eye direction is still down-left. Keep brow in its original position. Maintain the exact pixel location, size, hue, scale, framing, focus, grain and details of the two input frames. Lips closed, nose, hair, pin, room and earring unchanged, no new objects, no text, full bleed 16:9 single animation frame.",
+    "inputs": [
+      "rest",
+      "iris"
+    ]
+  },
+  {
+    "id": "mid",
+    "method": "OpenAI image_gen (built-in)",
+    "prompt": "Use case: identity-preserve. One precisely timed exposure in a traditional hand-drawn animation, a single intermediate pose between the two supplied movie frames. The same woman's beautiful eyes are now gazing exactly horizontally LEFT, not downward nor up, eyelid and eyebrow lifted HALF the distance between frame one and frame two. Split the difference in lid positions and eye positions to make a graceful intermediate pose. Irises dark teal and tiny golden catchlights. No other changes. Preserve the exact framing and placement, the position and tilt of her facial silhouette, hair strands, moon earring, lips, collar, line art, cool blue window, background, lighting and grain. Make absolutely no head movement and no background changes. Output exactly one 16:9 full bleed frame, no text anywhere.",
+    "inputs": [
+      "iris",
+      "awake"
+    ]
+  },
+  {
+    "id": "awake",
+    "method": "OpenAI image_gen (built-in)",
+    "prompt": "Use case: identity-preserve, precision cel animation edit. Image 1 is my original keyframe, edit only both eyes in this same frame. Her gaze in this exposure has followed the little light up, so open the top eyelids a little more and have her irises look up and LEFT in luminous, hopeful wonder. Both eyes look toward the exact same point on the upper left, with a tiny point of reflected amber in her nearer eye. Character acting is small, with absolutely NO movement in the position, tilt, crop, or angle of her head. Keep eyebrows, lips, garment, hair, earrings, window, lighting, hand-made gouache grain, scale, background, and 16:9 framing EXACTLY identical to the image. No other changes. No moth; no new objects or text.",
+    "inputs": [
+      "iris"
+    ]
+  },
+  {
+    "id": "model",
+    "method": "OpenAI image_gen (built-in)",
+    "prompt": "Use case: stylized-concept. Production reference design sheet for the original illustrated character shown in the two reference close-ups. Preserve her identity exactly. Adult East Asian chronometer repairer aged 27, watchful sea-green eyes, strong elegant eyebrows, black hair with Prussian blue highlights swept away in a short low knot with the same single golden four point star pin, a crescent brass drop earring, deep petrol high collar with brass edge. Show a single wide 16:9 layout with 3 separate drawings on a quiet pale warm gray paper studio background. Left, one head-to-toe view of her in her midnight teal fitted wrap work jacket, dark blue loose full-length pleated trousers, practical low dark boots and a brown fine tooled leather tool belt. One small folded brass tool on her belt. Natural posture with hands resting at her sides. Middle, a large front-view portrait from the upper chest. Right, a large near-profile matching the supplied reference, looking down at her work. Consistency of hair style and pin, face shape, age, coloring, and collar construction is paramount. Careful restrained animated feature aesthetic, hand inked and painted with subtle gouache textures and fine controlled edges, natural human anatomy and hands. No writing, no symbols, no watermark, no frame borders, no decorative panels.",
+    "inputs": [
+      "iris",
+      "awake"
+    ]
+  },
+  {
+    "id": "valley",
+    "method": "OpenAI image_gen (built-in)",
+    "prompt": "Use case: illustration-story. Create a NEW, separate wide background painting for the final shot of this original animated short. The attached image is only for color / painterly style continuity. Turn the camera completely around and step OUTSIDE to see the city beyond the window. A deep, spectacular painterly nightscape of a steep historic East Asian riverside clockmaking town with midnight Prussian blue clay tile roofs, tiny antique brass copper astronomical observatory domes, a single arched bridge over a winding river, warm small amber lights far beneath, sweeping layers of blue mountains and indigo cloud wisps, in a poetic fantasy illustrated feature animation. Bird's eye perspective from a high rooftop. Keep rooftops and domes to lower 40 percent and the extreme sides. An open quiet deep inky blue nighttime sky fills the top 58 percent, deep cobalt to dusty teal air haze above the mountain silhouettes. Aim the curving gold-flecked river at the central vanishing point. Exquisite graphic detail with clear value grouping, filmic depth and scale; subtle hand-printed gouache texture, sharp charcoal ink contour accents, exceptionally restrained, lunar and contemplative. Wide 16:9, 3840 x 2160 frame, full bleed, not split. NO MOON or sun in this plate — a luminous moon will be animated separately in the open sky in post. No people, NO foreground characters, no insect, no interior, no window, no lettering, no border, no modern skyscrapers, no neon.",
+    "inputs": [
+      "iris"
+    ]
+  }
+]

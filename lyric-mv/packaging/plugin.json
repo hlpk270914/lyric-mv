@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lyric-mv",
+  "version": "2.0.1",
+  "description": "在桌面项目中编排原创音乐影像，设计人物和分镜，管理美术及声音素材，合成二维与三维动画，审看实片并交付可编辑工程。",
+  "author": {
+    "name": "Lyric MV"
+  },
+  "keywords": [
+    "music",
+    "animation",
+    "storyboarding",
+    "motion design"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Lyric MV",
+        "shortDescription": "按歌曲创作原创动画、审看实片并交付工程",
+        "longDescription": "以音乐和创作意图为起点，规划故事与美术，组合原画、姿势序列、三维模型和音效，渲染带声样片与成片并记录返修。需要本地 Windows x64、Node.js、Python、Chrome 或 Edge 以及 WebGL2。首次安装需联网。图像生成与视频理解使用宿主实际具备的能力。",
+        "developerName": "Lyric MV",
+        "defaultPrompt": [
+          "为这首歌策划并制作原创动画 MV，先检查人物与最难的动作。",
+          "帮我用带声样片核对镜头运动和节拍，定位并修复问题。"
+        ]
+      }
+    }
+  }
+}

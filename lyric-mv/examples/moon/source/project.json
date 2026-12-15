@@ -1,0 +1,334 @@
+{
+  "format": 2,
+  "title": "借一盏月光",
+  "style": "custom",
+  "fps": 30,
+  "seed": 153201632,
+  "audio": "in/source.wav",
+  "lyrics": null,
+  "offset": 0,
+  "maxHold": 7,
+  "keywords": {},
+  "cast": {
+    "keeper": {
+      "sheet": "@model",
+      "design": "成年钟表匠，墨蓝低髻、四芒星簪、纤长的黄铜新月耳坠、湖绿虹膜、深青立领。五种眼神均取自同一次定妆的独立原画。"
+    }
+  },
+  "brief": "钟表匠把最后一枚上紧的发条交给飞蛾。画面从掌心尺寸的夜空驶向整座城。青黑珐琅属于夜，琥珀光只跟随借出的能量。",
+  "beatMap": {
+    "source": "examples/moon/score.py 原创乐谱，每小节 2 秒，六个八分音符，标出正拍及细分",
+    "seconds": [
+      0,
+      0.3333333333333333,
+      0.6666666666666666,
+      1,
+      1.3333333333333333,
+      1.6666666666666667,
+      2,
+      2.3333333333333335,
+      2.6666666666666665,
+      3,
+      3.3333333333333335,
+      3.6666666666666665,
+      4,
+      4.333333333333333,
+      4.666666666666667,
+      5,
+      5.333333333333333,
+      5.666666666666667,
+      6,
+      6.333333333333333,
+      6.666666666666667,
+      7,
+      7.333333333333333,
+      7.666666666666667,
+      8,
+      8.333333333333334,
+      8.666666666666666,
+      9,
+      9.333333333333334,
+      9.666666666666666,
+      10,
+      10.333333333333334,
+      10.666666666666666,
+      11,
+      11.333333333333334,
+      11.666666666666666,
+      12,
+      12.333333333333334,
+      12.666666666666666,
+      13,
+      13.333333333333334,
+      13.666666666666666,
+      14,
+      14.333333333333334,
+      14.666666666666666,
+      15,
+      15.333333333333334,
+      15.666666666666666
+    ]
+  },
+  "mix": {
+    "music": {
+      "db": -1.6,
+      "fadeOut": 0.4,
+      "duck": [
+        {
+          "at": 7.8,
+          "seconds": 0.65,
+          "ramp": 0.13,
+          "db": -1.5
+        },
+        {
+          "at": 13.76,
+          "seconds": 0.79,
+          "ramp": 0.15,
+          "db": -1.8
+        }
+      ]
+    },
+    "tracks": [
+      {
+        "file": "@escapement",
+        "at": 0,
+        "db": -8,
+        "pan": 0.12,
+        "fadeOut": 0.16
+      },
+      {
+        "file": "@silk",
+        "at": 7.78,
+        "db": -15.5,
+        "pan": -0.16,
+        "fadeOut": 0.19
+      },
+      {
+        "file": "@silk",
+        "at": 10,
+        "db": -20,
+        "pan": -0.34,
+        "fadeOut": 0.32
+      },
+      {
+        "file": "@halo",
+        "at": 13.997,
+        "db": -8,
+        "seconds": 2,
+        "fadeOut": 0.58
+      },
+      {
+        "file": "@wind",
+        "at": 0,
+        "db": -23,
+        "fadeIn": 0.38,
+        "fadeOut": 1.1
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": "Spring",
+      "at": 0,
+      "hit": 2,
+      "style": "custom",
+      "script": "moon.mjs",
+      "three": true,
+      "view": "macro",
+      "intent": "沿锯齿进到微缩星盘，最后一次擒纵把铜光送进飞蛾的胸腔。",
+      "action": "击发、回落、第一次试探性开翼。",
+      "cameraNote": "掠过前景指针，浅焦从刻度移到背部。",
+      "cutReason": "以胸腔暖色接面颊的光。",
+      "enter": "cut",
+      "draft": false,
+      "hitSource": "原创乐谱与 score.py 合成起音",
+      "post": {
+        "glow": 0.023
+      },
+      "needs": [
+        "dial",
+        "moth"
+      ]
+    },
+    {
+      "id": "Awake",
+      "at": 4,
+      "hit": 4.333333333333333,
+      "style": "custom",
+      "script": "moon.mjs",
+      "three": true,
+      "view": "portrait",
+      "intent": "闭眼听完发条最后一跳，再向下看。",
+      "cast": "keeper",
+      "draft": false,
+      "enter": "cut",
+      "motionRegion": [
+        0.362,
+        0.251,
+        0.21,
+        0.258
+      ],
+      "performance": "acting",
+      "action": "先听见擒纵，再睁眼看向手边的光",
+      "cutReason": "机芯亮点在面颊上回响",
+      "cameraNote": "90 mm 人像感，机位不动，眼睛清晰。面部借到第一层暖光。",
+      "hitSource": "score.py 的旋律与独立逐格曝光表",
+      "layers": [
+        {
+          "id": "portrait",
+          "file": "@iris"
+        },
+        {
+          "id": "gaze",
+          "atlas": "@expressions",
+          "width": 461.6267942583732,
+          "x": 901.4354066985646,
+          "y": 407.36842105263156,
+          "feather": 0.115,
+          "exposures": [
+            [
+              0,
+              0
+            ],
+            [
+              0.23,
+              1
+            ],
+            [
+              0.3333333333333333,
+              2
+            ],
+            [
+              1.25,
+              1
+            ],
+            [
+              1.28334,
+              0
+            ],
+            [
+              1.35,
+              1
+            ],
+            [
+              1.42,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Flight",
+      "at": 6,
+      "hit": 8,
+      "style": "custom",
+      "script": "moon.mjs",
+      "three": true,
+      "view": "takeoff",
+      "intent": "从眼底的星点回到真身。两对翼片先后解锁，掠过月轮。",
+      "action": "蓄力、展翼、离座和升空。",
+      "cameraNote": "从上方环绕，抬机跟起飞，保持飞行方向。",
+      "cutReason": "体量增大后切至人脸，飞蛾仍在同向运动。",
+      "enter": "cut",
+      "draft": false,
+      "hitSource": "原创乐谱与 score.py 合成起音",
+      "post": {
+        "glow": 0.023
+      },
+      "needs": [
+        "dial",
+        "moth"
+      ]
+    },
+    {
+      "id": "Follow",
+      "at": 10,
+      "hit": 10.666666666666666,
+      "style": "custom",
+      "script": "moon.mjs",
+      "three": true,
+      "view": "portrait",
+      "intent": "她抬眼时，耳坠接到振翅的光。",
+      "cast": "keeper",
+      "draft": false,
+      "enter": "cut",
+      "motionRegion": [
+        0.362,
+        0.251,
+        0.21,
+        0.258
+      ],
+      "performance": "acting",
+      "action": "光点掠过，视线沿左上方追随",
+      "cutReason": "接住上一镜飞向镜头的动作",
+      "cameraNote": "90 mm 人像感，机位不动。前景飞蛾离焦，眼睛清晰。",
+      "hitSource": "score.py 的旋律与独立逐格曝光表",
+      "layers": [
+        {
+          "id": "portrait",
+          "file": "@awake"
+        },
+        {
+          "id": "gaze",
+          "atlas": "@expressions",
+          "width": 461.6267942583732,
+          "x": 901.4354066985646,
+          "y": 407.36842105263156,
+          "feather": 0.115,
+          "exposures": [
+            [
+              0,
+              2
+            ],
+            [
+              0.5,
+              3
+            ],
+            [
+              0.64,
+              4
+            ]
+          ]
+        }
+      ],
+      "needs": [
+        "moth"
+      ]
+    },
+    {
+      "id": "Return",
+      "at": 12,
+      "hit": 14,
+      "style": "custom",
+      "script": "moon.mjs",
+      "three": true,
+      "view": "wide",
+      "intent": "飞蛾把光送回缺月。最初圆盘的尺度变成山谷，余音留给水面。",
+      "action": "远去、点亮、风和余光散尽。",
+      "cameraNote": "镜头离开工作台，留空给月、河流与反光。",
+      "cutReason": "与前镜的上升轨迹相接，以倒影收尾。",
+      "enter": "cut",
+      "draft": false,
+      "hitSource": "原创乐谱与 score.py 合成起音",
+      "post": {
+        "glow": 0.023
+      },
+      "layers": [
+        {
+          "id": "city",
+          "file": "@valley"
+        }
+      ],
+      "needs": [
+        "moth"
+      ],
+      "motionRegion": [
+        0.165,
+        0.055,
+        0.465,
+        0.54
+      ]
+    }
+  ]
+}

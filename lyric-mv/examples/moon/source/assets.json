@@ -1,0 +1,437 @@
+{
+  "format": 1,
+  "current": {
+    "model": "72fdca55bfbce5abc64fed505e4c75b1591731056aa23d5926287482b2619a5a",
+    "iris": "622093245a2e49c4ca39ae51d18bade15acd6df7735b5e428553cd0dc8b55917",
+    "expressions": "ed6417f11431ce861b590a84deafe1ba3c2b8d52f0bdb99315449739a2b9106a",
+    "restDetail": "80f527df01d564d904a82ae517f6602ceaffa4bdec9671916d6b1ec429ba1d78",
+    "rest": "79f2dfff3174c14d9e51af16d7bb53f7cc40c52b854ef3b0cf019bf2c1ea8e29",
+    "openingDetail": "87fd66482e1855954f7024f17bdb5067143ba36886291e966dc89766e0210f09",
+    "opening": "e657a6ccd777dd59aaf915945687fd4fcce125e14e0f194047f4a9f3f65f11c1",
+    "irisDetail": "0058c958bcd48100bc30955a28e3f5416102fba1e12e1e408519a1e5359bfec5",
+    "midDetail": "4dda4bf5819eb25ae6d965b204e04cbd4920c547c9deda7e2b740f47add4c0d5",
+    "mid": "92975c29e5a062e9802e2ac7bb626885bdbb1c299fd489e07ef895120a7c6d45",
+    "awakeDetail": "fe4219c782706527bee83792fef9d2f86968d2b757291f9a989e3257ab040162",
+    "awake": "d29d72c8f24e586f45b8c4e04d4f73c4f4a665348a734c5f72dd4ed450a82734",
+    "valley": "9ad39067a877b25b3eec68cad6b8e29608b6f915ac9e09a81c6b5a511c015e87",
+    "escapement": "86b763a4f6355991d669dd8f2f997f769f1d5fa27681b3be2a270a8b75ffe8b2",
+    "silk": "b7c2666ba04a0eba754bbaab8c65b8697e3531c51059eff825a67e7038c04b82",
+    "halo": "19b34d57f0c7ec0fae91c31fd9f82be72f8291ac4ae4785bd379f268be06f7d8",
+    "wind": "006a86790843693a31096c0ff5cf5a30b41a9aa223e8adac4ff888dd8465979c"
+  },
+  "entries": {
+    "72fdca55bfbce5abc64fed505e4c75b1591731056aa23d5926287482b2619a5a": {
+      "id": "model",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "model-8a3a56b8b8f51402.png",
+          "sha256": "8a3a56b8b8f51402ee2897e5e69a740cd8949ea23cd01b41cff93e4d3612c23d",
+          "bytes": 2819105,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "借一盏月光 / model · examples/moon/prompts.json",
+        "method": "OpenAI image_gen 内置图像工具，原创角色与场景",
+        "rights": "本工程制作、验收及作为原创示范分发，不含第三方角色。",
+        "reusable": true,
+        "original": "model.png"
+      },
+      "created": "2026-12-14T15:24:47.328Z"
+    },
+    "622093245a2e49c4ca39ae51d18bade15acd6df7735b5e428553cd0dc8b55917": {
+      "id": "iris",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "iris-e7a8e662e9c80a93.png",
+          "sha256": "e7a8e662e9c80a937989362860f092cb73fa383775d41309be11a251c53a4218",
+          "bytes": 2350791,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "借一盏月光 / iris · examples/moon/prompts.json",
+        "method": "OpenAI image_gen 内置图像工具，原创角色与场景",
+        "rights": "本工程制作、验收及作为原创示范分发，不含第三方角色。",
+        "reusable": true,
+        "original": "iris.png"
+      },
+      "created": "2026-12-14T15:24:47.255Z"
+    },
+    "ed6417f11431ce861b590a84deafe1ba3c2b8d52f0bdb99315449739a2b9106a": {
+      "id": "expressions",
+      "op": "atlas",
+      "parents": [
+        "80f527df01d564d904a82ae517f6602ceaffa4bdec9671916d6b1ec429ba1d78",
+        "87fd66482e1855954f7024f17bdb5067143ba36886291e966dc89766e0210f09",
+        "0058c958bcd48100bc30955a28e3f5416102fba1e12e1e408519a1e5359bfec5",
+        "4dda4bf5819eb25ae6d965b204e04cbd4920c547c9deda7e2b740f47add4c0d5",
+        "fe4219c782706527bee83792fef9d2f86968d2b757291f9a989e3257ab040162"
+      ],
+      "files": [
+        {
+          "name": "expressions-f4d0da9a19adc1ca.png",
+          "sha256": "f4d0da9a19adc1caa91db648c71c58ea3356d8529cb6fe1a9de897a22fa5a82a",
+          "bytes": 1409846,
+          "width": 1206,
+          "height": 568,
+          "alpha": true
+        }
+      ],
+      "recipe": {
+        "from": [
+          "restDetail",
+          "openingDetail",
+          "irisDetail",
+          "midDetail",
+          "awakeDetail"
+        ],
+        "columns": 3
+      },
+      "grid": {
+        "columns": 3,
+        "rows": 2,
+        "count": 5
+      },
+      "created": "2026-12-14T15:24:48.233Z"
+    },
+    "80f527df01d564d904a82ae517f6602ceaffa4bdec9671916d6b1ec429ba1d78": {
+      "id": "restDetail",
+      "op": "image",
+      "parents": [
+        "79f2dfff3174c14d9e51af16d7bb53f7cc40c52b854ef3b0cf019bf2c1ea8e29"
+      ],
+      "files": [
+        {
+          "name": "restDetail-a625b9ab8882f392.png",
+          "sha256": "a625b9ab8882f392c87a54ad6c57460fbec9691d45ca1bc29046a056cc5d8ff8",
+          "bytes": 263765,
+          "width": 402,
+          "height": 284,
+          "alpha": true
+        }
+      ],
+      "recipe": {
+        "from": "rest",
+        "crop": [
+          584,
+          213,
+          402,
+          284
+        ]
+      },
+      "created": "2026-12-14T15:24:47.449Z"
+    },
+    "79f2dfff3174c14d9e51af16d7bb53f7cc40c52b854ef3b0cf019bf2c1ea8e29": {
+      "id": "rest",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "rest-19ccdbe163896c64.png",
+          "sha256": "19ccdbe163896c64b3bdeb62b3d093ca8a08c684610205a530d349e48fe46bab",
+          "bytes": 2103399,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "借一盏月光 / rest · examples/moon/prompts.json",
+        "method": "OpenAI image_gen 内置图像工具，原创角色与场景",
+        "rights": "本工程制作、验收及作为原创示范分发，不含第三方角色。",
+        "reusable": true,
+        "original": "rest.png"
+      },
+      "created": "2026-12-14T15:24:47.268Z"
+    },
+    "87fd66482e1855954f7024f17bdb5067143ba36886291e966dc89766e0210f09": {
+      "id": "openingDetail",
+      "op": "image",
+      "parents": [
+        "e657a6ccd777dd59aaf915945687fd4fcce125e14e0f194047f4a9f3f65f11c1"
+      ],
+      "files": [
+        {
+          "name": "openingDetail-900ce5ad8a9482a8.png",
+          "sha256": "900ce5ad8a9482a839dc963e0f342afff02172e94072d3bc74484fa15cf5858e",
+          "bytes": 259060,
+          "width": 402,
+          "height": 284,
+          "alpha": true
+        }
+      ],
+      "recipe": {
+        "from": "opening",
+        "crop": [
+          584,
+          213,
+          402,
+          284
+        ]
+      },
+      "created": "2026-12-14T15:24:47.547Z"
+    },
+    "e657a6ccd777dd59aaf915945687fd4fcce125e14e0f194047f4a9f3f65f11c1": {
+      "id": "opening",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "opening-94859224ac016110.png",
+          "sha256": "94859224ac016110c712faed4f9f655ef4ef6efbb9e4af07010c832201f30468",
+          "bytes": 2019010,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "借一盏月光 / opening · examples/moon/prompts.json",
+        "method": "OpenAI image_gen 内置图像工具，原创角色与场景",
+        "rights": "本工程制作、验收及作为原创示范分发，不含第三方角色。",
+        "reusable": true,
+        "original": "opening.png"
+      },
+      "created": "2026-12-14T15:24:47.282Z"
+    },
+    "0058c958bcd48100bc30955a28e3f5416102fba1e12e1e408519a1e5359bfec5": {
+      "id": "irisDetail",
+      "op": "image",
+      "parents": [
+        "622093245a2e49c4ca39ae51d18bade15acd6df7735b5e428553cd0dc8b55917"
+      ],
+      "files": [
+        {
+          "name": "irisDetail-5f05e2c633caefbc.png",
+          "sha256": "5f05e2c633caefbc05d92f4e7b297b24467dc874da9a04f2caea65ce6b3c59a3",
+          "bytes": 288205,
+          "width": 402,
+          "height": 284,
+          "alpha": true
+        }
+      ],
+      "recipe": {
+        "from": "iris",
+        "crop": [
+          584,
+          213,
+          402,
+          284
+        ]
+      },
+      "created": "2026-12-14T15:24:47.651Z"
+    },
+    "4dda4bf5819eb25ae6d965b204e04cbd4920c547c9deda7e2b740f47add4c0d5": {
+      "id": "midDetail",
+      "op": "image",
+      "parents": [
+        "92975c29e5a062e9802e2ac7bb626885bdbb1c299fd489e07ef895120a7c6d45"
+      ],
+      "files": [
+        {
+          "name": "midDetail-5b5d542ec9638849.png",
+          "sha256": "5b5d542ec96388493b0a8e1cfd1ca632da4a5cd6abe3195950a941a85d5eaa8d",
+          "bytes": 273682,
+          "width": 402,
+          "height": 284,
+          "alpha": true
+        }
+      ],
+      "recipe": {
+        "from": "mid",
+        "crop": [
+          584,
+          213,
+          402,
+          284
+        ]
+      },
+      "created": "2026-12-14T15:24:47.762Z"
+    },
+    "92975c29e5a062e9802e2ac7bb626885bdbb1c299fd489e07ef895120a7c6d45": {
+      "id": "mid",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "mid-6047b72e6496a9e3.png",
+          "sha256": "6047b72e6496a9e3f6b412970cd1a170105f56ac7c80878e62fd1d281b6219d7",
+          "bytes": 2123612,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "借一盏月光 / mid · examples/moon/prompts.json",
+        "method": "OpenAI image_gen 内置图像工具，原创角色与场景",
+        "rights": "本工程制作、验收及作为原创示范分发，不含第三方角色。",
+        "reusable": true,
+        "original": "mid.png"
+      },
+      "created": "2026-12-14T15:24:47.297Z"
+    },
+    "fe4219c782706527bee83792fef9d2f86968d2b757291f9a989e3257ab040162": {
+      "id": "awakeDetail",
+      "op": "image",
+      "parents": [
+        "d29d72c8f24e586f45b8c4e04d4f73c4f4a665348a734c5f72dd4ed450a82734"
+      ],
+      "files": [
+        {
+          "name": "awakeDetail-e75854c40ae28b26.png",
+          "sha256": "e75854c40ae28b2675ac0870ce6d43f9b181a7a9722274ad4d49fc70f0a1eccb",
+          "bytes": 280990,
+          "width": 402,
+          "height": 284,
+          "alpha": true
+        }
+      ],
+      "recipe": {
+        "from": "awake",
+        "crop": [
+          584,
+          213,
+          402,
+          284
+        ]
+      },
+      "created": "2026-12-14T15:24:47.874Z"
+    },
+    "d29d72c8f24e586f45b8c4e04d4f73c4f4a665348a734c5f72dd4ed450a82734": {
+      "id": "awake",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "awake-b9b5b9c400832970.png",
+          "sha256": "b9b5b9c400832970753cde1677c0fd8108f09b1fa4d5da414e9feab59c6db234",
+          "bytes": 2169981,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "借一盏月光 / awake · examples/moon/prompts.json",
+        "method": "OpenAI image_gen 内置图像工具，原创角色与场景",
+        "rights": "本工程制作、验收及作为原创示范分发，不含第三方角色。",
+        "reusable": true,
+        "original": "awake.png"
+      },
+      "created": "2026-12-14T15:24:47.313Z"
+    },
+    "9ad39067a877b25b3eec68cad6b8e29608b6f915ac9e09a81c6b5a511c015e87": {
+      "id": "valley",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "valley-20cd40ffcd207b77.png",
+          "sha256": "20cd40ffcd207b77a6f5227c84184ada65e32db528f9d4c5599ea852f5e05446",
+          "bytes": 2585640,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "借一盏月光 / valley · examples/moon/prompts.json",
+        "method": "OpenAI image_gen 内置图像工具，原创角色与场景",
+        "rights": "本工程制作、验收及作为原创示范分发，不含第三方角色。",
+        "reusable": true,
+        "original": "valley.png"
+      },
+      "created": "2026-12-14T15:24:47.343Z"
+    },
+    "86b763a4f6355991d669dd8f2f997f769f1d5fa27681b3be2a270a8b75ffe8b2": {
+      "id": "escapement",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "escapement-7a64c26bec16063c.wav",
+          "sha256": "7a64c26bec16063c24cc65441a78ddd354b5d1eab2cda074e7e7e7a7a19ebfbd",
+          "bytes": 1085804
+        }
+      ],
+      "origin": {
+        "source": "examples/moon/score.py · escapement",
+        "method": "本地原创合成音效",
+        "rights": "可随本工程示范分发及复用",
+        "reusable": true,
+        "original": "escapement.wav"
+      },
+      "created": "2026-12-14T15:24:47.347Z"
+    },
+    "b7c2666ba04a0eba754bbaab8c65b8697e3531c51059eff825a67e7038c04b82": {
+      "id": "silk",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "silk-de60824606037375.wav",
+          "sha256": "de60824606037375ee9287f5aa90e1daa5cde9fce464e62713b02c017e67d81a",
+          "bytes": 633644
+        }
+      ],
+      "origin": {
+        "source": "examples/moon/score.py · silk",
+        "method": "本地原创合成音效，按每秒 2.08 个翼周期重写低频扑动和铰链细响",
+        "rights": "可随本工程示范分发及复用",
+        "reusable": true,
+        "original": "silk.wav"
+      },
+      "created": "2026-12-14T16:33:52.041Z"
+    },
+    "19b34d57f0c7ec0fae91c31fd9f82be72f8291ac4ae4785bd379f268be06f7d8": {
+      "id": "halo",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "halo-23ebbde9d98780cf.wav",
+          "sha256": "23ebbde9d98780cf8aa3fbe0b5558e9e514f026f83666adc66e0127fd88f02e2",
+          "bytes": 1008044
+        }
+      ],
+      "origin": {
+        "source": "examples/moon/score.py · halo",
+        "method": "本地原创合成音效",
+        "rights": "可随本工程示范分发及复用",
+        "reusable": true,
+        "original": "halo.wav"
+      },
+      "created": "2026-12-14T15:24:47.354Z"
+    },
+    "006a86790843693a31096c0ff5cf5a30b41a9aa223e8adac4ff888dd8465979c": {
+      "id": "wind",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "wind-7d058450ed9a9d81.wav",
+          "sha256": "7d058450ed9a9d810ffd1d58f04917ad72e11dcd4f1a20964d9588758380ae80",
+          "bytes": 4608044
+        }
+      ],
+      "origin": {
+        "source": "examples/moon/score.py · wind",
+        "method": "本地原创合成音效",
+        "rights": "可随本工程示范分发及复用",
+        "reusable": true,
+        "original": "wind.wav"
+      },
+      "created": "2026-12-14T15:24:47.364Z"
+    }
+  }
+}
