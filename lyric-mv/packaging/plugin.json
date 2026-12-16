@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lyric-mv",
-  "version": "2.0.1",
-  "description": "在桌面项目中编排原创音乐影像，设计人物和分镜，管理美术及声音素材，合成二维与三维动画，审看实片并交付可编辑工程。",
+  "version": "2.1.0",
+  "description": "为原创音乐影像设计分镜与人物，逐镜选择手绘、二维关节、三维骨骼或混合动画，让特效跟随表演和节拍，审看实片并交付可编辑工程。",
   "author": {
     "name": "Lyric MV"
   },
@@ -17,12 +17,12 @@
       "requires_local_executor": true,
       "interface": {
         "displayName": "Lyric MV",
-        "shortDescription": "按歌曲创作原创动画、审看实片并交付工程",
-        "longDescription": "以音乐和创作意图为起点，规划故事与美术，组合原画、姿势序列、三维模型和音效，渲染带声样片与成片并记录返修。需要本地 Windows x64、Node.js、Python、Chrome 或 Edge 以及 WebGL2。首次安装需联网。图像生成与视频理解使用宿主实际具备的能力。",
+        "shortDescription": "逐镜编排人物动作与特效，制作并审看原创音乐影像",
+        "longDescription": "从歌曲和参考图出发，设计角色、分镜和表演。支持二维关节、可选的 Blender 骨骼烘焙、三渲二、接触点复核与分层特效。先渲染带声样片，复看和返修后再交付全片与工程。需要 Windows x64、Node.js、Python、Chrome 或 Edge 以及 WebGL2。首次安装需联网。二维制作和已烘焙 GLB 的回放无需安装 Blender。图像生成和视频理解取决于宿主权限。",
         "developerName": "Lyric MV",
         "defaultPrompt": [
-          "为这首歌策划并制作原创动画 MV，先检查人物与最难的动作。",
-          "帮我用带声样片核对镜头运动和节拍，定位并修复问题。"
+          "为这首歌制作原创 MV，逐镜选择动作技法，让特效跟随人物和节拍。",
+          "先试拍最难的动作，检查落脚、转身和接触点，比较加特效前后的样片。"
         ]
       }
     }

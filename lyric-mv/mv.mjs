@@ -10,16 +10,18 @@ import {doctor} from './tools/doctor.mjs';
 
 const shared=['height','chunk','cpu','keep-parts','stop-after'];
 const commands={
+  motion:['install','bake','blender','name','rights','source','probe','verify'],
   doctor:[],examples:[],new:['audio','lyrics','style','title','fps'],build:[],plan:[],assets:['recipe'],shelve:['asset'],
   preview:['no-open'],check:[],board:[],sample:['start','seconds',...shared],render:shared,play:['kind'],
   review:[],status:[],release:[],issue:['shot','at','unit','problem','evidence'],resolve:['ticket','at','fix','notes'],
   checkpoint:['label'],restore:['ref','as'],progress:[],deliver:['to']
 };
-const switches=['help','no-open','cpu','keep-parts'];
+const switches=['help','no-open','cpu','keep-parts','install','probe','verify'];
 const usage='Lyric MV 2  ·  本地制作\n'+
   'node mv.mjs doctor | examples\n'+
   'node mv.mjs new 项目名 --audio 歌曲.wav [--lyrics 歌词.lrc] [--title 片名] [--fps 60] [--style tide|press]\n'+
   'node mv.mjs plan|build|preview|check|board|progress|review|status|release 项目名\n'+
+  'node mv.mjs motion 项目名 [--probe] [--verify] [--install] [--bake art/动作.rig.json --name 编号 --source 来源 --rights 使用范围] [--blender 程序路径]\n'+
   'node mv.mjs assets 项目名 --recipe 素材配方.json   /   shelve 项目名 --asset 代号\n'+
   'node mv.mjs sample 项目名 [--start 0] [--seconds 16] [--height 720]\n'+
   'node mv.mjs render 项目名 [--height 2160] [--chunk 12] [--cpu] [--stop-after 1] [--keep-parts]\n'+
@@ -54,6 +56,7 @@ async function main(){
       if(cmd==='assets')need(opt.recipe,'请指定 --recipe 本地配方.json');
       return console.log(cmd==='assets'?await ingest(dir,opt.recipe):shelve(dir,opt.asset));
     }
+    if(cmd==='motion')return (await import('./lib/motion.mjs')).motion(dir,opt);
     const data=build(dir),f=data.features;
     console.log(dir,'\n'+data.project.title,'·',data.duration.toFixed(3)+' s','·',data.shots.length+' 镜','·',data.lines.length+' 行','·',(f.beatSource?f.beats.length+' 个指定拍点或细分 · 自动检测 '+f.detectedBeats.length+' 个':f.beats.length+' 个候选拍点'));
     for(const w of data.warnings)console.warn(w);

@@ -63,7 +63,7 @@ function main(args){
   }
   if(path.relative(suite,fs.realpathSync(suite))||!fs.lstatSync(suite).isDirectory())fail('请选择普通制作目录');
   const version=read(path.join(suite,'package.json'));
-  if(version.name!=='lyric-mv'||version.version!=='2.0.1')fail('目标目录已有其他工程或版本，未覆盖。请使用独立项目根目录');
+  if(version.name!=='lyric-mv'||version.version!=='2.1.0')fail('目标目录已有其他工程或版本，未覆盖。请使用独立项目根目录');
   if(portable){
     const source=read(path.join(bundle,'manifest.json')).files;
     try{

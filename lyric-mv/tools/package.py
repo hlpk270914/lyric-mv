@@ -29,7 +29,7 @@ PREFIX = 'skills/lyric-mv/'
 STUDIO = PREFIX + 'scripts/studio/'
 SCHEMA_HASH = '0a4aad95ce337878ad38802ebf0daa3fde76abe3f65400c86bcbb1ec0b3ab883'
 LIMIT_MIB = 1 << 20
-DEFAULT = ROOT / 'Lyric-MV-2.0.1-plugin.zip'
+DEFAULT = ROOT / 'Lyric-MV-2.1.0-plugin.zip'
 
 
 def require(ok, message):

@@ -1,6 +1,7 @@
 import path from 'node:path';
 import fs from 'node:fs';
 import {save,need,checkId} from './io.mjs';
+import {directShot} from './choreography.mjs';
 const round=x=>Math.round(x*10000)/10000;
 const avg=(xs,a,b)=>{let n=0,r=0;for(let i=Math.max(a,0);i<Math.min(xs.length,b);i++){r+=xs[i];n++}return n?r/n:null};
 function near(t,times,r){
@@ -65,6 +66,7 @@ export function planData(data){
     id:s.id,assets:[...new Set(data.bindings?.[s.index]?.assetIds??[])],seconds:[s.at,s.end],hit:s.hit,beatDistance:s.beatDistance,
     beatCandidates:features.beats.filter(x=>x>=s.at&&x<s.end),text:s.lineNumbers.map(n=>lines[n-1].text),
     purpose:s.intent,camera:s.cameraNote??null,action:s.action??null,cutReason:s.cutReason??null,
+    movement:directShot(s,{features,fps:project.fps}),
     source:s.hitSource??'unconfirmed',owner:s.owner??null,status:s.draft===false?'authored':'draft',
     risks:[...(s.cast?['character']:[]),...(s.enter!=='cut'?['transition']:[]),...(s.layers?.length?['composite']:[])]
   }));

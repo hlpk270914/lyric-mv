@@ -7,6 +7,7 @@ __pycache__/
 *.mp4
 .env
 .env.*
+/productions/
 /lyric-mv/projects/
 /lyric-mv/library/
 /lyric-mv/showcase/

@@ -1,4 +1,4 @@
-# Lyric MV 2.0.1 · 每首歌独立制作
+# Lyric MV 2.1.0 · 每首歌独立制作
 
 用一首歌、一个创作意图和可选参考，创作原创音乐影像。AI 负责听歌、理解文字、判断美术路线、生成或接入素材、分镜、编排动作、审看实片和返修。本地程序负责可测量的工作，包括音乐分析、资产派生、实时预览、渲染、混音、检查、回滚和交付。单独运行命令会得到制作依据或工作版，艺术方向和审片结论需要具体创作与观察。
 
@@ -71,6 +71,21 @@ node mv.mjs release 初雪
 node mv.mjs deliver 初雪 --to "..\初雪交付"
 node tools/verify.mjs "..\初雪交付"
 ```
+
+## 选动作技法，给特效定时
+
+先对已有工程运行第一条，阅读 `projects/初雪/motion-plan.json`。这一步只生成建议，原分镜仍保存在 `project.json`。
+
+```powershell
+node mv.mjs motion 初雪
+node mv.mjs motion 初雪 --probe
+node mv.mjs motion 初雪 --install
+node mv.mjs motion 初雪 --verify
+```
+
+后三条按需使用。`--probe` 查找本机 Blender，`--install` 将二维关节、三维角色和特效模块放入本曲的 `scenes`，接入镜头后用 `--verify` 复核已引用的骨骼动画。给接触、重拍和收尾留出各自的时间，分别检查无特效、带特效和无字幕画面。
+
+[动作与特效实操](docs/MOTION.md)提供完整的测试配方、烘焙命令、镜头参数和检查方法。只做二维或播放现成 GLB 可以跳过 Blender。
 
 ## 返修和续做
 

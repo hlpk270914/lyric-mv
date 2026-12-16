@@ -1,4 +1,4 @@
-# Lyric MV 2.0.1 技术架构
+# Lyric MV 2.1.0 技术架构
 
 ## 设计范围
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | 调度与状态 | `mv.mjs`、`studio.mjs`、`lib/io.mjs` | 每曲单写，按 PID 和令牌登记任务锁。`jobs.jsonl` 追加任务和分块事件，进度查询只读 |
 | 导演和歌曲分析 | `lib/project.mjs`、`lyrics.mjs`、`plan.mjs`、`tools/analyze.py` | 从音源提取频带包络、起音和局部速度，区分自动拍点与人工网格。`direction.json` 和 `project.json` 由创作者维护，生成 `analysis.json`、`storyboard.json` 和 `production-plan.json` |
+| 动作与特效 | `lib/choreography.mjs`、`lib/motion.mjs`、`lib/rig-check.mjs`、`tools/rig_bake.py` | 按镜头生成 `motion-plan.json`。按需调用 Blender 烘焙，在 Node 中回读 GLB 骨骼。`examples/motion-stage.mjs` 和 `motion-kit.mjs` 负责三渲二、关节定位与分层特效。详见[动作与特效](MOTION.md) |
 | 素材准备 | `lib/assets.mjs`、`media.mjs` | 登记原件、来源与用途，校验派生图、图集、序列和三维文件的上游版本。`library` 仅存明确允许复用的资源。取用后复制到本曲 |
 | 画面 | `web/render.mjs`、`stage.mjs`、`space.mjs`、`lens.mjs` | 以歌曲绝对秒数和镜内时间计算帧。独立镜头可以组合 Canvas、GLB、Three.js、深度纹理、色彩与遮罩。可在同一时间点反复跳转 |
 | 预览与传输 | `lib/server.mjs`、`web/player.mjs`、`vendor` | 本机回环服务，图片按登记路径读取。预览以音频为时钟。离线绘制按整数帧串行，浏览器收到确认才发送下一帧，避免堆积未编码的 4K 帧 |

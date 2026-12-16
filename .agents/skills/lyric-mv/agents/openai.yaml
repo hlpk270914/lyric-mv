@@ -1,4 +1,4 @@
 interface:
   display_name: "Lyric MV · 音乐影像制作"
-  short_description: "听歌设计原创人物与分镜，合成二维和三维动画，实片审查并返修交付"
-  default_prompt: "请用 $lyric-mv 为这首歌创作原创 MV。自主设计故事、美术和动画，重点打磨人物与动作，实际看带声样片，修复问题后交付影片与工程。"
+  short_description: "为歌曲设计分镜，编排二维与三维表演、特效并审片返修"
+  default_prompt: "请用 $lyric-mv 为这首歌创作原创 MV。自主设计故事、美术和动画，逐镜选择动作技法，让特效跟随表演和节拍，实际看带声样片，修复问题后交付影片与工程。"
