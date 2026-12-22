@@ -58,11 +58,16 @@ const item=criterion=>({criterion,pass:false,notes:''});
 export function rubric(data,state) {
   const cast=[...new Set(data.shots.map(s=>s.cast).filter(Boolean))];
   const base={
+    continuity:item('从哪一个动作、声音、构图或情绪进入下一镜？逐镜核对惯性、移焦、遮挡和停顿。'),
+    detail:item('检查材质厚度、受光、接触阴影、次级运动与环境反馈，跨媒介变化有无统一的视觉依据？'),
+    rhythm:item('指出最密与最疏的段落、注视点及重音关系。静止和高密度段分别解决了什么叙事需要？'),
     concept:item('构图、色彩和层次是否服务本曲，有无模板堆叠、无意义装饰或粗糙占位？'),
     action:item('样片是否覆盖最难的人物或转场？检查动作弧线、惯性、次级运动、连续性，避免反复平移静图。'),
     playback:item('以原速完整观看并听检实际输出。核对情绪曲线、切点、声画关系、开头和结尾。'),
     checks:item('复核技术报告、风险提示、修复前后差异，以及最终尺寸下的清晰度。')
   };
+  if(data.shots.some(s=>s.fxPlan?.signature||s.fxPlan?.layers?.length||s.cues?.length)||data.cloudBindings?.some(b=>b.category==='特效'))
+    base.spectacle=item('写明特效镜号与时间，复看铺垫、峰值和余韵。记录同段开关对照或不适用依据、环境互动与主体可读性，决定保留、加强或重做。');
   if(data.lines.length)base.type=item('检查逐句可读时间、歌词与人声、分行、字形、对比度和关键词的视觉峰值。');
   const warnings=[...new Set([...data.warnings,...state.board?.warnings??[],...state.sample?.warnings??[],...state.full?.warnings??[],
     ...(state.play?.dropped>0?['本机放映丢帧 '+state.play.dropped+'，对照视频时间戳与复播放映情况']:[])])];

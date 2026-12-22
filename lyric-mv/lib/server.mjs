@@ -5,6 +5,7 @@ import {lstat, open, realpath} from 'node:fs/promises';
 import path from 'node:path';
 import {pipeline} from 'node:stream/promises';
 import {fileURLToPath} from 'node:url';
+import {mediaFile} from './io.mjs';
 
 const suite = fileURLToPath(new URL('../', import.meta.url));
 const font = 'node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2';
@@ -28,7 +29,10 @@ function route(url, dir, data) {
       || /^(con|prn|aux|nul|com\d|lpt\d)(\.|$)/i.test(s))) return null;
   const ext = path.extname(relative).toLowerCase();
   if (parts[0] === 'assets' && ['.png','.jpg','.jpeg','.webp','.glb'].includes(ext)
-      && (!data.assets||data.assets.includes(parts.slice(1).join('/')))) return [dir,relative];
+      && (!data.assets||data.assets.includes(parts.slice(1).join('/')))){
+    const mounted=parts.length===2&&mediaFile(data,parts[1]);
+    return mounted?[path.dirname(mounted),path.basename(mounted),ext]:[dir,relative];
+  }
   if(parts[0]==='scenes'&&ext==='.mjs'&&data.modules?.includes(relative))return [dir,relative];
   if(parts[0]==='three'&&[
      'three/build/three.module.js','three/build/three.core.js','three/examples/jsm/loaders/GLTFLoader.js',
@@ -102,7 +106,7 @@ export async function serve({dir, data, upgrade}) {
       if (!range) return res.writeHead(416, {'Content-Range': 'bytes */' + size}).end();
       if (partial) res.setHeader('Content-Range', 'bytes ' + range.start + '-' + range.end + '/' + size);
       res.writeHead(partial ? 206 : 200, {
-        'Content-Type': types[path.extname(asset[1]).toLowerCase()],
+        'Content-Type': types[asset[2]??path.extname(asset[1]).toLowerCase()],
         'Content-Length': range.end - range.start + 1,
       });
       if (head || !size) return res.end();

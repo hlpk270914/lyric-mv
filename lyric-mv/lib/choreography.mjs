@@ -1,5 +1,6 @@
 // Shot decisions remain advisory. A registered model or a string named rig proves no movement.
 import {need} from './io.mjs';
+import {proposal} from './cinematic.mjs';
 
 const modes=['hold','drawn','rig2d','blender','hybrid','existing'];
 const clues={
@@ -90,7 +91,8 @@ export function directShot(s,{features={},fps=60}={}){
   return {route,proposed,why:m.reason?[...why,m.reason]:why,signals:Object.keys(seen).filter(k=>seen[k]),modelRegistered:model,exposures:evidence,
     next:spatialRoute?(model?'inspect-clip':'build-or-import-rig'):route==='rig2d'?'place-contact-targets':route,
     fallback:spatialRoute?'已烘焙的 GLB 或匹配实拍角度的连续原画，缺失时保留待制标记':null,
-    effects:{kind,level,events,accentCandidates:accents,protect,...(cues?{cues}:{})},checks:uniq(checks)};
+    design:proposal(s,events,accents),
+    effects:{kind,level,events,signature:fx.signature===true,accentCandidates:accents,protect,...(cues?{cues}:{})},checks:uniq(checks)};
 }
 export function movementSheet(data){
   return data.shots.map(s=>({id:s.id,...directShot(s,{features:data.features,fps:data.project.fps})}));

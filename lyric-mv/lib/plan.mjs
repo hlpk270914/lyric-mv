@@ -2,6 +2,7 @@ import path from 'node:path';
 import fs from 'node:fs';
 import {save,need,checkId} from './io.mjs';
 import {directShot} from './choreography.mjs';
+import {heroShot} from './cinematic.mjs';
 const round=x=>Math.round(x*10000)/10000;
 const avg=(xs,a,b)=>{let n=0,r=0;for(let i=Math.max(a,0);i<Math.min(xs.length,b);i++){r+=xs[i];n++}return n?r/n:null};
 function near(t,times,r){
@@ -71,13 +72,14 @@ export function planData(data){
     risks:[...(s.cast?['character']:[]),...(s.enter!=='cut'?['transition']:[]),...(s.layers?.length?['composite']:[])]
   }));
   return {format:2,revision,title:project.title,duration:data.duration,brief:project.brief,direction:brief,
+    cloud:data.cloudBindings?.map(item=>({...item,shots:script.filter(s=>s.assets.includes(item.id)).map(s=>s.id)})),
     music:{...phrases(features,lines),tempi:features.beatInfo?.segments??[],bpm:features.bpm,gridSource:features.beatSource??'detected',detectedBeats:features.detectedBeats??features.beats,
       method:'相邻频带窗口均值的差方均根超过 0.09 时，按局部强度和最短间隔选择候选边界。相邻规律段速度变化至少 12% 或存在长间隔时优先标记。能量峰指候选段 RMS 包络均值最高处，不推断高潮、拍号或情绪。'},
-    lyrics:lines,pending,assets,script,
+    lyrics:lines,pending,assets,script,signatureTest:heroShot(script),
     production:{next:pending.length?'align-lyrics':!project.brief?.trim()?'art-direction':data.issues?.length?'storyboard':'produce-and-review',
       pendingShots:script.filter(s=>s.status==='draft').map(s=>s.id),
       unbound:assets.filter(a=>!a.shots.length).map(a=>a.id),
-      plannedOnly:assets.filter(a=>!data.inventory?.some(r=>r.id===a.id)).map(a=>a.id),
+      plannedOnly:assets.filter(a=>!data.inventory?.some(r=>r.id===a.id)&&!data.cloudBindings?.some(r=>r.id===a.id)).map(a=>a.id),
       note:'plannedOnly 仅代表没有登记同名文件。程序化镜头、绑定和模型需要结合场景代码确认。'},
     issues:data.issues,warnings:data.warnings};
 }
@@ -87,7 +89,7 @@ export function plan(dir,data){
   save(out,result);
   const template=path.join(dir,'direction.draft.json');
   if(!data.project.direction&&!fs.existsSync(template))
-    save(template,{pointOfView:'',motif:'',material:'',light:'',arc:[],references:[],assets:[],sound:'',delivery:'',risks:[]});
+    save(template,{pointOfView:'',motif:'',material:'',light:'',arc:[],signatureTest:result.signatureTest,visualRhythm:[],handoffs:[],references:[],assets:[],sound:'',delivery:'',risks:[]});
   console.log('制作依据',out, '\n段落候选',result.music.periods.map(x=>[x.at,x.end,x.energy]),'高能段',result.music.energyPeak,'素材',result.assets.length);
   return result;
 }

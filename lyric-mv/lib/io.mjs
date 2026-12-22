@@ -37,6 +37,19 @@ export function local(root,relative,base='',type='file'){
     '请使用实际目录与普通文件 '+relative);
   return p;
 }
+// Keep the verified object's location out of /data.json, storyboards, checkpoint
+// objects and render keys. A project JSON field can never register a path here.
+const mounts=new WeakMap();
+export function mountMedia(data,files){
+  mounts.set(data,new Map(Object.entries(files)));
+}
+export function mediaFile(data,name){
+  return mounts.get(data)?.get(name);
+}
+export function assetFile(dir,name,data){
+  const mounted=mediaFile(data,name);
+  return mounted?local(path.dirname(mounted),path.basename(mounted)):local(dir,'assets/'+name,'assets');
+}
 export function folder(root,name){
   need(safeName(name),'目录名无效 '+name);
   const p=path.join(root,name);

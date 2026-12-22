@@ -8,6 +8,8 @@
 
 ## 素材如何进入工程
 
+优先检索[云端目录与特效](CLOUD.md)。新共享引用使用独立的 cloud: 配方，二进制输入继续用 @代号。以下 shelve 为旧工程兼容路径，会另存本地副本。
+
 | 要求 | 优先考虑 | 常见返工点 |
 |---|---|---|
 | 动态文字、节拍驱动、有限几何 | Canvas、SVG 预渲染、WebGL、代码造型 | 可读时间、重复、装饰争夺主角 |
@@ -20,6 +22,7 @@
 
 ```powershell
 node mv.mjs assets 初雪 --recipe "素材\清单.json"
+# 仅限明确选择旧本地库
 node mv.mjs shelve 初雪 --asset lead
 ```
 

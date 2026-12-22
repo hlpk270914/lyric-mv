@@ -2,9 +2,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {linkProject} from './assets.mjs';
+import {resolveCloud} from './cloud.mjs';
 import {imageName as assetName,validateLayers} from './layers.mjs';
 import {soundtrack} from './music.mjs';
-import {list,folder,safeName} from './io.mjs';
+import {list,folder,safeName,assetFile,mountMedia,sig} from './io.mjs';
 import {parseLyrics} from './lyrics.mjs';
 import {home,python,exec,json,save,hash,local,workspace} from './io.mjs';
 export {home,python,exec,json,save,hash,workspace};
@@ -116,7 +117,9 @@ export function build(dir){
   const at=file=>path.join(dir,file),input=json(local(dir,'project.json'));
   folder(dir,'out');
   if(fs.existsSync(at('direction.json')))input.direction=json(local(dir,'direction.json'));
-  const {project,deps:registry,records,known}=linkProject(dir,input);
+  const cloud=fs.existsSync(at('cloud.lock.json'))?resolveCloud(dir):null;
+  const {project,deps:registry,records,known}=linkProject(dir,input,cloud??{});
+  if(cloud)mountMedia(project,cloud.files);
   const {cache,features}=soundtrack(dir,project);
   if(project.beatMap){
     const {seconds,source}=project.beatMap;
@@ -131,8 +134,21 @@ export function build(dir){
     save(at('project.json'),file);
   }
   const data=timeline(project,features,parsed);
+  if(cloud){
+    mountMedia(data,cloud.files);
+    data.cloudBindings=Object.entries(cloud.lock.bindings).map(([id,b])=>{
+      const root=b.entries.find(e=>e.id+'@'+e.version===b.key.replace(/^cloud:/,''))??b.entries[0];
+      return {id,key:b.key,commit:b.commit,params:b.params,category:root.category,purpose:root.purpose,effect:root.effect,
+        source:root.source,license:root.license};
+    });
+  }
   data.bindings=(input.shots??[]).map(s=>{
     const refs=new Set(s.needs??[]);
+    for(const layer of s.fxPlan?.layers??[])if(layer.asset){
+      requireThat(typeof layer.asset==='string'&&Object.hasOwn(cloud?.recipes??project.cloud??{},layer.asset),
+        s.id+' 缺少特效配方 '+layer.asset);
+      refs.add(layer.asset);
+    }
     const add=v=>{if(typeof v==='string'&&v.startsWith('@'))refs.add(v.slice(1).split('~')[0])};
     [s.image,...s.frames??[],...Object.values(s.resources??{}),input.cast?.[s.cast]?.sheet].forEach(add);
     for(const l of s.layers??[])[l.file,l.atlas,l.mask,l.sequence,l.model,...l.frames??[]].forEach(add);
@@ -152,9 +168,15 @@ export function build(dir){
     }
   }
   const files=['web/render.mjs','web/stage.mjs','web/space.mjs','web/lens.mjs','web/export.html','vendor/post.js','vendor/transitions.js','vendor/util.js',
+    'web/cloud-motion.mjs','web/cinematic.mjs','lib/cinematic.mjs','lib/io.mjs',
     'lib/lyrics.mjs','lib/assets.mjs','lib/server.mjs','vendor/wsframes.mjs','lib/project.mjs','lib/layers.mjs','lib/encode.mjs','lib/resume.mjs','lib/music.mjs','lib/jobs.mjs','lib/board.mjs',
     'lib/review.mjs','lib/playback.mjs','lib/issues.mjs','tools/inspect_mv.py','tools/motion.py','package-lock.json','requirements.txt','node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2'];
   const deps={...cache,...registry,lyrics:createHash('sha256').update(raw).digest('hex')};
+  if(cloud){
+    // Only pinned content and authored parameters contribute to the revision.
+    deps['cloud.lock.json']=sig(cloud.lock);
+    deps['cloud.recipes']=sig(cloud.recipes);
+  }
   if(data.shots.some(s=>s.three||s.layers?.some(l=>l.model))){
     files.push(...['build/three.module.js','build/three.core.js','examples/jsm/loaders/GLTFLoader.js','examples/jsm/utils/BufferGeometryUtils.js','examples/jsm/utils/SkeletonUtils.js'].map(p=>'node_modules/three/'+p));
   }
@@ -174,7 +196,7 @@ export function build(dir){
   const missing=[];
   for(const n of data.assets){
     requireThat(safeName(n),'素材路径无效');
-    deps['assets/'+n]=hash(local(dir,'assets/'+n,'assets'));
+    deps['assets/'+n]=hash(assetFile(dir,n,data));
     if(!known.has(n))missing.push(n);
   }
   for(const n of Object.keys(cache.sourceDeps??{}))if(!known.has(n))missing.push(n);
@@ -184,5 +206,7 @@ export function build(dir){
   data.inventory=records.map(({id,version,files,origin,parents})=>({id,version,files:files.map(f=>f.name),origin,parents}));
   const {features:unused,...board}=data;
   save(at('storyboard.json'),{...board,deps});
+  // Attach payloads only after persisting the lightweight storyboard.
+  if(cloud)data.cloud=project.cloud=cloud.recipes;
   return data;
 }

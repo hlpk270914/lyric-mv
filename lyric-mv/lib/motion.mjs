@@ -1,7 +1,7 @@
 import path from 'node:path';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
-import {home,folder,copyOnce,local,json,save,checkId,need,hash,exec} from './io.mjs';
+import {home,folder,copyOnce,local,json,save,checkId,need,hash,exec,assetFile} from './io.mjs';
 import {movementSheet} from './choreography.mjs';
 
 // Discovery never downloads or launches software. A probe or bake explicitly invokes Blender.
@@ -100,7 +100,7 @@ export async function motion(dir,opt={}){
     const available=Object.values(s.resources??{}).filter(v=>/\.glb$/i.test(v));
     const source=field?s.resources?.[field]:s.resources?.actor??(available.length===1?available[0]:null);
     need(Array.isArray(names)&&names.every(x=>typeof x==='string'&&x.trim())&&/\.glb$/i.test(source),s.id+' 请用 motionPlan.resource 指定 resources 下的角色 GLB');
-    if(!models.has(source))models.set(source,glbInfo(local(dir,'assets/'+source,'assets')));
+    if(!models.has(source))models.set(source,glbInfo(assetFile(dir,source,data)));
     for(const name of names)need(models.get(source).clips.some(c=>c.name===name),s.id+' 找不到模型动作 '+name);
     const looping=plan.loops??(a?.loop?[a.clip??models.get(source).clips[0]?.name]:[]);
     need(Array.isArray(looping)&&looping.every(n=>models.get(source).clips.some(c=>c.name===n)),s.id+' loops 需要有效动作名数组');
@@ -118,7 +118,7 @@ export async function motion(dir,opt={}){
     if(!models.size&&!result)console.log('没有声明骨架片段，仅保留逐镜制作建议。');
     for(const [source,model] of models){
       const {verifyRig}=await import('./rig-check.mjs');
-      const report=await verifyRig(local(dir,'assets/'+source,'assets'),{fps:data.project.fps,contacts:contacts.get(source)});
+      const report=await verifyRig(assetFile(dir,source,data),{fps:data.project.fps,contacts:contacts.get(source)});
       model.verification=report;
       for(const c of report.clips){
         if(!c.movingJoints)alerts.push(source+' '+c.name+' 未采到关节变化，核对是否为定格');

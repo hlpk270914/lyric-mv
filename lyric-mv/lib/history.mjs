@@ -5,7 +5,9 @@ import {folder,hash,save,json,need,copyOnce,list,checkId,local,sig,workspace,saf
 const folders=['in','assets','scenes','art'];
 const proofPath=s=>/^out\/(?:board|sample|render)-[A-Za-z0-9_-]+\/[^/]+\.(?:jpeg|jpg|webp|png|json|mp4)$/iu.test(s);
 const permitted=name=>configs.includes(name)||folders.some(f=>name.startsWith(f+'/'))||proofPath(name);
-const configs=['project.json','scene.mjs','direction.json','assets.json','issues.json','production.md'];
+// Only the portable lock belongs to the creative sources. Downloaded objects and
+// optional offline delivery bundles must never enter checkpoint storage.
+const configs=['project.json','scene.mjs','direction.json','assets.json','cloud.lock.json','issues.json','production.md'];
 export function projectSources(dir){
   const files=configs.filter(n=>fs.existsSync(path.join(dir,n)));
   for(const n of folders)if(fs.existsSync(path.join(dir,n)))files.push(...list(dir,n));

@@ -1,5 +1,6 @@
 import {compositor,keyImages,curve,cel} from './stage.mjs';
 import {space} from './space.mjs';
+import {compositeEffects} from './cinematic.mjs';
 import {Post} from '../vendor/post.js';
 import {resolveTransition} from '../vendor/transitions.js';
 
@@ -184,6 +185,7 @@ export async function create(canvas,{width,height,flip=false}){
     const result=styles[styleId(shot)](g,state);
     if(result?.then)throw Error('请在 create() 中预载素材，镜头 draw() 必须同步。');
     g.restore();
+    if(!project.noFX)compositeEffects(g,shot,t,data.cloud);
   }
   function draw(seconds,{clean=false}={}){
     if(!Number.isFinite(seconds)||post.gl.isContextLost())throw Error('无效时间或 GPU 上下文丢失');

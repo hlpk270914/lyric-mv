@@ -9,6 +9,7 @@ import {spawnSync} from 'node:child_process';
 const scripts = path.dirname(fs.realpathSync(fileURLToPath(import.meta.url)));
 const bundle = path.join(scripts,'studio');
 const portable = fs.existsSync(bundle);
+const release = '2.2.0';
 const fail = msg => {throw Error(msg)};
 const read = f => JSON.parse(fs.readFileSync(f,'utf8').replace(/^\uFEFF/,''));
 const sha = file => createHash('sha256').update(fs.readFileSync(file)).digest('hex');
@@ -24,9 +25,24 @@ function checkItem(root,entry) {
     fail('文件校验失败 '+file);
   return p;
 }
+function sourceFiles(){
+  const manifest=path.join(bundle,'manifest.json'),st=fs.lstatSync(manifest);
+  if(!st.isFile()||st.nlink!==1||path.relative(manifest,fs.realpathSync(manifest)))fail('运行清单路径无效');
+  const {format,version,files}=read(manifest);
+  const required=['setup.cmd','mv.mjs','lib/runtime.json','package.json','package-lock.json',
+    'lib/cloud.mjs','lib/cloud-github.mjs','lib/cloud-store.mjs','lib/cinematic.mjs',
+    'web/cinematic.mjs','web/cloud-motion.mjs','docs/CLOUD.md'];
+  if(format!==1||version!==release||!Array.isArray(files)||!required.every(n=>files.some(f=>f.file===n)))
+    fail('运行清单不完整或版本不符，请核对插件');
+  const listed=new Set(files.map(f=>f.file.normalize('NFKC').toLowerCase()));
+  if(listed.size!==files.length)fail('运行清单有同名文件');
+  const {core,tutorials}=read(checkItem(bundle,files.find(f=>f.file==='lib/runtime.json')));
+  if(!Array.isArray(core)||!Array.isArray(tutorials)||![...core,...tutorials].every(n=>files.some(f=>f.file===n)))
+    fail('运行清单缺少核心模块或教学原件');
+  return files;
+}
 function copyTo(base) {
-  const {files}=read(path.join(bundle,'manifest.json'));
-  if(!Array.isArray(files)||!['setup.cmd','mv.mjs','lib/runtime.json','package.json'].every(n=>files.some(f=>f.file===n)))fail('缺少运行文件清单');
+  const files=sourceFiles();
   const parent=fs.realpathSync(path.dirname(base));
   const temp=fs.mkdtempSync(path.join(parent,'.lyric-install-'));
   try{
@@ -52,7 +68,7 @@ function main(args){
   if(!fs.statSync(root).isDirectory())fail('工作区必须是已存在的文件夹');
   if(explicit)args=args.slice(2);
   const [cmd,...rest]=args;
-  if(!cmd||cmd==='--help')return console.log('node start.mjs [--workspace 项目根目录] locate | install | doctor | examples | <mv.mjs 命令与参数>');
+  if(!cmd||cmd==='--help')return console.log('node start.mjs [--workspace 项目根目录] locate | install | doctor | examples | catalog | cloud-use | hydrate | <mv.mjs 命令与参数>');
   if(['install','locate'].includes(cmd)&&rest.length)fail('请把 --workspace 项目根目录 放在命令之前');
   const suite=path.basename(root).toLowerCase()==='lyric-mv'&&fs.existsSync(path.join(root,'mv.mjs'))?root:path.join(root,'lyric-mv');
   if(portable&&isInside(path.resolve(scripts,'../../..'),suite))fail('请用 --workspace 选择插件之外的工作目录');
@@ -63,11 +79,11 @@ function main(args){
   }
   if(path.relative(suite,fs.realpathSync(suite))||!fs.lstatSync(suite).isDirectory())fail('请选择普通制作目录');
   const version=read(path.join(suite,'package.json'));
-  if(version.name!=='lyric-mv'||version.version!=='2.1.0')fail('目标目录已有其他工程或版本，未覆盖。请使用独立项目根目录');
+  if(version.name!=='lyric-mv'||version.version!==release)fail('目标目录已有其他工程或版本，未覆盖。请使用独立项目根目录');
   if(portable){
-    const source=read(path.join(bundle,'manifest.json')).files;
+    const source=sourceFiles();
     try{
-      for(const file of source)if(!file.file.startsWith('examples/moon/source/'))checkItem(suite,file);
+      for(const file of source)if(cmd==='install'||!file.file.startsWith('examples/moon/source/'))checkItem(suite,file);
     }catch(e){fail('现有副本有差异，未覆盖。请另选工作区或核对后在已有制作目录中独立运行 node mv.mjs。'+e.message)}
   }
   const run=(file,args,cwd)=>{

@@ -1,16 +1,26 @@
-# Lyric MV
+# Lyric MV 2.2.0
 
 **一套在本地制作原创音乐影像的工作流，包含 Codex 技能、制作程序与三个可运行的教学工程。**
 
 从一首歌开始，可以先做故事和人物定妆，挑最难的十几秒试拍，再决定全曲的镜头和动作。制作过程会保留素材、镜头表、版本信息与审片记录，方便继续修改。
 
-[下载 2.1.0 插件 ZIP](https://github.com/hlpk270914/lyric-mv/releases/download/v2.1.0/Lyric-MV-2.1.0-plugin.zip) · [下载源码 ZIP](https://github.com/hlpk270914/lyric-mv/releases/download/v2.1.0/Lyric-MV-2.1.0-source.zip) · [SHA256 校验](https://github.com/hlpk270914/lyric-mv/releases/download/v2.1.0/SHA256SUMS.txt) · [制作手册](lyric-mv/README.md) · [美术验收](lyric-mv/ART.md) · [使用范围](lyric-mv/NOTICE.md)
+[中文素材目录](https://github.com/hlpk270914/lyric-mv/tree/assets) · [制作手册](lyric-mv/README.md) · [云端与特效](lyric-mv/docs/CLOUD.md) · [美术验收](lyric-mv/ART.md) · [变更记录](lyric-mv/docs/CHANGELOG.md) · [许可](lyric-mv/NOTICE.md)
 
 ![教学工程《借一盏月光》中的钟表匠眼神原画](lyric-mv/examples/moon/source/assets/iris-e7a8e662e9c80a93.png)
 
 *《借一盏月光》的原画之一。示例使用 AI 辅助绘制的眼神差分、程序合成的音乐和三维机械飞蛾。*
 
-## 2.1.0 新增了什么
+## 2.2.0 云端素材与动画升级
+
+每个镜头可以检索用途、实际效果和预览，选择固定版本，或从零设计。支持独立的特效类别、GPU 星流、光影互动、笔触叠染、开关对照与实际审片。工程仅记录轻量引用，交付核验后回收任务临时目录，旧片按提交恢复。默认的代码安装命令为
+
+```powershell
+git clone --branch main --single-branch --no-tags https://github.com/hlpk270914/lyric-mv.git
+```
+
+当前版本可按[打包说明](DEVELOPMENT.md)构建插件。历史 [2.1.0 发行附件](https://github.com/hlpk270914/lyric-mv/releases/tag/v2.1.0) 不含本次更新。
+
+## 2.1.0 动作与事件特效
 
 拍一段「她跑到窗前，指尖轻触玻璃」。跑步时要看清重心怎样从一只脚移向另一只脚，停下后还要留出发梢回落的时间。切到手部特写，手腕减速，指尖碰上玻璃的那一刻才出现光圈。
 
@@ -30,7 +40,7 @@
 
 建议 Windows x64、Node.js 24（含 npm）、Python 3.12 x64、支持 WebGL2 的 Chrome 或 Edge。首次安装需联网下载依赖及 FFmpeg。请使用新的目录，保留隐藏的 `.agents` 文件夹。
 
-1. 克隆仓库或解压上方的源码包。在同时包含 `.agents` 和 `lyric-mv` 的根目录打开 PowerShell。
+1. 按上面的命令克隆代码分支。在同时包含 `.agents` 和 `lyric-mv` 的根目录打开 PowerShell。
 2. 运行以下命令。安装器会在当前工程内安装依赖并检查桌面环境。
 
 ```powershell
@@ -50,7 +60,7 @@ node .agents/skills/lyric-mv/scripts/start.mjs sample moon --start 9 --seconds 2
 
 ### 使用独立插件
 
-下载文件名以 `-plugin.zip` 结尾的发布附件。支持本地执行与 ZIP 导入的宿主可使用该包。GitHub 自动生成的源码压缩包用于阅读代码及项目安装，目录结构与插件不同。
+使用同版本构建的 `-plugin.zip`。支持本地执行与 ZIP 导入的宿主可使用该包。GitHub 自动生成的源码压缩包用于阅读代码及项目安装，目录结构与插件不同。
 
 也可以将插件解压到空文件夹，在该文件夹打开 PowerShell，按下列命令把运行程序复制到旁边的独立工作区。不要把个人项目保存在插件缓存里。
 

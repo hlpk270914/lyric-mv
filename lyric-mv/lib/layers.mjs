@@ -21,6 +21,10 @@ function validateKeys(obj,id){
 }
 export function validateLayers(s,style,assets,warnings,issues,duration,fps){
   const {id}=s,ids=new Set();
+  if(s.holds!=null)need(Array.isArray(s.holds)&&s.holds.every((h,i)=>
+    finite(h?.from)&&finite(h.until)&&h.from>=0&&h.from<h.until&&h.until<=duration+1e-7&&
+    (!i||h.from>=s.holds[i-1].until)&&typeof h.reason==='string'&&h.reason.trim()),
+    id+' holds 需要不重叠的镜内起止秒数 from、until 和停顿理由 reason');
   validateKeys(s.camera,id);
   curve(s.post?.glow,id+' glow',0,1);
   curve(s.post?.exposure,id+' exposure',.1,3);

@@ -1,4 +1,4 @@
-# Lyric MV 2.1.0 技术架构
+# Lyric MV 2.2.0 技术架构
 
 ## 设计范围
 
@@ -18,6 +18,12 @@
 | 输出与回滚 | `lib/encode.mjs`、`resume.mjs`、`history.mjs`、`jobs.mjs` | 视频按连续区间独立编码，校验每块后无重编码拼接画面，全片音频仅压一次。原画、输入、场景和配置可按哈希快照另存与恢复 |
 | 审片 | `lib/board.mjs`、`gallery.mjs`、`playback.mjs`、`review.mjs`、`issues.mjs`，`tools/inspect_mv.py`、`motion.py` | 每镜图卡、实片解码、放映记录、逐项观察与返修编号绑定版本。未通过仍可查看工作版 |
 | 交付 | `lib/delivery.mjs`、`lib/runtime.json`、`tools/verify.mjs` | 复制必要源码、依赖声明和本曲实际引用的资源及上游原件。生成 HTML、视频、审片和逐项 SHA-256 清单，先验证再生成目标目录 |
+
+## 云端资源与镜头设计
+
+新共享项走 [云端素材](CLOUD.md)。cloud-github 只访问授权仓库，cloud-store 校验受限数据、索引和完整依赖图，cloud 用项目锁、内容摘要和专用目录管理复用。旧 library 只兼容原本的显式本地存取。二进制资源经内存映射提供给预览与混音。只将锁、版本和内容摘要计入分镜与快照，不写临时路径。项目数据中的数值配方在持久化分镜后才挂载。
+
+lib/cinematic 负责逐镜方案、试拍候选和对照片。web/cinematic 提供确定性事件与本地 GPU 合成。正常导出、试拍和时间轴预览使用同一个时钟。
 
 ## 为什么采用这条路径
 

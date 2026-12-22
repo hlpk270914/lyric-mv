@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import path from 'node:path';
 import ffmpeg from 'ffmpeg-static';
-import {hash,need,local,sig,exec,save,json,home,python} from './io.mjs';
+import {hash,need,local,sig,exec,save,json,home,python,assetFile,mediaFile} from './io.mjs';
 const hz=48000;
 const samples=sec=>Math.round(hz*sec);
 const fixed=x=>Number(x.toFixed(7));
@@ -31,7 +31,7 @@ function audioLength(file,digest){
   }
   return lengths.get(digest);
 }
-export function mixPlan(dir,mix,duration){
+export function mixPlan(dir,mix,duration,media){
   const tracks=mix.tracks??[],len=samples(duration);
   need(Array.isArray(tracks)&&tracks.length<=64,'mix.tracks 需要音轨数组，每批最多 64 轨');
   const filters=[],inputs=[],deps={},meta=[];
@@ -50,7 +50,7 @@ export function mixPlan(dir,mix,duration){
   const routes=['[music]'];
   for(const [i,o] of tracks.entries()){
     need(/\.(?:wav|flac|mp3|m4a|ogg|aac|opus|mp4|webm|mov)$/i.test(o.file),'音效文件类型不支持');
-    const file=local(dir,'assets/'+o.file,'assets');
+    const file=assetFile(dir,o.file,media);
     const at=samples(value(o.at,0,0,duration,'音效落点')),start=samples(value(o.trim,0,0,86400,'音效裁入'));
     need(at<len,'音效落在片尾之后');
     deps[o.file]=hash(file);
@@ -70,6 +70,44 @@ export function mixPlan(dir,mix,duration){
     (mix.limiter===false?'':',alimiter=limit=0.94:attack=5:release=65:level=false:latency=1')+
     ',apad=whole_len='+len+',atrim=end_sample='+len+',asetpts=PTS-STARTPTS[out]');
   return {inputs,graph:filters.join(';'),deps,meta,samples:len};
+}
+// Receipts are issued only for a newly encoded mix that uses mounted sound.
+// Never adopt an existing audio.wav on a cache hit, even if it sounds identical.
+const mixReceipt='cloud.mix-cache.json';
+function mixIdentity(dir,cache,mounted){
+  const q=json(local(dir,'project.json')),info=fs.statSync(local(dir,'audio.wav'),{bigint:true});
+  return {project:sig(fs.realpathSync(dir)),source:q.audio,mix:sig(q.mix),lock:hash(local(dir,'cloud.lock.json')),
+    pcm:cache.pcm,music:cache.music,plan:cache.mix,mounted,
+    file:[info.dev,info.ino,info.birthtimeNs,info.mtimeNs,info.size].map(String)};
+}
+export function clearCloudMix(dir,token){
+  const receipt=path.join(dir,mixReceipt);
+  if(!fs.lstatSync(receipt,{throwIfNoEntry:false}))return {cleared:0,residual:0};
+  const assertDelivery=()=>{
+    const p=path.join(dir,'.production.lock'),s=fs.lstatSync(p);
+    need(s.isFile()&&s.nlink===1&&s.size<4096&&!path.relative(p,fs.realpathSync(p)),'任务锁异常');
+    const active=json(p);
+    need(token&&active.token===token&&active.pid===process.pid&&active.command==='deliver','仅限完成交付的当前制作任务');
+  };
+  let size=null;
+  try{
+    assertDelivery();
+    const record=json(local(dir,mixReceipt)),cache=json(local(dir,'cache.json')),file=local(dir,'audio.wav');
+    size=fs.statSync(file).size;
+    need(Array.isArray(record.mounted)&&record.mounted.length&&
+      sig(record)===sig(mixIdentity(dir,cache,record.mounted)),'本曲、锁或合成轨身份发生变化');
+    need(hash(local(dir,record.source,'in'))===cache.source&&hash(local(dir,'music.wav'))===cache.music,
+      '原始音频或基础轨不可验证');
+    for(const [name,digest] of Object.entries(cache.sourceDeps)){
+      if(!record.mounted.includes(name))need(hash(local(dir,'assets/'+name,'assets'))===digest,'本曲音效已改变');
+    }
+    need(hash(file)===cache.pcm,'合成轨已改变');
+    assertDelivery();
+    fs.unlinkSync(local(dir,'audio.wav'));
+    try{fs.unlinkSync(local(dir,mixReceipt))}
+    catch{return {cleared:size,residual:0,reason:'派生记录未移除'}};
+    return {cleared:size,residual:0};
+  }catch(e){return {cleared:0,residual:size,reason:e.message}}
 }
 export function soundtrack(dir,p){
   const at=f=>path.join(dir,f);
@@ -92,8 +130,9 @@ export function soundtrack(dir,p){
   }
   const features=json(analysis);
   let result={...raw,music:cache.music,features:cache.features,pcm:cache.music};
+  let mounted=[];
   if(useMix){
-    const plan=mixPlan(dir,p.mix,features.duration);
+    const plan=mixPlan(dir,p.mix,features.duration,p);
     const mix=sig({graph:plan.graph,deps:plan.deps,music:cache.music});
     if(cache.mix!==mix||!trusted(audio,cache.pcm)){
       const tmp=at('mixing-'+process.pid+'.wav');
@@ -101,10 +140,15 @@ export function soundtrack(dir,p){
         exec(ffmpeg,['-hide_banner','-loglevel','error','-nostdin','-xerror','-n','-i',base,...plan.inputs,
           '-filter_complex',plan.graph,'-map','[out]','-ar',hz,'-ac','2','-c:a','pcm_s16le',tmp]);
         fs.renameSync(tmp,audio);
+        mounted=Object.keys(plan.deps).filter(name=>mediaFile(p,name));
       }finally{if(fs.existsSync(tmp))fs.unlinkSync(tmp)}
     }
     result={...result,mix,pcm:hash(audio),tracks:plan.meta,sourceDeps:plan.deps};
   }
   if(sig(cache)!==sig(result))save(key,result);
+  if(mounted.length){
+    if(fs.existsSync(at(mixReceipt)))local(dir,mixReceipt);
+    save(at(mixReceipt),mixIdentity(dir,result,mounted));
+  }
   return {cache:result,features};
 }

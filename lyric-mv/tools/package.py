@@ -29,7 +29,9 @@ PREFIX = 'skills/lyric-mv/'
 STUDIO = PREFIX + 'scripts/studio/'
 SCHEMA_HASH = '0a4aad95ce337878ad38802ebf0daa3fde76abe3f65400c86bcbb1ec0b3ab883'
 LIMIT_MIB = 1 << 20
-DEFAULT = ROOT / 'Lyric-MV-2.1.0-plugin.zip'
+TUTORIALS_HASH = 'feb07ebeeb531e4a43d1ea4264b9fe36fb57d221e1a5862fed3476c5c9e8b56d'
+OUTPUT = ROOT
+ARCHIVE = 'Lyric-MV-{}-plugin.zip'
 
 
 def require(ok, message):
@@ -56,8 +58,7 @@ def inventory(files):
     return [{'file': k, 'bytes': len(files[k]), 'sha256': digest(files[k])} for k in sorted(files)]
 
 
-def tutorial():
-    pinned = json.loads(content(SPEC, 'tutorials.json'))
+def tutorial(pinned):
     files = {}
     for name, expected in pinned['tutorials'].items():
         require(name.startswith('examples/'), 'Not a tutorial')
@@ -67,17 +68,43 @@ def tutorial():
     return files
 
 
+def check_core(names):
+    # No arbitrary data directories, downloaded recipes, caches or project fixtures.
+    required = {'NOTICE.md', 'lib/cloud.mjs', 'lib/cloud-store.mjs', 'lib/cloud-github.mjs',
+                'lib/cinematic.mjs', 'web/cinematic.mjs', 'web/cloud-motion.mjs', 'docs/CLOUD.md', 'lib/runtime.json', 'vendor/LICENSE',
+                'package.json', 'package-lock.json', 'setup.cmd', 'mv.mjs'}
+    require(required.issubset(names), 'Missing runtime files: ' + ', '.join(sorted(required.difference(names))))
+    fixed = required | {'ART.md', 'README.md', 'NOTICE.md', 'requirements.txt', 'studio.mjs', '启动制作.cmd',
+                        'docs/ARCHITECTURE.md', 'docs/MOTION.md', 'docs/RECIPES.md',
+                        'examples/contact.rig.json', 'examples/direction.json', 'examples/recipe.json',
+                        'examples/install.mjs', 'examples/motion-kit.mjs', 'examples/motion-stage.mjs',
+                        'tools/analyze.py', 'tools/doctor.mjs', 'tools/inspect_mv.py', 'tools/motion.py',
+                        'tools/rig_bake.py', 'tools/verify.mjs'}
+    for name in names:
+        require(name in fixed or re.fullmatch(r'(?:(?:lib|styles|web)/[\w-]+\.mjs|web/(?:index|export)\.html|vendor/[\w-]+\.m?js)', name),
+                'Not a runtime module: ' + name)
+
+
 def sources():
     runtime = json.loads(content(HOME, 'lib/runtime.json'))
-    require(set(runtime['tutorials']) == set(json.loads(content(SPEC,'tutorials.json'))['tutorials']), 'Tutorial list mismatch')
+    check_core(runtime['core'])
+    approved = content(SPEC, 'tutorials.json')
+    require(digest(approved) == TUTORIALS_HASH, 'Review tutorial inventory before distributing')
+    pinned = json.loads(approved)
+    require(sorted(runtime['tutorials']) == sorted(pinned['tutorials']), 'Tutorial list mismatch')
     files = {'plugin.json': content(SPEC, 'plugin.json')}
     for name in ['SKILL.md','agents/openai.yaml','scripts/start.mjs']:
         files[PREFIX + name] = content(SKILL, name)
-    engine = tutorial()
+    engine = tutorial(pinned)
     for name in runtime['core']:
-        require(name not in engine and not name.startswith(('projects/','tests/','library/','packaging/','docs/audit/','showcase/')), name)
+        require(name not in engine, 'Duplicate runtime file: ' + name)
         engine[name] = content(HOME, name)
-    engine['manifest.json'] = encode({'format': 1, 'files': inventory(engine)})
+    version = json.loads(engine['package.json'])['version']
+    lock = json.loads(engine['package-lock.json'])
+    require(re.fullmatch(r'\d+\.\d+\.\d+', version) and version == lock['version'] == lock['packages']['']['version']
+            == json.loads(files['plugin.json'])['version']
+            and f"const release = '{version}';" in files[PREFIX+'scripts/start.mjs'].decode(), 'Version mismatch')
+    engine['manifest.json'] = encode({'format': 1, 'version': version, 'files': inventory(engine)})
     files.update({STUDIO + name: data for name,data in engine.items()})
     files['CHECKSUMS.json'] = encode({'algorithm':'sha256','files':inventory(files)})
     return files
@@ -123,14 +150,14 @@ def metadata(files):
         s = data.decode('utf-8-sig')
         if name.endswith('.json'):
             json.loads(s)
-        require(not re.search(r'(?im)(?<![a-z])(?:[A-Z]:[\\/]|file:///|/Users/|/home/|\.mv-upgrade|sk-[\w-]{35,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)',s), 'Absolute path or private data in '+name)
+        require(not re.search(r'(?im)(?<![a-z])(?:[A-Z]:[\\/]|file:///|/Users/|/home/|\.mv-upgrade|sk-[\w-]{35,}|(?:gh[pousr]|github_pat)_[\w-]{20,}|https?://[^\s/<>]+@github\.com/|-----BEGIN [A-Z ]*PRIVATE KEY-----)',s), 'Absolute path or private data in '+name)
     require([s for s in files if s.endswith('/SKILL.md')] == [PREFIX+'SKILL.md'], 'Ambiguous skills')
     require([s for s in files if s.split('/')[-1]=='plugin.json']==['plugin.json'], 'Ambiguous plugin')
     require(not any(set(s.split('/')) & {'node_modules','projects','.git','history','out','tests','__pycache__','.venv'} for s in files), 'Unwanted file')
     checks = json.loads(files['CHECKSUMS.json'])
     require(checks['algorithm']=='sha256' and checks['files']==inventory({k:v for k,v in files.items() if k!='CHECKSUMS.json'}), 'Bad checksums')
     engine = {k[len(STUDIO):]:v for k,v in files.items() if k.startswith(STUDIO)}
-    require(json.loads(engine.pop('manifest.json'))['files']==inventory(engine), 'Bad runtime inventory')
+    require(json.loads(engine.pop('manifest.json')) == {'format': 1, 'version': plugin['version'], 'files': inventory(engine)}, 'Bad runtime inventory')
     return len(engine)
 
 
@@ -180,7 +207,8 @@ def main():
         result = audit(args.verify.resolve(),payload,args.extract)
     else:
         with tempfile.TemporaryDirectory(prefix='pack-',dir=SPEC) as tmp:
-            target = Path(tmp)/DEFAULT.name
+            output = OUTPUT / ARCHIVE.format(json.loads(payload['plugin.json'])['version'])
+            target = Path(tmp)/output.name
             with zipfile.ZipFile(target,'x') as z:
                 for name in sorted(payload):
                     zi=zipfile.ZipInfo(name, (1980,1,1,0,0,0))
@@ -188,7 +216,7 @@ def main():
                     zi.external_attr=(stat.S_IFREG|0o644)<<16
                     z.writestr(zi,payload[name],compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
             result=audit(target,payload,args.extract)
-            os.replace(target,DEFAULT)
+            os.replace(target,output)
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
 

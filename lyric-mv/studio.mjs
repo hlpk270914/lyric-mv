@@ -121,7 +121,9 @@ async function studio() {
       else if(action==='9')await run('checkpoint',id,'--label',(await ask('版本名（选填）',true))||'save');
       else if(/^d$/i.test(action)){
         const target=(await ask('填写新交付文件夹的路径')).replace(/^"|"$/g,'');
-        await run('deliver',id,'--to',path.resolve(home,target));
+        const pinned=fs.existsSync(path.join(workspace(id),'cloud.lock.json'));
+        const bundle=pinned&&/^y$/i.test(await ask('默认仅附云端锁，影片可离线播放。需嵌入已授权的共享素材供离线编辑时输入 Y（会增加体积）',true));
+        await run('deliver',id,'--to',path.resolve(home,target),...(bundle?['--offline']:[]));
       }else console.log('请输入 1 到 9 或 D。');
     }
   }

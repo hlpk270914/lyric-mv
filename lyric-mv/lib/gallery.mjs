@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {mediaFile} from './io.mjs';
 
 function html(s) {
   return String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
@@ -12,7 +13,8 @@ export function gallery(dir,data,board){
     const info=data.project.cast[person];
     const views=board.rows.filter((_,i)=>data.shots[i].cast===person).map(r=>image(encodeURIComponent(r.png),r.id+' · 无字幕动作帧'));
     cards.push('<section><h2>人物对照　'+html(person)+'</h2><p>'+html(info.design)+'</p><div class="pair">'+
-      image('../../assets/'+encodeURIComponent(info.sheet),'设定图 · 工作区当前素材')+
+      (mediaFile(data,info.sheet)?'<p>云端设定图 '+html(info.sheet)+' · 在工程预览中调取锁定原件。</p>':
+        image('../../assets/'+encodeURIComponent(info.sheet),'设定图 · 工作区当前素材'))+
       views.join('')+
       '</div><p>核对五官、轮廓、服装、体态与受光。点开原图检查手和发丝边缘。</p></section>');
   }

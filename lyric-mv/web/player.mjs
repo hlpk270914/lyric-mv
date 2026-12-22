@@ -172,6 +172,22 @@ async function init(){
       });
     }
     list.append(...rows);
+    if(isShot&&engine.data.cloudBindings?.length){
+      const panel=make('details','cloud');
+      panel.append(make('summary','','锁定素材 · '+engine.data.cloudBindings.length));
+      for(const binding of engine.data.cloudBindings){
+        const item=make('p','','@'+binding.id+' · '+binding.key);
+        item.append(make('span','',binding.purpose),make('span','',binding.effect));
+        const sheet=Object.values(project.cast??{}).find(a=>a.sheet?.startsWith(binding.id+'.'))?.sheet;
+        if(sheet&&engine.data.assets.includes(sheet)){
+          const a=make('a','','打开角色设定图');
+          a.href='/assets/'+encodeURIComponent(sheet);a.target='_blank';a.rel='noopener';
+          item.append(a);
+        }
+        panel.append(item);
+      }
+      list.append(panel);
+    }
     if(timing)refreshMarks();else highlight();
   }
   function highlight(){

@@ -52,9 +52,21 @@ export function openAssets(dir){
   }
   return {book,entry,single,verify};
 }
-export function linkProject(dir,input){
+export function linkProject(dir,input,cloud={}){
   const p=structuredClone(input);
-  const registry=openAssets(dir),{single,entry}=registry;
+  const registry=openAssets(dir),{entry}=registry;
+  const aliases=new Map();
+  for(const id of Object.keys(cloud.lock?.bindings??{}))
+    need(!Object.hasOwn(registry.book.current,id),'云端与本曲素材代号重复，请另选 as '+id);
+  for(const name of Object.keys(cloud.files??{})){
+    const id=path.parse(name).name;
+    need(/^[\p{L}\p{N}][\p{L}\p{N}_-]{0,120}$/u.test(id)&&name===id+path.extname(name)&&kinds.test(name)&&
+      !aliases.has(id)&&!Object.hasOwn(registry.book.current,id),'云端文件别名无效或冲突 '+name);
+    need(!fs.existsSync(path.join(dir,'assets',name)),'云端与本曲素材文件重名，请另选 as '+name);
+    aliases.set(id,name);
+  }
+  const single=key=>typeof key==='string'&&key.startsWith('@')&&aliases.has(key.slice(1))
+    ?aliases.get(key.slice(1)):registry.single(key);
   for(const desc of Object.values(p.cast??{}))desc.sheet=single(desc.sheet);
   for(const s of p.shots??[]){
     if(s.image)s.image=single(s.image);
@@ -81,7 +93,9 @@ export function linkProject(dir,input){
   }
   for(const track of p.mix?.tracks??[])track.file=single(track.file);
   for(const ref of p.direction?.references??[])if(ref.file)ref.file=single(ref.file);
-  return {project:p,...registry.verify()};
+  const verified=registry.verify();
+  for(const name of aliases.values())verified.known.add(name);
+  return {project:p,...verified};
 }
 function sharePaths(){
   const root=folder(home,'library');
@@ -117,10 +131,24 @@ function checkout(book,key,dir){
   book.current[item.id]=ref;
   return item.id;
 }
-export async function ingest(dir,recipeFile){
+export async function ingest(dir,recipeFile,remote){
   const filename=path.resolve(recipeFile),recipe=json(filename);
   need(Array.isArray(recipe.items)&&recipe.items.length,'素材配方需要 items');
-  const root=folder(dir,'assets'),book=readBook(dir),seen=new Set();
+  const book=readBook(dir),seen=new Set();
+  const cloud=recipe.items.filter(op=>op.op==='library'&&typeof op.key==='string'&&op.key.startsWith('cloud:'));
+  if(cloud.length){
+    // One atomic cloud lock update per recipe. Keep the two independent
+    // registries separate so a failed transform cannot half-apply a new lock.
+    need(cloud.length===recipe.items.length,'请为 cloud: 素材单独写一份配方，避免与本曲导入部分生效');
+    for(const op of cloud){
+      const id=checkId(op.as??op.key.slice(6).split('@')[0]);
+      need(!Object.hasOwn(book.current,id)&&!seen.has(id),'代号重复，请另选 as '+id);
+      seen.add(id);
+    }
+    return (await import('./cloud.mjs')).select(dir,cloud,remote);
+  }
+  const root=folder(dir,'assets');
+  const bound=fs.existsSync(path.join(dir,'cloud.lock.json'))?json(local(dir,'cloud.lock.json')).bindings:{};
   const {prepareImage,atlas,clipFrames,parts}=await import('./media.mjs');
   const sharp=(await import('sharp')).default;
   const scratch=fs.mkdtempSync(path.join(dir,'.ingest-'));
@@ -133,10 +161,12 @@ export async function ingest(dir,recipeFile){
     };
     for(const op of recipe.items.flatMap(parts)){
       if(op.op==='library'){
+        need(!Object.hasOwn(bound,String(op.key).split('~')[0]),'代号已被云端素材使用 '+op.key);
         const id=checkout(book,op.key,root);
         need(!seen.has(id),'配方中代号重复 '+id);seen.add(id);continue
       }
       const id=checkId(op.id);
+      need(!Object.hasOwn(bound,id),'代号已被云端素材使用 '+id);
       need(!seen.has(id),'配方中代号重复 '+id);seen.add(id);
       const stage=folder(scratch,id);
       const parentKeys=[...(Array.isArray(op.from)?op.from:op.from?[op.from]:[]),...(op.mask?[op.mask]:[])];
