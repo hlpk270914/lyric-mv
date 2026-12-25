@@ -1,0 +1,10 @@
+{
+  "name": "palimpsest",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/openBook.png",
+    "studio/art/f04.png"
+  ],
+  "prompt": "16:9 landscape widescreen edge-to-edge, an exquisite hand-painted background plate for an original high-budget Japanese theatrical anime. Watercolor and opaque gouache on finely grained illustration board, nuanced colored line, sharp, irregular edges where lit, gorgeous translucent atmospheric perspective, quiet darks, strong luminous midtones, selective fine specks. A convincing sense of extreme scale. No hard 3D modeling or render, no plastic, no image borders, no signature, no text or logo, NO people or creatures anywhere. Silent insert, extreme macro shot: we are looking straight down at one BLANK, ANCIENT, LUMINOUS IVORY PAGE of the book in the reference. It is an entire world in itself. A restrained Japanese anime film gouache painting of luxurious old cream watercolor vellum, with subtle paper tooth and pulpy fibres, cold lilac light drifts in like evening on the FAR LEFT. At far RIGHT and far bottom RIGHT: dark and molten amber lighting glittering like gold leaf that spills in from the edge, and one small beautifully detailed pressed sunflower specimen in the lower right corner cut off by the frame. A few scattered petals along the bottom. A double line of astonishingly delicate, airy, stamped antique-gold star charts and currents of tiny vine scrolls frame the page ONLY along the very edges, cropped by the border of the shot. Do NOT put any illustrations in the middle 80 percent. The whole middle and upper center of the canvas is blank subtly textured vellum with a very gentle wave of illumination moving diagonally from lower right to upper left. Intentionally composed for the animator to write onto it later. A truly blank page. No creases dominating the page. No lettering, typography, symbols, diagrams, words, writing, or figures. Absolutely no book spines, hands, characters, birds, no text anywhere.",
+  "transparent": false
+}

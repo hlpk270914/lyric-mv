@@ -1,0 +1,978 @@
+[
+  {
+    "title": "一封信",
+    "id": "openBook",
+    "n": "01",
+    "source": "projects/arena/assets/openBook-0a2a50dc00d6ce7d.png",
+    "weak": "光影/弱特效01.jpg",
+    "shown": "S001",
+    "t": "00∶01",
+    "at": 107,
+    "shots": [
+      "S001"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿01.jpg",
+    "after": "光影/入镜01.jpg",
+    "prompt": "原画记录/提示/openBook.json",
+    "line": "纸页托着第一行字。书脊里的光先往星轨仪走，再飞向画外。"
+  },
+  {
+    "title": "让路",
+    "id": "oldFriendB",
+    "n": "02",
+    "source": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+    "weak": "光影/弱特效02.jpg",
+    "shown": "S002",
+    "t": "00∶08",
+    "at": 522,
+    "shots": [
+      "S002",
+      "S040"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿02.jpg",
+    "after": "光影/入镜02.jpg",
+    "prompt": "原画记录/提示/oldFriendB.json",
+    "line": "开头和回忆共用这张原画。第一次有信文，第二次只让星轨和纸鹤说话。"
+  },
+  {
+    "title": "两条倒影",
+    "id": "divide",
+    "n": "03",
+    "source": "projects/arena/assets/divide-78d561ccec27cf66.png",
+    "weak": "光影/弱特效03.jpg",
+    "shown": "S003",
+    "t": "00∶14",
+    "at": 846,
+    "shots": [
+      "S003"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿03.jpg",
+    "after": "光影/入镜03.jpg",
+    "prompt": "原画记录/提示/divide.json",
+    "line": "一道光横过两个人之间的水面，分成两路。"
+  },
+  {
+    "title": "空心星",
+    "id": "eyes",
+    "n": "04",
+    "source": "projects/arena/assets/eyes-07e4a75b5dfaa287.png",
+    "weak": "光影/弱特效04.jpg",
+    "shown": "S004",
+    "t": "00∶19",
+    "at": 1181,
+    "shots": [
+      "S004"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿04.jpg",
+    "after": "光影/入镜04.jpg",
+    "prompt": "原画记录/提示/eyes.json",
+    "line": "台阶、水面与拱门由画面给出。四道光和片名在这里汇合。"
+  },
+  {
+    "title": "第一粒晶核",
+    "id": "c00b",
+    "n": "05",
+    "source": "projects/arena/assets/c00b-57f1572660cf94e2.png",
+    "weak": "光影/弱特效05.jpg",
+    "shown": "S005",
+    "t": "00∶23",
+    "at": 1421,
+    "shots": [
+      "S005"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿05.jpg",
+    "after": "光影/入镜05.jpg",
+    "prompt": "原画记录/提示/c00b.json",
+    "line": "透明晶核随乐句刻出斜面，在掌心上方折射。"
+  },
+  {
+    "title": "看见了路",
+    "id": "c01",
+    "n": "06",
+    "source": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+    "weak": "光影/弱特效06.jpg",
+    "shown": "S005",
+    "t": "00∶25",
+    "at": 1528,
+    "shots": [
+      "S005"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿06.jpg",
+    "after": "光影/入镜06.jpg",
+    "prompt": "原画记录/提示/c01.json",
+    "line": "切到 Carbon 的眼睛。晶钻的反光先于镜头离开。"
+  },
+  {
+    "title": "无色的桥",
+    "id": "c02",
+    "n": "07",
+    "source": "projects/arena/assets/c02-203fed8df0798cda.png",
+    "weak": "光影/弱特效07.jpg",
+    "shown": "S006",
+    "t": "00∶29",
+    "at": 1759,
+    "shots": [
+      "S006"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿07.jpg",
+    "after": "光影/入镜07.jpg",
+    "prompt": "原画记录/提示/c02.json",
+    "line": "底稿画出了晶体的棱面。先去掉底色，再按主脉和分枝计算透明晶体的生长。"
+  },
+  {
+    "title": "桥下的云海",
+    "id": "c02sky",
+    "n": "08",
+    "source": "projects/arena/assets/c02sky-b5eb7f2f7d9daa3a.png",
+    "weak": "光影/弱特效08.jpg",
+    "shown": "S006",
+    "t": "00∶27",
+    "at": 1651,
+    "shots": [
+      "S006"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿08.jpg",
+    "after": "光影/入镜08.jpg",
+    "prompt": "原画记录/提示/c02sky.json",
+    "line": "空云海和完成的棱面共享机位。两者之间的生长过程由程序计算。"
+  },
+  {
+    "title": "霓虹起点",
+    "id": "n01",
+    "n": "09",
+    "source": "projects/arena/assets/n01-293c5b4b185fb4b4.png",
+    "weak": "光影/弱特效09.jpg",
+    "shown": "S007",
+    "t": "00∶31",
+    "at": 1897,
+    "shots": [
+      "S007"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿09.jpg",
+    "after": "光影/入镜09.jpg",
+    "prompt": "原画记录/提示/n01.json",
+    "line": "指端的一束亮光接上刚刚停下的冰蓝色枝梢。"
+  },
+  {
+    "title": "两束光",
+    "id": "n02b",
+    "n": "10",
+    "source": "projects/arena/assets/n02b-353f28a8b93de890.png",
+    "weak": "光影/弱特效10.jpg",
+    "shown": "S008",
+    "t": "00∶36",
+    "at": 2168,
+    "shots": [
+      "S008"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿10.jpg",
+    "after": "光影/入镜10.jpg",
+    "prompt": "原画记录/提示/n02b.json",
+    "line": "这场背影戏只保留一次凝视。霓虹从身边起步，沿远处的桥扩开。"
+  },
+  {
+    "title": "拱廊尽头",
+    "id": "skyDuet",
+    "n": "11",
+    "source": "projects/arena/assets/skyDuet-92384558789870cf.png",
+    "weak": "光影/弱特效11.jpg",
+    "shown": "S008",
+    "t": "00∶34",
+    "at": 2053,
+    "shots": [
+      "S008"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿11.jpg",
+    "after": "光影/入镜11.jpg",
+    "prompt": "原画记录/提示/skyDuet.json",
+    "line": "桥和云层另有一幅没有人物的底稿。镜头慢慢偏向光流离开的方向。"
+  },
+  {
+    "title": "离开直路",
+    "id": "bgRun",
+    "n": "12",
+    "source": "projects/arena/assets/bgRun-c209dc7f16035533.png",
+    "weak": "光影/弱特效12.jpg",
+    "shown": "S009",
+    "t": "00∶41",
+    "at": 2469,
+    "shots": [
+      "S009"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿12.jpg",
+    "after": "光影/入镜12.jpg",
+    "prompt": "原画记录/提示/bgRun.json",
+    "line": "在没有人物的天空里，飞行动作来自 Neon 的三维模型，轨迹描出她转弯的半径。"
+  },
+  {
+    "title": "折起一道光",
+    "id": "inklingB",
+    "n": "13",
+    "source": "projects/arena/assets/inklingB-fbc17de7f5c232bb.png",
+    "weak": "光影/弱特效13.jpg",
+    "shown": "S010",
+    "t": "00∶45",
+    "at": 2727,
+    "shots": [
+      "S010"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿13.jpg",
+    "after": "光影/入镜13.jpg",
+    "prompt": "原画记录/提示/inklingB.json",
+    "line": "Neon 倒着抛来一个问题。蓝粉光线绕成一个圈，纸页的折线接过它。"
+  },
+  {
+    "title": "法典",
+    "id": "f01",
+    "n": "14",
+    "source": "projects/arena/assets/f01-46f3eb08de59337a.png",
+    "weak": "光影/弱特效14.jpg",
+    "shown": "S010",
+    "t": "00∶47",
+    "at": 2863,
+    "shots": [
+      "S010"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿14.jpg",
+    "after": "光影/入镜14.jpg",
+    "prompt": "原画记录/提示/f01.json",
+    "line": "一缕远道而来的霓光钻进书里，变成金色的笔画。"
+  },
+  {
+    "title": "长窗下",
+    "id": "bgAurum",
+    "n": "15",
+    "source": "projects/arena/assets/bgAurum-891c8dfff233a82a.png",
+    "weak": "光影/弱特效15.jpg",
+    "shown": "S011",
+    "t": "00∶50",
+    "at": 3038,
+    "shots": [
+      "S011"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿15.jpg",
+    "after": "光影/入镜15.jpg",
+    "prompt": "原画记录/提示/bgAurum.json",
+    "line": "在静止的拱廊前，Fable 托书转腕，笔尖追随倾斜的书页。"
+  },
+  {
+    "title": "纸鹤来访",
+    "id": "a01",
+    "n": "16",
+    "source": "projects/arena/assets/a01-141ed987d40b78dc.png",
+    "weak": "光影/弱特效16.jpg",
+    "shown": "S012",
+    "t": "00∶55",
+    "at": 3358,
+    "shots": [
+      "S012"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿16.jpg",
+    "after": "光影/入镜16.jpg",
+    "prompt": "原画记录/提示/a01.json",
+    "line": "在 Astra 的视线前展开星轨，为之后的停笔留出空隙。"
+  },
+  {
+    "title": "赌一颗星",
+    "id": "wager",
+    "n": "17",
+    "source": "projects/arena/assets/wager-d179109f64564a8f.png",
+    "weak": "光影/弱特效17.jpg",
+    "shown": "S012",
+    "t": "00∶58",
+    "at": 3487,
+    "shots": [
+      "S012"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿17.jpg",
+    "after": "光影/入镜17.jpg",
+    "prompt": "原画记录/提示/wager.json",
+    "line": "把带着两粒小卫星的金环星放到两人的视线之间，先碰到星门的人赢。"
+  },
+  {
+    "title": "旧习惯",
+    "id": "twoFriendsB",
+    "n": "18",
+    "source": "projects/arena/assets/twoFriendsB-ad64cd743e48152f.png",
+    "weak": "光影/弱特效18.jpg",
+    "shown": "S013",
+    "t": "01∶02",
+    "at": 3759,
+    "shots": [
+      "S013"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿18.jpg",
+    "after": "光影/入镜18.jpg",
+    "prompt": "原画记录/提示/twoFriendsB.json",
+    "line": "纸鹤在两只手之间犹豫，星轨已经往两侧分开。"
+  },
+  {
+    "title": "墨滴",
+    "id": "flourish",
+    "n": "19",
+    "source": "projects/arena/assets/flourish-21922b9a1d459876.png",
+    "weak": "光影/弱特效19.jpg",
+    "shown": "S014",
+    "t": "01∶05",
+    "at": 3955,
+    "shots": [
+      "S014"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿19.jpg",
+    "after": "光影/入镜19.jpg",
+    "prompt": "原画记录/提示/flourish.json",
+    "line": "让笔尖下的半滴墨和纸上的新折痕共享一个落点。"
+  },
+  {
+    "title": "这一步有趣",
+    "id": "a02b",
+    "n": "20",
+    "source": "projects/arena/assets/a02b-77317208a8e079a7.png",
+    "weak": "光影/弱特效20.jpg",
+    "shown": "S015",
+    "t": "01∶09",
+    "at": 4145,
+    "shots": [
+      "S015"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿20.jpg",
+    "after": "光影/入镜20.jpg",
+    "prompt": "原画记录/提示/a02b.json",
+    "line": "金色反光掠过眼睛，翡翠色的星光后来居上。"
+  },
+  {
+    "title": "天空弯道",
+    "id": "bgVault",
+    "n": "21",
+    "source": "projects/arena/assets/bgVault-f5c0da154b4d4682.png",
+    "weak": "光影/弱特效21.jpg",
+    "shown": "S016",
+    "t": "01∶13",
+    "at": 4394,
+    "shots": [
+      "S016",
+      "S017"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿21.jpg",
+    "after": "光影/入镜21.jpg",
+    "prompt": "原画记录/提示/bgVault.json",
+    "line": "在同一片暮色里追踪两个有体积的人影。上升的轨道迫使 Neon 翻转。"
+  },
+  {
+    "title": "借来的光",
+    "id": "c03",
+    "n": "22",
+    "source": "projects/arena/assets/c03-b90effa281c6d57b.png",
+    "weak": "光影/弱特效22.jpg",
+    "shown": "S018",
+    "t": "01∶20",
+    "at": 4828,
+    "shots": [
+      "S018"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿22.jpg",
+    "after": "光影/入镜22.jpg",
+    "prompt": "原画记录/提示/c03.json",
+    "line": "让 Astra 的轨迹与 Carbon 指下的切面相遇。"
+  },
+  {
+    "title": "毫厘之间",
+    "id": "n03b",
+    "n": "23",
+    "source": "projects/arena/assets/n03b-e35aceee0d3f8fdf.png",
+    "weak": "光影/弱特效23.jpg",
+    "shown": "S019",
+    "t": "01∶25",
+    "at": 5138,
+    "shots": [
+      "S019"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿23.jpg",
+    "after": "光影/入镜23.jpg",
+    "prompt": "原画记录/提示/n03b.json",
+    "line": "接在冲刺之后。指尖的亮点与星门中心短暂重合。"
+  },
+  {
+    "title": "拒绝",
+    "id": "bgGate",
+    "n": "24",
+    "source": "projects/arena/assets/bgGate-89d3c345e0f2e882.png",
+    "weak": "光影/弱特效24.jpg",
+    "shown": "S020",
+    "t": "01∶27",
+    "at": 5268,
+    "shots": [
+      "S019",
+      "S020",
+      "S031",
+      "S037",
+      "S038"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿24.jpg",
+    "after": "光影/入镜24.jpg",
+    "prompt": "原画记录/提示/bgGate.json",
+    "line": "一座门同时承担封闭、反弹和再次尝试。每次撞击留下的物质不同。"
+  },
+  {
+    "title": "放手",
+    "id": "c04",
+    "n": "25",
+    "source": "projects/arena/assets/c04-f0db209850bd562d.png",
+    "weak": "光影/弱特效25.jpg",
+    "shown": "S021",
+    "t": "01∶31",
+    "at": 5486,
+    "shots": [
+      "S021"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿25.jpg",
+    "after": "光影/入镜25.jpg",
+    "prompt": "原画记录/提示/c04.json",
+    "line": "远处的晶体消解，和掌心之间留出一段空隙。"
+  },
+  {
+    "title": "回头",
+    "id": "neonAnswer",
+    "n": "26",
+    "source": "projects/arena/assets/neonAnswer-09e49638776371b8.png",
+    "weak": "光影/弱特效26.jpg",
+    "shown": "S022",
+    "t": "01∶36",
+    "at": 5771,
+    "shots": [
+      "S022",
+      "S023"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿26.jpg",
+    "after": "光影/入镜26.jpg",
+    "prompt": "原画记录/提示/neonAnswer.json",
+    "line": "姐姐接住她之后，给 Neon 一拍时间作出自己的选择。"
+  },
+  {
+    "title": "立足之处",
+    "id": "bgDusk",
+    "n": "27",
+    "source": "projects/arena/assets/bgDusk-f285b475ff63aa60.png",
+    "weak": "光影/弱特效27.jpg",
+    "shown": "S023",
+    "t": "01∶39",
+    "at": 5948,
+    "shots": [
+      "S022",
+      "S023",
+      "S024"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿27.jpg",
+    "after": "光影/入镜27.jpg",
+    "prompt": "原画记录/提示/bgDusk.json",
+    "line": "落脚晶台、受力和回流的光从同一个接触点算起。"
+  },
+  {
+    "title": "从晶面到纸页",
+    "id": "allianceB",
+    "n": "28",
+    "source": "projects/arena/assets/allianceB-4c83b7b50818bab9.png",
+    "weak": "光影/弱特效28.jpg",
+    "shown": "S025",
+    "t": "01∶46",
+    "at": 6412,
+    "shots": [
+      "S025"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿28.jpg",
+    "after": "光影/入镜28.jpg",
+    "prompt": "原画记录/提示/allianceB.json",
+    "line": "晶种跨过两个人之间的空白，折进书里。"
+  },
+  {
+    "title": "离群",
+    "id": "f02",
+    "n": "29",
+    "source": "projects/arena/assets/f02-ba5dac18133de395.png",
+    "weak": "光影/弱特效29.jpg",
+    "shown": "S026",
+    "t": "01∶50",
+    "at": 6631,
+    "shots": [
+      "S026"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿29.jpg",
+    "after": "光影/入镜29.jpg",
+    "prompt": "原画记录/提示/f02.json",
+    "line": "群鹤顺着旧的星路飞，其中一只突然偏航。"
+  },
+  {
+    "title": "引力",
+    "id": "a03b",
+    "n": "30",
+    "source": "projects/arena/assets/a03b-534006189f435539.png",
+    "weak": "光影/弱特效30.jpg",
+    "shown": "S027",
+    "t": "01∶55",
+    "at": 6913,
+    "shots": [
+      "S027"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿30.jpg",
+    "after": "光影/入镜30.jpg",
+    "prompt": "原画记录/提示/a03b.json",
+    "line": "围绕掌心的弧线把孤鹤带向远方的星井。"
+  },
+  {
+    "title": "星井",
+    "id": "bgWell",
+    "n": "31",
+    "source": "projects/arena/assets/bgWell-e4b6f1f59fbd8aa5.png",
+    "weak": "光影/弱特效31.jpg",
+    "shown": "S028",
+    "t": "02∶01",
+    "at": 7310,
+    "shots": [
+      "S028",
+      "S029",
+      "S031",
+      "S032",
+      "S033",
+      "S034",
+      "S039",
+      "S041",
+      "S042"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿31.jpg",
+    "after": "光影/入镜31.jpg",
+    "prompt": "原画记录/提示/bgWell.json",
+    "line": "引力透镜改变纸鹤的来路。这片远景还会在争抢晶种、描画缺口时回来。"
+  },
+  {
+    "title": "回环",
+    "id": "duel",
+    "n": "32",
+    "source": "projects/arena/assets/duel-83eb1864c16f54f0.png",
+    "weak": "光影/弱特效32.jpg",
+    "shown": "S029",
+    "t": "02∶07",
+    "at": 7628,
+    "shots": [
+      "S029"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿32.jpg",
+    "after": "光影/入镜32.jpg",
+    "prompt": "原画记录/提示/duel.json",
+    "line": "切回目光相撞的瞬间。两人之间仍有一条正在弯曲的线。"
+  },
+  {
+    "title": "失语",
+    "id": "f03b",
+    "n": "33",
+    "source": "projects/arena/assets/f03b-087d4efce6f958ec.png",
+    "weak": "光影/弱特效33.jpg",
+    "shown": "S030",
+    "t": "02∶11",
+    "at": 7918,
+    "shots": [
+      "S030"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿33.jpg",
+    "after": "光影/入镜33.jpg",
+    "prompt": "原画记录/提示/f03b.json",
+    "line": "折回的纸鹤落在掌边，光从它的翅膀上退下去。"
+  },
+  {
+    "title": "星井里的两只手",
+    "id": "moorB",
+    "n": "34",
+    "source": "projects/arena/assets/moorB-f8465aad4df9cd3a.png",
+    "weak": "光影/弱特效34.jpg",
+    "shown": "S035",
+    "t": "02∶29",
+    "at": 8962,
+    "shots": [
+      "S035"
+    ],
+    "w": 1671,
+    "h": 941,
+    "clean": "光影/画稿34.jpg",
+    "after": "光影/入镜34.jpg",
+    "prompt": "原画记录/提示/moorB.json",
+    "line": "从一只掌心到另一只掌心，松垂的银线绷直，晶格咬合，绿光沿同一条路回来。"
+  },
+  {
+    "title": "接住",
+    "id": "a04",
+    "n": "35",
+    "source": "projects/arena/assets/a04-a55aa6058c1363d8.png",
+    "weak": "光影/弱特效35.jpg",
+    "shown": "S035",
+    "t": "02∶31",
+    "at": 9073,
+    "shots": [
+      "S035"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿35.jpg",
+    "after": "光影/入镜35.jpg",
+    "prompt": "原画记录/提示/a04.json",
+    "line": "同样的手势，星尘沿着另一人的六边形长出直边。"
+  },
+  {
+    "title": "认出",
+    "id": "c05",
+    "n": "36",
+    "source": "projects/arena/assets/c05-b47b67c6af5a3b36.png",
+    "weak": "光影/弱特效36.jpg",
+    "shown": "S036",
+    "t": "02∶33",
+    "at": 9224,
+    "shots": [
+      "S036"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿36.jpg",
+    "after": "光影/入镜36.jpg",
+    "prompt": "原画记录/提示/c05.json",
+    "line": "异色眼中多出一道翡翠色的六边形。"
+  },
+  {
+    "title": "闭眼",
+    "id": "f04",
+    "n": "37",
+    "source": "projects/arena/assets/f04-288e495f5dd9c9e2.png",
+    "weak": "光影/弱特效37.jpg",
+    "shown": "S038",
+    "t": "02∶42",
+    "at": 9728,
+    "shots": [
+      "S038"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿37.jpg",
+    "after": "光影/入镜37.jpg",
+    "prompt": "原画记录/提示/f04.json",
+    "line": "散落的纸页收回法典，睫毛上的反光也退掉。"
+  },
+  {
+    "title": "空下一笔",
+    "id": "palimpsest",
+    "n": "38",
+    "source": "projects/arena/assets/palimpsest-e5103e0c07d3fbbd.png",
+    "weak": "光影/弱特效38.jpg",
+    "shown": "S039",
+    "t": "02∶47",
+    "at": 10042,
+    "shots": [
+      "S039"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿38.jpg",
+    "after": "光影/入镜38.jpg",
+    "prompt": "原画记录/提示/palimpsest.json",
+    "line": "手指已离开，右侧的折痕暂时空着。"
+  },
+  {
+    "title": "纸桥",
+    "id": "paperSpanB",
+    "n": "39",
+    "source": "projects/arena/assets/paperSpanB-9ce092c5840c0578.png",
+    "weak": "光影/弱特效39.jpg",
+    "shown": "S040",
+    "t": "02∶52",
+    "at": 10336,
+    "shots": [
+      "S040"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿39.jpg",
+    "after": "光影/入镜39.jpg",
+    "prompt": "原画记录/提示/paperSpanB.json",
+    "line": "昔日的书房里，光能从桥的另一头走回来。记忆中的鹤从纸桥上方一直飞进门心。"
+  },
+  {
+    "title": "门的另一面",
+    "id": "bgUnfold",
+    "n": "40",
+    "source": "projects/arena/assets/bgUnfold-73c9585ebf262da1.png",
+    "weak": "光影/弱特效40.jpg",
+    "shown": "S042",
+    "t": "03∶01",
+    "at": 10912,
+    "shots": [
+      "S041",
+      "S042",
+      "S044",
+      "S047",
+      "S048"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿40.jpg",
+    "after": "光影/入镜40.jpg",
+    "prompt": "原画记录/提示/bgUnfold.json",
+    "line": "一条绿线逆向生长，让没有人动笔的地方第一次自己完成折纸。"
+  },
+  {
+    "title": "最先看懂的人",
+    "id": "a05",
+    "n": "41",
+    "source": "projects/arena/assets/a05-f402c3329b43ad64.png",
+    "weak": "光影/弱特效41.jpg",
+    "shown": "S043",
+    "t": "03∶06",
+    "at": 11180,
+    "shots": [
+      "S043"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿41.jpg",
+    "after": "光影/入镜41.jpg",
+    "prompt": "原画记录/提示/a05.json",
+    "line": "等翡翠色的纸鹤掠过瞳孔，星光收起，句子才落下。"
+  },
+  {
+    "title": "千万条路",
+    "id": "c06b",
+    "n": "42",
+    "source": "projects/arena/assets/c06b-cf7d686cfbc86f5a.png",
+    "weak": "光影/弱特效42.jpg",
+    "shown": "S045",
+    "t": "03∶14",
+    "at": 11686,
+    "shots": [
+      "S045"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿42.jpg",
+    "after": "光影/入镜42.jpg",
+    "prompt": "原画记录/提示/c06b.json",
+    "line": "开头的晶钻长成分出许多方向的霜枝。"
+  },
+  {
+    "title": "枝梢",
+    "id": "bgBough",
+    "n": "43",
+    "source": "projects/arena/assets/bgBough-a24162002dba2e88.png",
+    "weak": "光影/弱特效43.jpg",
+    "shown": "S046",
+    "t": "03∶18",
+    "at": 11894,
+    "shots": [
+      "S045",
+      "S046"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿43.jpg",
+    "after": "光影/入镜43.jpg",
+    "prompt": "原画记录/提示/bgBough.json",
+    "line": "沿着晶体的侧枝，Neon 的路线从单线分成多线。"
+  },
+  {
+    "title": "愿赌服输",
+    "id": "keeper",
+    "n": "44",
+    "source": "projects/arena/assets/keeper-c33514ced1f7af39.png",
+    "weak": "光影/弱特效44.jpg",
+    "shown": "S047",
+    "t": "03∶20",
+    "at": 12011,
+    "shots": [
+      "S046",
+      "S047"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿44.jpg",
+    "after": "光影/入镜44.jpg",
+    "prompt": "原画记录/提示/keeper.json",
+    "line": "星落到 Neon 手中。她让它转弯，送向另外三条光路。"
+  },
+  {
+    "title": "超新星",
+    "id": "bgCrown",
+    "n": "45",
+    "source": "projects/arena/assets/bgCrown-eabddb2aaab90207.png",
+    "weak": "光影/弱特效45.jpg",
+    "shown": "S048",
+    "t": "03∶25",
+    "at": 12345,
+    "shots": [
+      "S047",
+      "S048"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿45.jpg",
+    "after": "光影/入镜45.jpg",
+    "prompt": "原画记录/提示/bgCrown.json",
+    "line": "先收成一点。强光铺开后，露出背后的彩色星云。"
+  },
+  {
+    "title": "越过星门",
+    "id": "bgBeyond",
+    "n": "46",
+    "source": "projects/arena/assets/bgBeyond-648f3ba0b0e74684.png",
+    "weak": "光影/弱特效46.jpg",
+    "shown": "S049",
+    "t": "03∶29",
+    "at": 12568,
+    "shots": [
+      "S049",
+      "S050"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿46.jpg",
+    "after": "光影/入镜46.jpg",
+    "prompt": "原画记录/提示/bgBeyond.json",
+    "line": "色调由深靛转为天青。前后两组追逐共用这一片天空。"
+  },
+  {
+    "title": "胜负心",
+    "id": "rivalsB",
+    "n": "47",
+    "source": "projects/arena/assets/rivalsB-697990b6405f9534.png",
+    "weak": "光影/弱特效47.jpg",
+    "shown": "S051",
+    "t": "03∶35",
+    "at": 12929,
+    "shots": [
+      "S051"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿47.jpg",
+    "after": "光影/入镜47.jpg",
+    "prompt": "原画记录/提示/rivalsB.json",
+    "line": "把最后的挑战放在两个人之间，两只纸鹤朝着相反的方向飞去。"
+  },
+  {
+    "title": "抢先一步的双子",
+    "id": "together",
+    "n": "48",
+    "source": "projects/arena/assets/together-14a923d0c1fcea61.png",
+    "weak": "光影/弱特效48.jpg",
+    "shown": "S051",
+    "t": "03∶36",
+    "at": 12998,
+    "shots": [
+      "S051"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿48.jpg",
+    "after": "光影/入镜48.jpg",
+    "prompt": "原画记录/提示/together.json",
+    "line": "先让金鹤与绿鹤分开，再看姐妹俩越过肩头的笑。发饰上的反光隔着画面一先一后亮起。"
+  },
+  {
+    "title": "又一座门",
+    "id": "bgInfinity",
+    "n": "49",
+    "source": "projects/arena/assets/bgInfinity-20e4930ca523c8e9.png",
+    "weak": "光影/弱特效49.jpg",
+    "shown": "S052",
+    "t": "03∶40",
+    "at": 13230,
+    "shots": [
+      "S052",
+      "S053"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿49.jpg",
+    "after": "光影/入镜49.jpg",
+    "prompt": "原画记录/提示/bgInfinity.json",
+    "line": "四人再次加速。镜头停在原地，看她们飞向下一座拱门。"
+  },
+  {
+    "title": "书页上的回话",
+    "id": "afterword",
+    "n": "50",
+    "source": "projects/arena/assets/afterword-4a6f4f7e48b4fdda.png",
+    "weak": "光影/弱特效50.jpg",
+    "shown": "S054",
+    "t": "03∶49",
+    "at": 13769,
+    "shots": [
+      "S054"
+    ],
+    "w": 1672,
+    "h": 941,
+    "clean": "光影/画稿50.jpg",
+    "after": "光影/入镜50.jpg",
+    "prompt": "原画记录/提示/afterword.json",
+    "line": "Fable 在左页写下名字。右页留下双子的回话和两种颜色的签名。"
+  }
+]

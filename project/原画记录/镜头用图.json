@@ -1,0 +1,788 @@
+[
+  {
+    "id": "S001",
+    "view": "folio",
+    "active": 0,
+    "painted": 350,
+    "names": [
+      "openBook"
+    ],
+    "all": [
+      "openBook"
+    ],
+    "desc": [
+      "星轨仪上的空心星吐出一页折纸"
+    ]
+  },
+  {
+    "id": "S002",
+    "view": "vow",
+    "active": 0,
+    "painted": 321,
+    "names": [
+      "oldFriendB"
+    ],
+    "all": [
+      "oldFriendB"
+    ],
+    "desc": [
+      "每次纸鹤起飞之前，另一双手已经为它让路"
+    ]
+  },
+  {
+    "id": "S003",
+    "view": "fission",
+    "active": 0,
+    "painted": 327,
+    "names": [
+      "divide"
+    ],
+    "all": [
+      "divide"
+    ],
+    "desc": [
+      "投影在水面分成两条，各奔一边"
+    ]
+  },
+  {
+    "id": "S004",
+    "view": "arena",
+    "active": 0,
+    "painted": 327,
+    "names": [
+      "eyes"
+    ],
+    "all": [
+      "eyes"
+    ],
+    "desc": [
+      "四座起点的光在空心星前第一次相遇"
+    ]
+  },
+  {
+    "id": "S005",
+    "view": "seed",
+    "active": 0,
+    "painted": 246,
+    "names": [
+      "c00b",
+      "c01"
+    ],
+    "all": [
+      "c00b",
+      "c01"
+    ],
+    "desc": [
+      "掌心先有一粒逆着风落下的光",
+      "成核，确认下一步"
+    ]
+  },
+  {
+    "id": "S006",
+    "view": "lattice",
+    "active": 0,
+    "painted": 244,
+    "names": [
+      "c02"
+    ],
+    "all": [
+      "c02",
+      "c02sky"
+    ],
+    "desc": [
+      "Carbon 让无色棱桥长出岔路。她告诉妹妹，这一段是给她回来的。"
+    ]
+  },
+  {
+    "id": "S007",
+    "view": "wink",
+    "active": 0,
+    "painted": 164,
+    "names": [
+      "n01"
+    ],
+    "all": [
+      "n01"
+    ],
+    "desc": [
+      "Neon 眨眼，自信地拒绝退路。一个光点从指尖出发。"
+    ]
+  },
+  {
+    "id": "S008",
+    "view": "ignition",
+    "active": 0,
+    "painted": 327,
+    "names": [
+      "n02b"
+    ],
+    "all": [
+      "n02b",
+      "skyDuet"
+    ],
+    "desc": [
+      "双子并肩看向同一个目标，蓝光和粉光先并线，再分头奔向穹顶"
+    ]
+  },
+  {
+    "id": "S009",
+    "view": "skate",
+    "active": 328,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgRun"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S010",
+    "view": "receive",
+    "active": 0,
+    "painted": 328,
+    "names": [
+      "inklingB",
+      "f01"
+    ],
+    "all": [
+      "inklingB",
+      "f01"
+    ],
+    "desc": [
+      "Neon 倒悬在书页上方，想知道 Fable 能不能折起一道光。",
+      "把双子送到书上的脉冲读成一串能够改变轨道的笔画"
+    ]
+  },
+  {
+    "id": "S011",
+    "view": "inscribe",
+    "active": 326,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgAurum"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S012",
+    "view": "orbits",
+    "active": 0,
+    "painted": 327,
+    "names": [
+      "a01",
+      "wager"
+    ],
+    "all": [
+      "a01",
+      "wager"
+    ],
+    "desc": [
+      "话音未落，一圈星尘已经赶到纸鹤前面",
+      "Neon 和 Astra 打赌。谁先碰到门，星星就归谁。"
+    ]
+  },
+  {
+    "id": "S013",
+    "view": "recognize",
+    "active": 0,
+    "painted": 246,
+    "names": [
+      "twoFriendsB"
+    ],
+    "all": [
+      "twoFriendsB"
+    ],
+    "desc": [
+      "Astra 早早让开通道，纸鹤在两人之间停了半拍"
+    ]
+  },
+  {
+    "id": "S014",
+    "view": "amend",
+    "active": 0,
+    "painted": 204,
+    "names": [
+      "flourish"
+    ],
+    "all": [
+      "flourish"
+    ],
+    "desc": [
+      "空中折纸打开，笔尖滴出一个未说完的转向"
+    ]
+  },
+  {
+    "id": "S015",
+    "view": "smile",
+    "active": 0,
+    "painted": 164,
+    "names": [
+      "a02b"
+    ],
+    "all": [
+      "a02b"
+    ],
+    "desc": [
+      "虹膜先映出折纸的金光，翡翠随后向外满溢"
+    ]
+  },
+  {
+    "id": "S016",
+    "view": "intercept",
+    "active": 245,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgVault"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S017",
+    "view": "somersault",
+    "active": 246,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgVault"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S018",
+    "view": "prism",
+    "active": 0,
+    "painted": 245,
+    "names": [
+      "c03"
+    ],
+    "all": [
+      "c03"
+    ],
+    "desc": [
+      "Neon 冲过的曲线上还留着翠色。Carbon 在棱镜尖截住一缕，把它折成通向星门的捷径。"
+    ]
+  },
+  {
+    "id": "S019",
+    "view": "threshold",
+    "active": 144,
+    "painted": 101,
+    "names": [
+      "n03b"
+    ],
+    "all": [
+      "n03b",
+      "bgGate"
+    ],
+    "desc": [
+      "食指前一毫米，门先亮了一瞬，随后中央凹了进去"
+    ]
+  },
+  {
+    "id": "S020",
+    "view": "reject",
+    "active": 165,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgGate"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S021",
+    "view": "decision",
+    "active": 0,
+    "painted": 163,
+    "names": [
+      "c04"
+    ],
+    "all": [
+      "c04"
+    ],
+    "desc": [
+      "Carbon 松开通向星门的最后一块晶体，碎片掉进下方的缺口"
+    ]
+  },
+  {
+    "id": "S022",
+    "view": "catch",
+    "active": 194,
+    "painted": 51,
+    "names": [
+      "neonAnswer"
+    ],
+    "all": [
+      "neonAnswer",
+      "bgDusk"
+    ],
+    "desc": [
+      "落到姐姐做的地面上，Neon 接住了泪光。她想把这条路还给 Carbon。"
+    ]
+  },
+  {
+    "id": "S023",
+    "view": "return",
+    "active": 202,
+    "painted": 44,
+    "names": [
+      "neonAnswer"
+    ],
+    "all": [
+      "neonAnswer",
+      "bgDusk"
+    ],
+    "desc": [
+      "落到姐姐做的地面上，Neon 接住了泪光。她想把这条路还给 Carbon。"
+    ]
+  },
+  {
+    "id": "S024",
+    "view": "lift",
+    "active": 246,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgDusk"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S025",
+    "view": "alliance",
+    "active": 0,
+    "painted": 245,
+    "names": [
+      "allianceB"
+    ],
+    "all": [
+      "allianceB"
+    ],
+    "desc": [
+      "Carbon 把晶种分给 Fable，请她给纸鹤也留一条归路。光沿着晶体的切面折出一只翅膀。"
+    ]
+  },
+  {
+    "id": "S026",
+    "view": "flock",
+    "active": 0,
+    "painted": 224,
+    "names": [
+      "f02"
+    ],
+    "all": [
+      "f02"
+    ],
+    "desc": [
+      "群鹤遵从熟悉的路径，携带晶核的一只却忽然折向星井"
+    ]
+  },
+  {
+    "id": "S027",
+    "view": "well",
+    "active": 0,
+    "painted": 308,
+    "names": [
+      "a03b"
+    ],
+    "all": [
+      "a03b"
+    ],
+    "desc": [
+      "Astra 没有放走这只蓝翅鸟。她抽出晶体的光，使飞过掌心的金线弯回起点。"
+    ]
+  },
+  {
+    "id": "S028",
+    "view": "distort",
+    "active": 204,
+    "painted": 123,
+    "names": [
+      "bgWell"
+    ],
+    "all": [
+      "bgWell"
+    ],
+    "desc": [
+      "越过她的指尖，纸鹤所走的直线第一次完整地折回出发点。"
+    ]
+  },
+  {
+    "id": "S029",
+    "view": "answer",
+    "active": 175,
+    "painted": 152,
+    "names": [
+      "duel"
+    ],
+    "all": [
+      "duel",
+      "bgWell"
+    ],
+    "desc": [
+      "一个人看见了挡路的圆，另一个人看见的却是纸鹤返回的路线。"
+    ]
+  },
+  {
+    "id": "S030",
+    "view": "refuse",
+    "active": 0,
+    "painted": 307,
+    "names": [
+      "f03b"
+    ],
+    "all": [
+      "f03b"
+    ],
+    "desc": [
+      "纸鹤回到 Fable 掌心，羽翼从暖色冷却成素纸，她没有再往前送。"
+    ]
+  },
+  {
+    "id": "S031",
+    "view": "lock",
+    "active": 122,
+    "painted": 103,
+    "names": [
+      "bgGate"
+    ],
+    "all": [
+      "bgGate",
+      "bgWell"
+    ],
+    "desc": [
+      "收紧的星轨缠住了四瓣空心星，每一条金线都被牵回一点。"
+    ]
+  },
+  {
+    "id": "S032",
+    "view": "slalom",
+    "active": 164,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgWell"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S033",
+    "view": "bank",
+    "active": 246,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgWell"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S034",
+    "view": "bruise",
+    "active": 245,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgWell"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S035",
+    "view": "borrow",
+    "active": 0,
+    "painted": 245,
+    "names": [
+      "moorB",
+      "a04"
+    ],
+    "all": [
+      "moorB",
+      "a04"
+    ],
+    "desc": [
+      "Carbon 在坠落的星井里朝对手伸手，银色索线拉直了两人的距离。",
+      "这次回到相同的掌心是一颗蓝晶，Astra 让轨道沿晶格展开成直线。"
+    ]
+  },
+  {
+    "id": "S036",
+    "view": "nod",
+    "active": 0,
+    "painted": 164,
+    "names": [
+      "c05"
+    ],
+    "all": [
+      "c05"
+    ],
+    "desc": [
+      "Carbon 一眼就认出了自己的办法。她只提醒 Astra，欠妹妹的那颗星得还。"
+    ]
+  },
+  {
+    "id": "S037",
+    "view": "lastpage",
+    "active": 250,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgGate"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S038",
+    "view": "silence",
+    "active": 99,
+    "painted": 141,
+    "names": [
+      "f04"
+    ],
+    "all": [
+      "f04",
+      "bgGate"
+    ],
+    "desc": [
+      "断笔前的那口呼吸，星门的光逐丝从她的头发退回书脊。"
+    ]
+  },
+  {
+    "id": "S039",
+    "view": "blank",
+    "active": 182,
+    "painted": 145,
+    "names": [
+      "palimpsest"
+    ],
+    "all": [
+      "palimpsest",
+      "bgWell"
+    ],
+    "desc": [
+      "金色的指痕留在纸上。星星右侧的缺口，足以容下一句回答。"
+    ]
+  },
+  {
+    "id": "S040",
+    "view": "memory",
+    "active": 0,
+    "painted": 327,
+    "names": [
+      "oldFriendB",
+      "paperSpanB"
+    ],
+    "all": [
+      "oldFriendB",
+      "paperSpanB"
+    ],
+    "desc": [
+      "每次纸鹤起飞之前，另一双手已经为它让路",
+      "还有一段回忆。Carbon 用一张纸搭了座桥，一束光从另一端走回来。"
+    ]
+  },
+  {
+    "id": "S041",
+    "view": "unfold",
+    "active": 0,
+    "painted": 328,
+    "names": [
+      "bgUnfold"
+    ],
+    "all": [
+      "bgUnfold",
+      "bgWell"
+    ],
+    "desc": [
+      "金鹤摊平成纸张，折痕透进夜空。没有手伸过来，右侧的缺口却由反方向续上，折出的绿鹤逆向飞出。"
+    ]
+  },
+  {
+    "id": "S042",
+    "view": "impossible",
+    "active": 0,
+    "painted": 205,
+    "names": [
+      "bgUnfold"
+    ],
+    "all": [
+      "bgUnfold",
+      "bgWell"
+    ],
+    "desc": [
+      "金鹤摊平成纸张，折痕透进夜空。没有手伸过来，右侧的缺口却由反方向续上，折出的绿鹤逆向飞出。"
+    ]
+  },
+  {
+    "id": "S043",
+    "view": "understand",
+    "active": 0,
+    "painted": 328,
+    "names": [
+      "a05"
+    ],
+    "all": [
+      "a05"
+    ],
+    "desc": [
+      "新生的绿鹤从虹膜前逆行掠过。只有在她认出它以后，才落下那句旧友的旁白。"
+    ]
+  },
+  {
+    "id": "S044",
+    "view": "reply",
+    "active": 286,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgUnfold"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S045",
+    "view": "bridge",
+    "active": 0,
+    "painted": 205,
+    "names": [
+      "c06b"
+    ],
+    "all": [
+      "c06b",
+      "bgBough"
+    ],
+    "desc": [
+      "Carbon 再次托起同一颗晶石，却把一道桥拆成成千上万条可走的路。"
+    ]
+  },
+  {
+    "id": "S046",
+    "view": "light",
+    "active": 144,
+    "painted": 60,
+    "names": [
+      "keeper"
+    ],
+    "all": [
+      "keeper",
+      "bgBough"
+    ],
+    "desc": [
+      "Astra 兑现约定。Neon 让赢来的星离开掌心，送向四条路相接的地方。"
+    ]
+  },
+  {
+    "id": "S047",
+    "view": "inhalation",
+    "active": 0,
+    "painted": 163,
+    "names": [
+      "keeper",
+      "bgCrown"
+    ],
+    "all": [
+      "keeper",
+      "bgCrown",
+      "bgUnfold"
+    ],
+    "desc": [
+      "Astra 兑现约定。Neon 让赢来的星离开掌心，送向四条路相接的地方。",
+      "四种颜色卷入同一颗星。停一口气，光沿四条来路喷涌而出，缝里是另一片天。"
+    ]
+  },
+  {
+    "id": "S048",
+    "view": "supernova",
+    "active": 0,
+    "painted": 246,
+    "names": [
+      "bgCrown"
+    ],
+    "all": [
+      "bgCrown",
+      "bgUnfold"
+    ],
+    "desc": [
+      "四种颜色卷入同一颗星。停一口气，光沿四条来路喷涌而出，缝里是另一片天。"
+    ]
+  },
+  {
+    "id": "S049",
+    "view": "parallel",
+    "active": 204,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgBeyond"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S050",
+    "view": "wings",
+    "active": 205,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgBeyond"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S051",
+    "view": "salute",
+    "active": 0,
+    "painted": 245,
+    "names": [
+      "rivalsB",
+      "together"
+    ],
+    "all": [
+      "rivalsB",
+      "together"
+    ],
+    "desc": [
+      "两只纸鹤从同一个点分开，Fable 承认自己还是想赢。",
+      "姐妹俩早已抢先一步，回头等旧友追来。"
+    ]
+  },
+  {
+    "id": "S052",
+    "view": "race",
+    "active": 245,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgInfinity"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S053",
+    "view": "horizon",
+    "active": 123,
+    "painted": 0,
+    "names": [],
+    "all": [
+      "bgInfinity"
+    ],
+    "desc": []
+  },
+  {
+    "id": "S054",
+    "view": "coda",
+    "active": 0,
+    "painted": 504,
+    "names": [
+      "afterword"
+    ],
+    "all": [
+      "afterword"
+    ],
+    "desc": [
+      "Fable 在左页签名。右页多了一句顽皮的回话，下面是 Carbon 和 Neon 两个名字。"
+    ]
+  }
+]

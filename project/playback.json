@@ -1,0 +1,23 @@
+{
+  "file": "render.mp4",
+  "revision": "265d9e15d4a6c80fd315605256b8ea73db52905138e7cae314e9d6dfd51fa4cb",
+  "sha256": "f1fc7de9eb1385a32ce0d70dbbb874b44b3e5ddb4f1f5c3086be92b2e27e836c",
+  "at": "2026-12-17T04:01:28.707Z",
+  "ended": true,
+  "duration": 232.283333,
+  "width": 1920,
+  "height": 1080,
+  "rate": 1,
+  "total": 13933,
+  "dropped": 492,
+  "callbacks": 13027,
+  "firstMedia": 0.016667,
+  "lastMedia": 232.266667,
+  "updates": 875,
+  "stalls": 0,
+  "worstIntervalMs": 210.8,
+  "wallSec": 232.34589999985695,
+  "muted": true,
+  "browser": "159.0.8154.59",
+  "scope": "浏览器静音 1× 播放，仅记录放映传输。另需检查视频内容、原声与观看体验。"
+}

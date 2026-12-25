@@ -1,0 +1,9 @@
+{
+  "name": "skyDuet",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/n02b.png"
+  ],
+  "prompt": "Film background clean plate for a multiplane camera, EDIT this image. Precisely remove BOTH foreground characters on the left and on the right, including their hair wisps and luminous trails on the sides. Reconstruct the parts of the cloud bank and crystal paths behind them. The entire frame is now empty landscape; absolutely NO people, no hair, no ears, no giant sparkles or stars. CRITICAL: preserve framing and every last pixel across the center of the picture as closely as possible. No changes to composition, size, color palette or ratio. Specifically the unoccluded bridge forking into pale blue and pink arcs should remain pixel-identical, its fork at (55%,31%) leading to a white aqueduct near x=61% height 18%, same exact size and location. Preserve the deep shadowy cool indigo blue abyss under the path. No text.",
+  "transparent": false
+}

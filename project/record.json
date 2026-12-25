@@ -1,0 +1,97 @@
+{
+  "revision": "265d9e15d4a6c80fd315605256b8ea73db52905138e7cae314e9d6dfd51fa4cb",
+  "kind": "render",
+  "folder": "render-20261217031145-oGWJgY",
+  "file": "render.mp4",
+  "sha256": "f1fc7de9eb1385a32ce0d70dbbb874b44b3e5ddb4f1f5c3086be92b2e27e836c",
+  "qaHash": "a960aa756a47c554b7dba14485c9e6a372bac15fdbc760cd446635f0603c213a",
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "first": 0,
+  "frames": 13937,
+  "key": "194b504402baa4472e7e8c19",
+  "rendered": 15,
+  "reused": 0,
+  "codec": "libx264",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "chunks": [
+    {
+      "first": 0,
+      "frames": 960,
+      "sha256": "df2e34994349e23333a2415f6e4b46db98d284c289d244156cee1936ba2979c0"
+    },
+    {
+      "first": 960,
+      "frames": 960,
+      "sha256": "45aabb0407715fe7d836e23fb417d606231d8342f42bd246f76e87d0eea5e025"
+    },
+    {
+      "first": 1920,
+      "frames": 960,
+      "sha256": "a156e86b5283fb1b6b7fa35fea50e15a669201e54215168b046db2bd3a77d0e6"
+    },
+    {
+      "first": 2880,
+      "frames": 960,
+      "sha256": "1db03b7a8142acd605b44663bfc3617b9fbb9a520a6422778d64da26a65bcaa8"
+    },
+    {
+      "first": 3840,
+      "frames": 960,
+      "sha256": "6ac203e5f335cebf6658f0e7cafb29e49714d3dbbf780686288490f4536658f9"
+    },
+    {
+      "first": 4800,
+      "frames": 960,
+      "sha256": "a50b170f036ad01163216d7b236a70ff7e7941aceca2887593605607c2a72b83"
+    },
+    {
+      "first": 5760,
+      "frames": 960,
+      "sha256": "07761a8f5a0925749c9815127d6f6aa4a22b746810141f94c7d855e9d60dfa7d"
+    },
+    {
+      "first": 6720,
+      "frames": 960,
+      "sha256": "cf0280faeadea75337ba8aefc4afff861a1ecb21ff985acd6ae8e7655aa81c5f"
+    },
+    {
+      "first": 7680,
+      "frames": 960,
+      "sha256": "c550a36ec746aaa7fa584842f5f8beacf72e5572ed062e06c308ad656bd24be9"
+    },
+    {
+      "first": 8640,
+      "frames": 960,
+      "sha256": "ef517bc3a3f1aea6921947a319cef61ce813df166b825a9bf2910098da82ef2d"
+    },
+    {
+      "first": 9600,
+      "frames": 960,
+      "sha256": "653fe6b45fa7f8fdd419e6ea5c774c3527167e9bf8133d31eee4a443ce08e78c"
+    },
+    {
+      "first": 10560,
+      "frames": 960,
+      "sha256": "9f72c960f765ce0d84133751eac4f21e4d1f3df117005ba26c004170944833c9"
+    },
+    {
+      "first": 11520,
+      "frames": 960,
+      "sha256": "1362ac6c170b6a4c0e8cae092b81878ba1f479c84ea9c11c46c2b5d06093191e"
+    },
+    {
+      "first": 12480,
+      "frames": 960,
+      "sha256": "0652a9f8dcedb1ff3215e5e6b3065e8258f14b73609a971aad84d2e3cecdb2e5"
+    },
+    {
+      "first": 13440,
+      "frames": 497,
+      "sha256": "3769eee6eaca54217da575681feaf4521b198486a14143b25f3fdb2672256651"
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,9 @@
+{
+  "name": "c06b",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/c06.png"
+  ],
+  "prompt": "Precise local animation cleanup on the uploaded finished 16:9 anime cel. Preserve the entire widescreen layout, camera angle, EXACT same character and face, her two heterochromatic eyes, cat ears with white tufts, the double star on the same side, costume and lighting, other hand holding skirt, every bit of sky and the detailed dress. Do not add any new elements.\nThe ONLY repair is her outstretched LEFT hand in the upper centre-right of the frame, above her hanging sleeve. The artist has omitted one digit. Redraw this bare, palm-up, extended hand into a beautiful adult human left hand with FIVE clearly distinct digits visible against the blue sky, as in an anatomy drawing for a high-end animation: one shorter curving thumb on the far side, plus FOUR slender tapered fingers (index, middle, ring, little) extending gracefully in a natural fan toward the upper right. Stagger all five fingertip positions. The little finger should be short, the middle finger longest. All four fingers grow near one another on a gentle knuckle arc at the end of the palm, anatomically correct joints, pink rim light, crisp matching anime cel shading. Count each fingertip, make FIVE in all visible. Keep her gesture delicate and the same size as in the original artwork. No gemstone, no objects on her hand, no text. Just this one polished frame.",
+  "transparent": false
+}

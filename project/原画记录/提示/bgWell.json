@@ -1,0 +1,10 @@
+{
+  "name": "bgWell",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/bgDusk.png",
+    "studio/art/a03b.png"
+  ],
+  "prompt": "16:9 landscape widescreen edge-to-edge, an exquisite hand-painted background plate for an original high-budget Japanese theatrical anime. Watercolor and opaque gouache on finely grained illustration board, nuanced colored line, sharp, irregular edges where lit, gorgeous translucent atmospheric perspective, quiet darks, strong luminous midtones, selective fine specks. A convincing sense of extreme scale. No hard 3D modeling or render, no plastic, no image borders, no signature, no text or logo, NO people or creatures anywhere. A fantastically operatic but nearly silent EMPTY stage in the starry abyss high above the flooded observatory. Use the palette and architectural language of the references only. A void, beautiful as a lost underwater cathedral. Very dark velvety indigo blue deep space across most of this panoramic sky. A thin spiralling tide of petrol and mint and lilac nebula dust precisely painted with many jewel specks runs asymmetrically from upper LEFT down around the very BOTTOM of the canvas, leaving all of the center dark and perfectly clear for animators. Very far back in the mist a great shattered circular pale marble aqueduct with tiny arches curves and warps around the outside, with a few gold-inlaid fragments of its drowned balconies hovering silently, details of broken traceries and gilded railings painted like ancient lace at upper right and lower left extreme edges. A fine strip of cold reflected starlight, no visible lamp or sun. Dramatic bottom perspective into curved space, ample large shapes and negative space, NO dominant object, completely dark empty in the center half, no black hole, no energy beams, no huge planets, no people. Original handpainted cel anime background, no letters or numbers.",
+  "transparent": false
+}

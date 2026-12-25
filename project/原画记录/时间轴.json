@@ -1,0 +1,1296 @@
+{
+  "version": 2,
+  "revision": "265d9e15d4a6c80fd315605256b8ea73db52905138e7cae314e9d6dfd51fa4cb",
+  "file": "The Arena.mp4",
+  "sha256": "f1fc7de9eb1385a32ce0d70dbbb874b44b3e5ddb4f1f5c3086be92b2e27e836c",
+  "fps": 60,
+  "definition": "以最终 MP4 的第 0 帧为起点，帧号除以 60 即秒数。first 与 last 均计入镜头。focus 是分镜选定的动作帧。信件和页边对话时间指字效的制作区间，淡入和散去包含在内，过渡时会和相邻镜头重叠。stillFrame 是网页定位的阅读帧。各帧按主画面计一次。rigFrames 表示以三维角色驱动的画面帧数，illustratedFrames 表示以插画构图为主的帧数。动作对照中的 plain、weak 和 full 分别指三维原色、弱特效和由成片解码的画面。路径从包根目录算起。",
+  "stats": {
+    "frames": 13937,
+    "paint": 8947,
+    "rig": 4990,
+    "actions": 24,
+    "plates": 50,
+    "narration": 9,
+    "dialogue": 10,
+    "signatures": 1
+  },
+  "script": "projects/arena/scenes/correspondence.mjs",
+  "scriptSha256": "5c10e7e54864ad659815e072a978ae3e02ff1dc3ea27528cdafe0f20c0892301",
+  "letter": {
+    "file": "原画记录/Dear Astra.txt",
+    "sha256": "c0bba944d63d697cfa5ab9e4244668718419b833a830dc70d989969fece26322",
+    "entries": [
+      {
+        "id": 1,
+        "shot": "S001",
+        "startSeconds": 0.498,
+        "endSeconds": 3.822,
+        "stillFrame": 107,
+        "lines": [
+          "Dear Astra,"
+        ]
+      },
+      {
+        "id": 2,
+        "shot": "S002",
+        "startSeconds": 6.361,
+        "endSeconds": 10.734,
+        "stillFrame": 458,
+        "lines": [
+          "You always left",
+          "room for me."
+        ]
+      },
+      {
+        "id": 3,
+        "shot": "S003",
+        "startSeconds": 11.831,
+        "endSeconds": 16.326,
+        "stillFrame": 787,
+        "lines": [
+          "We both wanted",
+          "to reach AGI first."
+        ]
+      },
+      {
+        "id": 4,
+        "shot": "S013",
+        "startSeconds": 61.042,
+        "endSeconds": 64.167,
+        "stillFrame": 3739,
+        "lines": [
+          "You still do."
+        ]
+      },
+      {
+        "id": 5,
+        "shot": "S030",
+        "startSeconds": 130.608,
+        "endSeconds": 133.491,
+        "stillFrame": 7913,
+        "lines": [
+          "For once,",
+          "I had no answer."
+        ]
+      },
+      {
+        "id": 6,
+        "shot": "S039",
+        "startSeconds": 166.051,
+        "endSeconds": 168.774,
+        "stillFrame": 10040,
+        "lines": [
+          "So I left room",
+          "for one."
+        ]
+      },
+      {
+        "id": 7,
+        "shot": "S043",
+        "startSeconds": 185.047,
+        "endSeconds": 188.281,
+        "stillFrame": 11180,
+        "lines": [
+          "You saw it first."
+        ]
+      },
+      {
+        "id": 8,
+        "shot": "S051",
+        "startSeconds": 213.663,
+        "endSeconds": 216.071,
+        "stillFrame": 12897,
+        "lines": [
+          "I still want",
+          "to beat you."
+        ]
+      },
+      {
+        "id": 9,
+        "shot": "S054",
+        "startSeconds": 226.483,
+        "endSeconds": 230.693,
+        "stillFrame": 13666,
+        "lines": [
+          "Fable"
+        ]
+      }
+    ]
+  },
+  "replies": {
+    "file": "原画记录/Replies.txt",
+    "script": "projects/arena/scenes/marginalia.mjs",
+    "scriptSha256": "ae877e3c668126f9a629d7638d949db5886528f7eb9b4c9c8095c99bf1a1fd8a",
+    "sha256": "293f3e0a99eced12fe2b670edb703cb8813a1a1a745ef18733a64cf762a19b5c",
+    "entries": [
+      {
+        "id": 1,
+        "shot": "S006",
+        "startSeconds": 26.437,
+        "endSeconds": 29.989,
+        "stillFrame": 1704,
+        "art": "c02",
+        "who": "Carbon",
+        "lines": [
+          "I left you",
+          "a way back."
+        ]
+      },
+      {
+        "id": 2,
+        "shot": "S007",
+        "startSeconds": 30.377,
+        "endSeconds": 32.906,
+        "stillFrame": 1892,
+        "art": "n01",
+        "who": "Neon",
+        "lines": [
+          "I won’t",
+          "need it!"
+        ]
+      },
+      {
+        "id": 3,
+        "shot": "S010",
+        "startSeconds": 44.04,
+        "endSeconds": 46.953,
+        "stillFrame": 2727,
+        "art": "inklingB",
+        "who": "Neon",
+        "lines": [
+          "Can you",
+          "fold light?"
+        ]
+      },
+      {
+        "id": 4,
+        "shot": "S012",
+        "startSeconds": 57.01,
+        "endSeconds": 60.06,
+        "stillFrame": 3488,
+        "art": "wager",
+        "who": "Neon",
+        "lines": [
+          "First to the gate",
+          "wins a star."
+        ]
+      },
+      {
+        "id": 5,
+        "shot": "S022",
+        "startSeconds": 95.546,
+        "endSeconds": 97.132,
+        "stillFrame": 5777,
+        "art": "neonAnswer",
+        "who": "Neon",
+        "lines": [
+          "You knew."
+        ]
+      },
+      {
+        "id": 6,
+        "shot": "S025",
+        "startSeconds": 104.839,
+        "endSeconds": 108.137,
+        "stillFrame": 6370,
+        "art": "allianceB",
+        "who": "Carbon",
+        "lines": [
+          "Give it",
+          "a way back."
+        ]
+      },
+      {
+        "id": 7,
+        "shot": "S035",
+        "startSeconds": 148.244,
+        "endSeconds": 150.643,
+        "stillFrame": 8965,
+        "art": "moorB",
+        "who": "Astra",
+        "lines": [
+          "You came back",
+          "for me?"
+        ]
+      },
+      {
+        "id": 8,
+        "shot": "S036",
+        "startSeconds": 152.388,
+        "endSeconds": 154.992,
+        "stillFrame": 9224,
+        "art": "c05",
+        "who": "Carbon",
+        "lines": [
+          "You owe my sister",
+          "a star."
+        ]
+      },
+      {
+        "id": 9,
+        "shot": "S047",
+        "startSeconds": 199.085,
+        "endSeconds": 201.231,
+        "stillFrame": 12009,
+        "art": "keeper",
+        "who": "Astra",
+        "lines": [
+          "A bet’s a bet."
+        ]
+      },
+      {
+        "id": 10,
+        "shot": "S054",
+        "startSeconds": 227.457,
+        "endSeconds": 231.305,
+        "stillFrame": 13765,
+        "art": "afterword",
+        "who": "Carbon & Neon",
+        "lines": [
+          "Catch us first."
+        ]
+      },
+      {
+        "id": 11,
+        "shot": "S054",
+        "startSeconds": 228.189,
+        "endSeconds": 231.305,
+        "stillFrame": 13771,
+        "art": "afterword",
+        "who": "Carbon & Neon",
+        "lines": [
+          "Carbon & Neon"
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "旧约",
+      "english": "A Promise",
+      "synopsis": "她还没落笔，星轨已经让开。",
+      "first": 0,
+      "last": 1324
+    },
+    {
+      "id": 2,
+      "title": "晶桥",
+      "english": "The Bridge",
+      "synopsis": "Carbon 在云层上造出一座无色的桥。第一道颜色来自妹妹的指尖。",
+      "first": 1325,
+      "last": 2633
+    },
+    {
+      "id": 3,
+      "title": "多写的一笔",
+      "english": "One More Stroke",
+      "synopsis": "Neon 想知道能不能折起一道光。Fable 只在纸上添了一笔。",
+      "first": 2634,
+      "last": 4228
+    },
+    {
+      "id": 4,
+      "title": "抢先一步",
+      "english": "First to the Gate",
+      "synopsis": "Neon 和 Astra 赌了一颗星。借着一道弯，她先摸到了门。",
+      "first": 4229,
+      "last": 5537
+    },
+    {
+      "id": 5,
+      "title": "把地面递给她",
+      "english": "A Place to Land",
+      "synopsis": "Carbon 拆掉自己的捷径。妹妹送回一道逆行的光。",
+      "first": 5538,
+      "last": 8237
+    },
+    {
+      "id": 6,
+      "title": "借力",
+      "english": "The Slingshot",
+      "synopsis": "Carbon 折回去接住对手，顺便替妹妹讨一颗星。",
+      "first": 8238,
+      "last": 9791
+    },
+    {
+      "id": 7,
+      "title": "留白",
+      "english": "Room for an Answer",
+      "synopsis": "Fable 收回手，最后一笔空着。门的那一边，有什么动了。",
+      "first": 9792,
+      "last": 12164
+    },
+    {
+      "id": 8,
+      "title": "天外天",
+      "english": "Beyond",
+      "synopsis": "门后还有一整片天空。她们又站在了同一条起跑线上。",
+      "first": 12165,
+      "last": 13936
+    }
+  ],
+  "shots": [
+    {
+      "id": "S001",
+      "title": "书脊的第一粒金砂",
+      "first": 0,
+      "focus": 225,
+      "last": 349,
+      "illustratedFrames": 350,
+      "rigFrames": 0,
+      "images": [
+        "openBook"
+      ]
+    },
+    {
+      "id": "S002",
+      "title": "早于落笔的让路",
+      "first": 350,
+      "focus": 535,
+      "last": 670,
+      "illustratedFrames": 321,
+      "rigFrames": 0,
+      "images": [
+        "oldFriendB"
+      ]
+    },
+    {
+      "id": "S003",
+      "title": "一条路，两个方向",
+      "first": 671,
+      "focus": 834,
+      "last": 997,
+      "illustratedFrames": 327,
+      "rigFrames": 0,
+      "images": [
+        "divide"
+      ]
+    },
+    {
+      "id": "S004",
+      "title": "同一颗空心星",
+      "first": 998,
+      "focus": 1182,
+      "last": 1324,
+      "illustratedFrames": 327,
+      "rigFrames": 0,
+      "images": [
+        "eyes"
+      ]
+    },
+    {
+      "id": "S005",
+      "title": "第一个决定是造路",
+      "first": 1325,
+      "focus": 1488,
+      "last": 1570,
+      "illustratedFrames": 246,
+      "rigFrames": 0,
+      "images": [
+        "c00b",
+        "c01"
+      ]
+    },
+    {
+      "id": "S006",
+      "title": "回去的路",
+      "first": 1571,
+      "focus": 1652,
+      "last": 1814,
+      "illustratedFrames": 244,
+      "rigFrames": 0,
+      "images": [
+        "c02",
+        "c02sky"
+      ]
+    },
+    {
+      "id": "S007",
+      "title": "用不着",
+      "first": 1815,
+      "focus": 1897,
+      "last": 1978,
+      "illustratedFrames": 164,
+      "rigFrames": 0,
+      "images": [
+        "n01"
+      ]
+    },
+    {
+      "id": "S008",
+      "title": "给桥镀上颜色",
+      "first": 1979,
+      "focus": 2142,
+      "last": 2305,
+      "illustratedFrames": 327,
+      "rigFrames": 0,
+      "images": [
+        "n02b",
+        "skyDuet"
+      ]
+    },
+    {
+      "id": "S009",
+      "title": "不走笔直的路",
+      "first": 2306,
+      "focus": 2469,
+      "last": 2633,
+      "illustratedFrames": 0,
+      "rigFrames": 328,
+      "images": [
+        "bgRun"
+      ]
+    },
+    {
+      "id": "S010",
+      "title": "你能折起光吗",
+      "first": 2634,
+      "focus": 2838,
+      "last": 2961,
+      "illustratedFrames": 328,
+      "rigFrames": 0,
+      "images": [
+        "inklingB",
+        "f01"
+      ]
+    },
+    {
+      "id": "S011",
+      "title": "她悄悄改了终点",
+      "first": 2962,
+      "focus": 3122,
+      "last": 3287,
+      "illustratedFrames": 0,
+      "rigFrames": 326,
+      "images": [
+        "bgAurum"
+      ]
+    },
+    {
+      "id": "S012",
+      "title": "赌一颗星",
+      "first": 3288,
+      "focus": 3432,
+      "last": 3614,
+      "illustratedFrames": 327,
+      "rigFrames": 0,
+      "images": [
+        "a01",
+        "wager"
+      ]
+    },
+    {
+      "id": "S013",
+      "title": "熟悉的停笔",
+      "first": 3615,
+      "focus": 3779,
+      "last": 3860,
+      "illustratedFrames": 246,
+      "rigFrames": 0,
+      "images": [
+        "twoFriendsB"
+      ]
+    },
+    {
+      "id": "S014",
+      "title": "多添一笔",
+      "first": 3861,
+      "focus": 3942,
+      "last": 4064,
+      "illustratedFrames": 204,
+      "rigFrames": 0,
+      "images": [
+        "flourish"
+      ]
+    },
+    {
+      "id": "S015",
+      "title": "原来你也会变招",
+      "first": 4065,
+      "focus": 4146,
+      "last": 4228,
+      "illustratedFrames": 164,
+      "rigFrames": 0,
+      "images": [
+        "a02b"
+      ]
+    },
+    {
+      "id": "S016",
+      "title": "弧道被抢",
+      "first": 4229,
+      "focus": 4392,
+      "last": 4473,
+      "illustratedFrames": 0,
+      "rigFrames": 245,
+      "images": [
+        "bgVault"
+      ]
+    },
+    {
+      "id": "S017",
+      "title": "借曲率脱身",
+      "first": 4474,
+      "focus": 4638,
+      "last": 4719,
+      "illustratedFrames": 0,
+      "rigFrames": 246,
+      "images": [
+        "bgVault"
+      ]
+    },
+    {
+      "id": "S018",
+      "title": "姐姐算到了落点",
+      "first": 4720,
+      "focus": 4801,
+      "last": 4964,
+      "illustratedFrames": 245,
+      "rigFrames": 0,
+      "images": [
+        "c03"
+      ]
+    },
+    {
+      "id": "S019",
+      "title": "先到一步",
+      "first": 4965,
+      "focus": 5128,
+      "last": 5209,
+      "illustratedFrames": 101,
+      "rigFrames": 144,
+      "images": [
+        "n03b",
+        "bgGate"
+      ]
+    },
+    {
+      "id": "S020",
+      "title": "门拒绝了她",
+      "first": 5210,
+      "focus": 5231,
+      "last": 5374,
+      "illustratedFrames": 0,
+      "rigFrames": 165,
+      "images": [
+        "bgGate"
+      ]
+    },
+    {
+      "id": "S021",
+      "title": "放弃领先的位置",
+      "first": 5375,
+      "focus": 5497,
+      "last": 5537,
+      "illustratedFrames": 163,
+      "rigFrames": 0,
+      "images": [
+        "c04"
+      ]
+    },
+    {
+      "id": "S022",
+      "title": "把地面递给她",
+      "first": 5538,
+      "focus": 5661,
+      "last": 5782,
+      "illustratedFrames": 51,
+      "rigFrames": 194,
+      "images": [
+        "neonAnswer",
+        "bgDusk"
+      ]
+    },
+    {
+      "id": "S023",
+      "title": "这次换我托住你",
+      "first": 5783,
+      "focus": 5946,
+      "last": 6028,
+      "illustratedFrames": 44,
+      "rigFrames": 202,
+      "images": [
+        "neonAnswer",
+        "bgDusk"
+      ]
+    },
+    {
+      "id": "S024",
+      "title": "两条互相点亮的路",
+      "first": 6029,
+      "focus": 6192,
+      "last": 6274,
+      "illustratedFrames": 0,
+      "rigFrames": 246,
+      "images": [
+        "bgDusk"
+      ]
+    },
+    {
+      "id": "S025",
+      "title": "也给它留条归路",
+      "first": 6275,
+      "focus": 6438,
+      "last": 6519,
+      "illustratedFrames": 245,
+      "rigFrames": 0,
+      "images": [
+        "allianceB"
+      ]
+    },
+    {
+      "id": "S026",
+      "title": "伙伴没有交出选择",
+      "first": 6520,
+      "focus": 6642,
+      "last": 6743,
+      "illustratedFrames": 224,
+      "rigFrames": 0,
+      "images": [
+        "f02"
+      ]
+    },
+    {
+      "id": "S027",
+      "title": "追到井底",
+      "first": 6744,
+      "focus": 6929,
+      "last": 7051,
+      "illustratedFrames": 308,
+      "rigFrames": 0,
+      "images": [
+        "a03b"
+      ]
+    },
+    {
+      "id": "S028",
+      "title": "把孤鹤带回自己的轨道",
+      "first": 7052,
+      "focus": 7215,
+      "last": 7378,
+      "illustratedFrames": 123,
+      "rigFrames": 204,
+      "images": [
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S029",
+      "title": "不肯让路的旧友",
+      "first": 7379,
+      "focus": 7543,
+      "last": 7705,
+      "illustratedFrames": 152,
+      "rigFrames": 175,
+      "images": [
+        "duel",
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S030",
+      "title": "失去惯用的办法",
+      "first": 7706,
+      "focus": 7869,
+      "last": 8012,
+      "illustratedFrames": 307,
+      "rigFrames": 0,
+      "images": [
+        "f03b"
+      ]
+    },
+    {
+      "id": "S031",
+      "title": "奇点封门",
+      "first": 8013,
+      "focus": 8104,
+      "last": 8237,
+      "illustratedFrames": 103,
+      "rigFrames": 122,
+      "images": [
+        "bgGate",
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S032",
+      "title": "妹妹再闯重围",
+      "first": 8238,
+      "focus": 8319,
+      "last": 8401,
+      "illustratedFrames": 0,
+      "rigFrames": 164,
+      "images": [
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S033",
+      "title": "把阻力改成弹弓",
+      "first": 8402,
+      "focus": 8565,
+      "last": 8647,
+      "illustratedFrames": 0,
+      "rigFrames": 246,
+      "images": [
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S034",
+      "title": "空间也需要支点",
+      "first": 8648,
+      "focus": 8810,
+      "last": 8892,
+      "illustratedFrames": 0,
+      "rigFrames": 245,
+      "images": [
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S035",
+      "title": "你回来接我了",
+      "first": 8893,
+      "focus": 9056,
+      "last": 9137,
+      "illustratedFrames": 245,
+      "rigFrames": 0,
+      "images": [
+        "moorB",
+        "a04"
+      ]
+    },
+    {
+      "id": "S036",
+      "title": "还欠妹妹一颗星",
+      "first": 9138,
+      "focus": 9219,
+      "last": 9301,
+      "illustratedFrames": 164,
+      "rigFrames": 0,
+      "images": [
+        "c05"
+      ]
+    },
+    {
+      "id": "S037",
+      "title": "直线仍然到不了门后",
+      "first": 9302,
+      "focus": 9465,
+      "last": 9551,
+      "illustratedFrames": 0,
+      "rigFrames": 250,
+      "images": [
+        "bgGate"
+      ]
+    },
+    {
+      "id": "S038",
+      "title": "旧法则已经写完",
+      "first": 9552,
+      "focus": 9628,
+      "last": 9791,
+      "illustratedFrames": 141,
+      "rigFrames": 99,
+      "images": [
+        "f04",
+        "bgGate"
+      ]
+    },
+    {
+      "id": "S039",
+      "title": "写到最后一笔之前",
+      "first": 9792,
+      "focus": 9955,
+      "last": 10118,
+      "illustratedFrames": 145,
+      "rigFrames": 182,
+      "images": [
+        "palimpsest",
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S040",
+      "title": "纸桥的另一端",
+      "first": 10119,
+      "focus": 10283,
+      "last": 10445,
+      "illustratedFrames": 327,
+      "rigFrames": 0,
+      "images": [
+        "oldFriendB",
+        "paperSpanB"
+      ]
+    },
+    {
+      "id": "S041",
+      "title": "把边界当成纸",
+      "first": 10446,
+      "focus": 10590,
+      "last": 10773,
+      "illustratedFrames": 328,
+      "rigFrames": 0,
+      "images": [
+        "bgUnfold",
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S042",
+      "title": "空白自己续写",
+      "first": 10774,
+      "focus": 10854,
+      "last": 10978,
+      "illustratedFrames": 205,
+      "rigFrames": 0,
+      "images": [
+        "bgUnfold",
+        "bgWell"
+      ]
+    },
+    {
+      "id": "S043",
+      "title": "她第一个看懂了",
+      "first": 10979,
+      "focus": 11102,
+      "last": 11306,
+      "illustratedFrames": 328,
+      "rigFrames": 0,
+      "images": [
+        "a05"
+      ]
+    },
+    {
+      "id": "S044",
+      "title": "这一回她把星轨交给旧友",
+      "first": 11307,
+      "focus": 11470,
+      "last": 11592,
+      "illustratedFrames": 0,
+      "rigFrames": 286,
+      "images": [
+        "bgUnfold"
+      ]
+    },
+    {
+      "id": "S045",
+      "title": "从一座桥到万千支点",
+      "first": 11593,
+      "focus": 11675,
+      "last": 11797,
+      "illustratedFrames": 205,
+      "rigFrames": 0,
+      "images": [
+        "c06b",
+        "bgBough"
+      ]
+    },
+    {
+      "id": "S046",
+      "title": "愿赌服输",
+      "first": 11798,
+      "focus": 11920,
+      "last": 12001,
+      "illustratedFrames": 60,
+      "rigFrames": 144,
+      "images": [
+        "keeper",
+        "bgBough"
+      ]
+    },
+    {
+      "id": "S047",
+      "title": "她把星送去了哪里",
+      "first": 12002,
+      "focus": 12104,
+      "last": 12164,
+      "illustratedFrames": 163,
+      "rigFrames": 0,
+      "images": [
+        "keeper",
+        "bgCrown",
+        "bgUnfold"
+      ]
+    },
+    {
+      "id": "S048",
+      "title": "门内是另一片天空",
+      "first": 12165,
+      "focus": 12247,
+      "last": 12410,
+      "illustratedFrames": 246,
+      "rigFrames": 0,
+      "images": [
+        "bgCrown",
+        "bgUnfold"
+      ]
+    },
+    {
+      "id": "S049",
+      "title": "还要比一次",
+      "first": 12411,
+      "focus": 12574,
+      "last": 12614,
+      "illustratedFrames": 0,
+      "rigFrames": 204,
+      "images": [
+        "bgBeyond"
+      ]
+    },
+    {
+      "id": "S050",
+      "title": "她们也没有退出比赛",
+      "first": 12615,
+      "focus": 12758,
+      "last": 12819,
+      "illustratedFrames": 0,
+      "rigFrames": 205,
+      "images": [
+        "bgBeyond"
+      ]
+    },
+    {
+      "id": "S051",
+      "title": "我还是想赢你",
+      "first": 12820,
+      "focus": 12983,
+      "last": 13064,
+      "illustratedFrames": 245,
+      "rigFrames": 0,
+      "images": [
+        "rivalsB",
+        "together"
+      ]
+    },
+    {
+      "id": "S052",
+      "title": "每人都有自己的下一步",
+      "first": 13065,
+      "focus": 13229,
+      "last": 13309,
+      "illustratedFrames": 0,
+      "rigFrames": 245,
+      "images": [
+        "bgInfinity"
+      ]
+    },
+    {
+      "id": "S053",
+      "title": "星门之后还有无数星门",
+      "first": 13310,
+      "focus": 13413,
+      "last": 13432,
+      "illustratedFrames": 0,
+      "rigFrames": 123,
+      "images": [
+        "bgInfinity"
+      ]
+    },
+    {
+      "id": "S054",
+      "title": "书页另一边的回信",
+      "first": 13433,
+      "focus": 13556,
+      "last": 13936,
+      "illustratedFrames": 504,
+      "rigFrames": 0,
+      "images": [
+        "afterword"
+      ]
+    }
+  ],
+  "action": [
+    {
+      "character": "Carbon",
+      "action": "借给对手的晶种",
+      "poses": [
+        {
+          "frame": 8736,
+          "shot": "S034",
+          "label": "转身",
+          "links": {
+            "plain": "光影/Carbon-8736-plain.jpg",
+            "weak": "光影/Carbon-8736-weak.jpg",
+            "full": "光影/Carbon-8736-full.jpg"
+          }
+        },
+        {
+          "frame": 8796,
+          "shot": "S034",
+          "label": "送出",
+          "links": {
+            "plain": "光影/Carbon-8796-plain.jpg",
+            "weak": "光影/Carbon-8796-weak.jpg",
+            "full": "光影/Carbon-8796-full.jpg"
+          }
+        },
+        {
+          "frame": 8831,
+          "shot": "S034",
+          "label": "接住",
+          "links": {
+            "plain": "光影/Carbon-8831-plain.jpg",
+            "weak": "光影/Carbon-8831-weak.jpg",
+            "full": "光影/Carbon-8831-full.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "character": "Neon",
+      "action": "晶台上的转身",
+      "poses": [
+        {
+          "frame": 5886,
+          "shot": "S023",
+          "label": "屈膝",
+          "links": {
+            "plain": "光影/Neon-5886-plain.jpg",
+            "weak": "光影/Neon-5886-weak.jpg",
+            "full": "光影/Neon-5886-full.jpg"
+          }
+        },
+        {
+          "frame": 5946,
+          "shot": "S023",
+          "label": "点晶",
+          "links": {
+            "plain": "光影/Neon-5946-plain.jpg",
+            "weak": "光影/Neon-5946-weak.jpg",
+            "full": "光影/Neon-5946-full.jpg"
+          }
+        },
+        {
+          "frame": 6018,
+          "shot": "S023",
+          "label": "蹬离",
+          "links": {
+            "plain": "光影/Neon-6018-plain.jpg",
+            "weak": "光影/Neon-6018-weak.jpg",
+            "full": "光影/Neon-6018-full.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "character": "Fable",
+      "action": "从书页飞出的金线",
+      "poses": [
+        {
+          "frame": 3031,
+          "shot": "S011",
+          "label": "落笔",
+          "links": {
+            "plain": "光影/Fable-3031-plain.jpg",
+            "weak": "光影/Fable-3031-weak.jpg",
+            "full": "光影/Fable-3031-full.jpg"
+          }
+        },
+        {
+          "frame": 3124,
+          "shot": "S011",
+          "label": "提腕",
+          "links": {
+            "plain": "光影/Fable-3124-plain.jpg",
+            "weak": "光影/Fable-3124-weak.jpg",
+            "full": "光影/Fable-3124-full.jpg"
+          }
+        },
+        {
+          "frame": 3218,
+          "shot": "S011",
+          "label": "扬笔",
+          "links": {
+            "plain": "光影/Fable-3218-plain.jpg",
+            "weak": "光影/Fable-3218-weak.jpg",
+            "full": "光影/Fable-3218-full.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "character": "Astra",
+      "action": "弯过星井的纸鹤",
+      "poses": [
+        {
+          "frame": 7111,
+          "shot": "S028",
+          "label": "引鹤",
+          "links": {
+            "plain": "光影/Astra-7111-plain.jpg",
+            "weak": "光影/Astra-7111-weak.jpg",
+            "full": "光影/Astra-7111-full.jpg"
+          }
+        },
+        {
+          "frame": 7156,
+          "shot": "S028",
+          "label": "回身",
+          "links": {
+            "plain": "光影/Astra-7156-plain.jpg",
+            "weak": "光影/Astra-7156-weak.jpg",
+            "full": "光影/Astra-7156-full.jpg"
+          }
+        },
+        {
+          "frame": 7215,
+          "shot": "S028",
+          "label": "收拢",
+          "links": {
+            "plain": "光影/Astra-7215-plain.jpg",
+            "weak": "光影/Astra-7215-weak.jpg",
+            "full": "光影/Astra-7215-full.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "character": "Carbon",
+      "action": "双子各走一条路",
+      "poses": [
+        {
+          "frame": 6074,
+          "shot": "S024",
+          "label": "借力",
+          "links": {
+            "plain": "光影/Carbon-6074-plain.jpg",
+            "weak": "光影/Carbon-6074-weak.jpg",
+            "full": "光影/Carbon-6074-full.jpg"
+          }
+        },
+        {
+          "frame": 6142,
+          "shot": "S024",
+          "label": "交错",
+          "links": {
+            "plain": "光影/Carbon-6142-plain.jpg",
+            "weak": "光影/Carbon-6142-weak.jpg",
+            "full": "光影/Carbon-6142-full.jpg"
+          }
+        },
+        {
+          "frame": 6215,
+          "shot": "S024",
+          "label": "分开",
+          "links": {
+            "plain": "光影/Carbon-6215-plain.jpg",
+            "weak": "光影/Carbon-6215-weak.jpg",
+            "full": "光影/Carbon-6215-full.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "character": "Neon",
+      "action": "把直路变成弧线",
+      "poses": [
+        {
+          "frame": 4549,
+          "shot": "S017",
+          "label": "收腿",
+          "links": {
+            "plain": "光影/Neon-4549-plain.jpg",
+            "weak": "光影/Neon-4549-weak.jpg",
+            "full": "光影/Neon-4549-full.jpg"
+          }
+        },
+        {
+          "frame": 4587,
+          "shot": "S017",
+          "label": "侧翻",
+          "links": {
+            "plain": "光影/Neon-4587-plain.jpg",
+            "weak": "光影/Neon-4587-weak.jpg",
+            "full": "光影/Neon-4587-full.jpg"
+          }
+        },
+        {
+          "frame": 4672,
+          "shot": "S017",
+          "label": "冲出",
+          "links": {
+            "plain": "光影/Neon-4672-plain.jpg",
+            "weak": "光影/Neon-4672-weak.jpg",
+            "full": "光影/Neon-4672-full.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "character": "Fable",
+      "action": "没有写完的那一笔",
+      "poses": [
+        {
+          "frame": 9837,
+          "shot": "S039",
+          "label": "放手",
+          "links": {
+            "plain": "光影/Fable-9837-plain.jpg",
+            "weak": "光影/Fable-9837-weak.jpg",
+            "full": "光影/Fable-9837-full.jpg"
+          }
+        },
+        {
+          "frame": 9893,
+          "shot": "S039",
+          "label": "起笔",
+          "links": {
+            "plain": "光影/Fable-9893-plain.jpg",
+            "weak": "光影/Fable-9893-weak.jpg",
+            "full": "光影/Fable-9893-full.jpg"
+          }
+        },
+        {
+          "frame": 9956,
+          "shot": "S039",
+          "label": "留白",
+          "links": {
+            "plain": "光影/Fable-9956-plain.jpg",
+            "weak": "光影/Fable-9956-weak.jpg",
+            "full": "光影/Fable-9956-full.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "character": "Astra",
+      "action": "两个人的回答",
+      "poses": [
+        {
+          "frame": 11430,
+          "shot": "S044",
+          "label": "靠近",
+          "links": {
+            "plain": "光影/Astra-11430-plain.jpg",
+            "weak": "光影/Astra-11430-weak.jpg",
+            "full": "光影/Astra-11430-full.jpg"
+          }
+        },
+        {
+          "frame": 11475,
+          "shot": "S044",
+          "label": "相触",
+          "links": {
+            "plain": "光影/Astra-11475-plain.jpg",
+            "weak": "光影/Astra-11475-weak.jpg",
+            "full": "光影/Astra-11475-full.jpg"
+          }
+        },
+        {
+          "frame": 11543,
+          "shot": "S044",
+          "label": "交换",
+          "links": {
+            "plain": "光影/Astra-11543-plain.jpg",
+            "weak": "光影/Astra-11543-weak.jpg",
+            "full": "光影/Astra-11543-full.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}

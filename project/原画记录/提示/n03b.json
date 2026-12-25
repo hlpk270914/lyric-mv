@@ -1,0 +1,9 @@
+{
+  "name": "n03b",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/n03.png"
+  ],
+  "prompt": "Precise continuity correction to FIRST illustration in this composition, same landscape 16:9. Retain the exact expression, side angle, ear with tuft, scale, hair color, magenta iris and clothing, and the star gate in the sky and white spark. Two subtle corrections ONLY. (1) Remove both star hair clips (large and small) entirely from the visible bun. They belong on her OTHER side so are invisible in this particular camera angle. Leave the visible deep blue-violet wrapped bun bare except for a pink rim light, with the soft white tuft in the near ear still very visible. Keep all original stars on her sleeve. (2) Preserve outstretched right arm and long pointing index finger and spark placement, refine her hand so it is gracefully drawn, relaxed, feminine, anatomically correct. One straight reaching INDEX finger, three distinct remaining fingers middle, ring, pinkie more gently curved with subtle gaps in foreshortening, short thumb below; elegant fingertips. Her one visible eye is magenta. Match the high-end hand-drawn Japanese cel painting and original colors. No new characters, no other changes, no text.",
+  "transparent": false
+}

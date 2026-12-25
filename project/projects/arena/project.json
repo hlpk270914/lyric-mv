@@ -1,0 +1,3246 @@
+{
+  "format": 2,
+  "title": "THE ARENA",
+  "style": "tide",
+  "fps": 60,
+  "seed": 255766345,
+  "audio": "in/arena-48.wav",
+  "lyrics": null,
+  "offset": 0,
+  "maxHold": 7,
+  "keywords": {},
+  "cast": {
+    "Carbon": {
+      "sheet": "@Carbon",
+      "design": "941×1672。面宽约十五厘米的风格化窄颌，画面左粉右金异瞳，含蓄合唇。猫耳、发环、上翘发钩、画面右大星小星。双肩晶冠、长手套式深紫钟袖、六角腰饰、长燕尾折光裙和三层白褶，腿套、紫金厚底鞋和猫尾。右手提裙、左掌托钻。"
+    },
+    "Neon": {
+      "sheet": "@Neon",
+      "design": "941×1672。与 Carbon 同源，笑口露小尖牙，眼裂更圆，短上衣、露腰与宽束带、侧蝴蝶结、吊链、短蓬裙和腿环、两道飘带。蓝紫粉波纹发，头顶发钩和猫耳双髻。右臂斜指、右足收起。"
+    },
+    "Fable": {
+      "sheet": "@Fable",
+      "design": "937×1678。狭长金棕眼，长斜刘海、铜橘色分绺卷发、左鬓金葵与黑白缎带、金流苏耳饰。米白短斗篷和多重领褶、黑色束腰、鎏金花边、暖橘衬里、葵结与高跟系带鞋。右手捧法典，左手托鹤。"
+    },
+    "Astra": {
+      "sheet": "@Astra",
+      "design": "1672×941 透明横图。柔和翡翠眼，薄荷灰长卷发，右鬓白绿结徽和绿绸结。立领和白褶边，分离袖、绿丝带、胸前结徽、束腰的金线、左右长褶和垂穗，象牙白长礼服与交叉带鞋。左手近颊，右手展掌。"
+    }
+  },
+  "brief": "THE ARENA · THE FIFTH TRAJECTORY。Fable 写给 Astra 的信，双子写在书边的回答。四个人都想第一个抵达 AGI。赌约、归路和一张纸桥，让她们改变了彼此的做法。纸鹤第一次自己补完空缺，最想赢过 Fable 的旧友先读懂了它。",
+  "shots": [
+    {
+      "id": "S001",
+      "at": 0,
+      "hit": 3.742,
+      "intent": "书脊的第一粒金砂",
+      "action": "一封写给 Astra 的信从夜色中显出。星轨仪吐出的折纸向页外飞去。",
+      "cameraNote": "贴页斜移，由信头移向右页",
+      "hitSource": "底噪里的第一簇脆响给折痕",
+      "cutReason": "底噪里的第一簇脆响给折痕",
+      "view": "folio",
+      "actors": "",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "openBook",
+        "Codex",
+        "Crane",
+        "Correspondence"
+      ],
+      "motionPlan": {
+        "character": false,
+        "mode": "existing",
+        "reason": "贴页斜移，由信头移向右页。星轨仪上的空心星吐出一页折纸",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": false
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.43,
+        "events": [
+          3.742
+        ],
+        "protect": [
+          "type",
+          "fold",
+          "letter"
+        ]
+      },
+      "letter": [
+        "Dear Astra,"
+      ],
+      "image": "@openBook",
+      "resources": {
+        "openBook": "@openBook"
+      },
+      "drawingFrames": 350,
+      "rigFrames": 0
+    },
+    {
+      "id": "S002",
+      "at": 5.8167,
+      "hit": 8.917,
+      "intent": "早于落笔的让路",
+      "action": "当年两人还共用一间观星厅。鹤没到，翡翠轨道已先让开。",
+      "cameraNote": "沿两人之间的空隙缓移",
+      "hitSource": "钟声上的小停顿给默契",
+      "cutReason": "钟声上的小停顿给默契",
+      "view": "vow",
+      "actors": "FA",
+      "cast": "Fable",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "oldFriendB",
+        "Crane",
+        "Correspondence"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "沿两人之间的空隙缓移。每次纸鹤起飞之前，另一双手已经为它让路",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.43,
+        "events": [
+          8.917
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "letter"
+        ]
+      },
+      "letter": [
+        "You always left",
+        "room for me."
+      ],
+      "image": "@oldFriendB",
+      "resources": {
+        "oldFriendB": "@oldFriendB"
+      },
+      "drawingFrames": 321,
+      "rigFrames": 0
+    },
+    {
+      "id": "S003",
+      "at": 11.1667,
+      "hit": 13.892,
+      "intent": "一条路，两个方向",
+      "action": "两位旧友的倒影分居两侧，水面浮出各自通往 AGI 的路。",
+      "cameraNote": "横过镜池和分岔的波纹",
+      "hitSource": "拨弦把两条倒影分开",
+      "cutReason": "拨弦把两条倒影分开",
+      "view": "fission",
+      "actors": "FA",
+      "cast": "Fable",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "divide",
+        "Crane",
+        "Correspondence"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "横过镜池和分岔的波纹。投影在水面分成两条，各奔一边",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.43,
+        "events": [
+          13.892
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "letter"
+        ]
+      },
+      "letter": [
+        "We both wanted",
+        "to reach AGI first."
+      ],
+      "image": "@divide",
+      "resources": {
+        "divide": "@divide"
+      },
+      "drawingFrames": 327,
+      "rigFrames": 0
+    },
+    {
+      "id": "S004",
+      "at": 16.625,
+      "hit": 19.692,
+      "intent": "同一颗空心星",
+      "action": "四个起点的射线在拱廊上空交会。星的内部依然是空的。",
+      "cameraNote": "镜湖极远景揭题",
+      "hitSource": "拨弦第二句交代竞赛的场地",
+      "cutReason": "拨弦第二句交代竞赛的场地",
+      "view": "arena",
+      "actors": "",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "eyes",
+        "Oculus"
+      ],
+      "motionPlan": {
+        "character": false,
+        "mode": "existing",
+        "reason": "镜湖极远景揭题。四座起点的光在空心星前第一次相遇",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": false
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.69,
+        "events": [
+          19.692
+        ],
+        "protect": [
+          "type",
+          "fold"
+        ]
+      },
+      "image": "@eyes",
+      "resources": {
+        "eyes": "@eyes"
+      },
+      "drawingFrames": 327,
+      "rigFrames": 0
+    },
+    {
+      "id": "S005",
+      "at": 22.075,
+      "hit": 24.8,
+      "intent": "第一个决定是造路",
+      "action": "Carbon 掌上散点结成晶钻。随成核的重音切到她注视掌心的特写。",
+      "cameraNote": "从掌心沿闪光换至肩上",
+      "hitSource": "低鼓落地，晶体成核",
+      "cutReason": "低鼓落地，晶体成核",
+      "view": "seed",
+      "actors": "C",
+      "cast": "Carbon",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "c00b",
+        "c01"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "从掌心沿闪光换至肩上。掌心先有一粒逆着风落下的光 成核，确认下一步",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "bloom",
+        "level": 0.43,
+        "events": [
+          24.8
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@c00b",
+      "resources": {
+        "c00b": "@c00b",
+        "c01": "@c01"
+      },
+      "drawingFrames": 246,
+      "rigFrames": 0
+    },
+    {
+      "id": "S006",
+      "at": 26.167,
+      "hit": 27.525,
+      "intent": "回去的路",
+      "action": "Carbon 让无色棱桥长出岔路。她告诉妹妹，这一段是给她回来的。",
+      "cameraNote": "空云海与长桥同一机位，沿主脉横移",
+      "hitSource": "弦乐上挑时分枝",
+      "cutReason": "弦乐上挑时分枝",
+      "view": "lattice",
+      "actors": "",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "c02",
+        "c02sky",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": false,
+        "mode": "existing",
+        "reason": "空云海与长桥同一机位，沿主脉横移。Carbon 让无色棱桥长出岔路。她告诉妹妹，这一段是给她回来的。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": false
+        }
+      },
+      "fxPlan": {
+        "kind": "bloom",
+        "level": 0.69,
+        "events": [
+          27.525
+        ],
+        "protect": [
+          "center",
+          "ink"
+        ]
+      },
+      "image": "@c02",
+      "resources": {
+        "c02": "@c02",
+        "c02sky": "@c02sky"
+      },
+      "drawingFrames": 244,
+      "rigFrames": 0,
+      "replies": [
+        {
+          "art": "c02",
+          "start": 26.437,
+          "end": 29.989,
+          "who": "Carbon",
+          "text": "I left you a way back."
+        }
+      ]
+    },
+    {
+      "id": "S007",
+      "at": 30.25,
+      "hit": 31.617,
+      "intent": "用不着",
+      "action": "Neon 眨眼，自信地拒绝退路。一个光点从指尖出发。",
+      "cameraNote": "斜侧头肩近景跟着弧光移动",
+      "hitSource": "短颤音和重拍对视",
+      "cutReason": "短颤音和重拍对视",
+      "view": "wink",
+      "actors": "N",
+      "cast": "Neon",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "n01",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "斜侧头肩近景跟着弧光移动。Neon 眨眼，自信地拒绝退路。一个光点从指尖出发。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.43,
+        "events": [
+          31.617
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "image": "@n01",
+      "resources": {
+        "n01": "@n01"
+      },
+      "drawingFrames": 164,
+      "rigFrames": 0,
+      "replies": [
+        {
+          "art": "n01",
+          "start": 30.377,
+          "end": 32.906,
+          "who": "Neon",
+          "text": "I won’t need it!"
+        }
+      ]
+    },
+    {
+      "id": "S008",
+      "at": 32.983,
+      "hit": 35.708,
+      "intent": "给桥镀上颜色",
+      "action": "从双子背后看，霓虹沿透明的桥向远端爬升，分出一条通往别处的亮线。",
+      "cameraNote": "缓横移，让两人的位置随视点改变",
+      "hitSource": "第二次迸音让远处的光路着色",
+      "cutReason": "第二次迸音让远处的光路着色",
+      "view": "ignition",
+      "actors": "NC",
+      "cast": "Neon",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "n02b",
+        "skyDuet"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "缓横移，让两人的位置随视点改变。双子并肩看向同一个目标，蓝光和粉光先并线，再分头奔向穹顶",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.91,
+        "events": [
+          35.708
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@n02b",
+      "resources": {
+        "n02b": "@n02b",
+        "skyDuet": "@skyDuet"
+      },
+      "drawingFrames": 327,
+      "rigFrames": 0
+    },
+    {
+      "id": "S009",
+      "at": 38.433,
+      "hit": 41.158,
+      "intent": "不走笔直的路",
+      "action": "Neon 沿弧线俯冲，转身掠过细长的光路，带出一道虹。",
+      "cameraNote": "侧跟转向与长尾",
+      "hitSource": "拉长的高音接一个回旋",
+      "cutReason": "拉长的高音接一个回旋",
+      "view": "skate",
+      "actors": "N",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgRun",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。侧跟转向与长尾。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.91,
+        "events": [
+          41.158
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgRun": "@bgRun"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 328
+    },
+    {
+      "id": "S010",
+      "at": 43.9,
+      "hit": 47.308,
+      "intent": "你能折起光吗",
+      "action": "Neon 倒悬在书房，指尖送去一道脉冲。Fable 看向她，低头把它折进书里。",
+      "cameraNote": "从倒悬的 Neon 横移到 Fable 的书脊，折光接纸页",
+      "hitSource": "大提琴般的低音区让动力放慢",
+      "cutReason": "大提琴般的低音区让动力放慢",
+      "view": "receive",
+      "actors": "FN",
+      "cast": "Fable",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "inklingB",
+        "f01",
+        "Codex",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "从倒悬的 Neon 横移到 Fable 的书脊，折光接纸页。Neon 倒悬在书页上方，想知道 Fable 能不能折起一道光。把双子送到书上的脉冲读成一串能够改变轨道的笔画",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.69,
+        "events": [
+          47.308
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "image": "@inklingB",
+      "resources": {
+        "inklingB": "@inklingB",
+        "f01": "@f01"
+      },
+      "drawingFrames": 328,
+      "rigFrames": 0,
+      "replies": [
+        {
+          "art": "inklingB",
+          "start": 44.04,
+          "end": 46.953,
+          "who": "Neon",
+          "text": "Can you fold light?"
+        }
+      ]
+    },
+    {
+      "id": "S011",
+      "at": 49.358,
+      "hit": 52.033,
+      "intent": "她悄悄改了终点",
+      "action": "Fable 右手托书，左手落笔。沿笔尖拐弯的光离开纸页，折成纸鹤。",
+      "cameraNote": "先看笔与书接触，再随纸鹤升起",
+      "hitSource": "长弓的呼吸给落笔",
+      "cutReason": "长弓的呼吸给落笔",
+      "view": "inscribe",
+      "actors": "F",
+      "cast": "Fable",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgAurum",
+        "Codex",
+        "Crane",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。先看笔与书接触，再随纸鹤升起。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "contact": true,
+          "reach": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.69,
+        "events": [
+          52.033
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgAurum": "@bgAurum"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 326
+    },
+    {
+      "id": "S012",
+      "at": 54.8,
+      "hit": 57.192,
+      "intent": "赌一颗星",
+      "action": "星轨在 Astra 指尖让路。Neon 和她约好，谁先触到星门，星就归谁。",
+      "cameraNote": "星环的末端化成掌中赌注，反向移过两人的目光",
+      "hitSource": "上行音推开星尘",
+      "cutReason": "上行音推开星尘",
+      "view": "orbits",
+      "actors": "AN",
+      "cast": "Astra",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "a01",
+        "wager",
+        "Crane",
+        "Marginalia",
+        "Stake"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "星环的末端化成掌中赌注，反向移过两人的目光。话音未落，一圈星尘已经赶到纸鹤前面Neon 和 Astra 打赌。谁先碰到门，星星就归谁。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          57.192
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "image": "@a01",
+      "resources": {
+        "a01": "@a01",
+        "wager": "@wager"
+      },
+      "drawingFrames": 327,
+      "rigFrames": 0,
+      "replies": [
+        {
+          "art": "wager",
+          "start": 57.01,
+          "end": 60.06,
+          "who": "Neon",
+          "text": "First to the gate wins a star."
+        }
+      ]
+    },
+    {
+      "id": "S013",
+      "at": 60.25,
+      "hit": 62.983,
+      "intent": "熟悉的停笔",
+      "action": "两人隔空相望。Astra 又为鹤让出旧日的窄路，这次鹤却停了。",
+      "cameraNote": "透过星环看两人，沿空隙斜移",
+      "hitSource": "持续音末端把鹤停在两人之间",
+      "cutReason": "持续音末端把鹤停在两人之间",
+      "view": "recognize",
+      "actors": "AF",
+      "cast": "Astra",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "twoFriendsB",
+        "Codex",
+        "Crane",
+        "Correspondence"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "透过星环看两人，沿空隙斜移。Astra 早早让开通道，纸鹤在两人之间停了半拍",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          62.983
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "letter"
+        ]
+      },
+      "letter": [
+        "You still do."
+      ],
+      "image": "@twoFriendsB",
+      "resources": {
+        "twoFriendsB": "@twoFriendsB"
+      },
+      "drawingFrames": 246,
+      "rigFrames": 0
+    },
+    {
+      "id": "S014",
+      "at": 64.342,
+      "hit": 65.708,
+      "intent": "多添一笔",
+      "action": "金鹤展开，笔端落下的墨滴改了折痕，原来的轨道也随着它转向。",
+      "cameraNote": "留在羽笔特写上，沿笔锋过渡",
+      "hitSource": "滚奏前一记弦弓反手",
+      "cutReason": "滚奏前一记弦弓反手",
+      "view": "amend",
+      "actors": "F",
+      "cast": "Fable",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "flourish",
+        "Crane"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "留在羽笔特写上，沿笔锋过渡。空中折纸打开，笔尖滴出一个未说完的转向",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          65.708
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@flourish",
+      "resources": {
+        "flourish": "@flourish"
+      },
+      "drawingFrames": 204,
+      "rigFrames": 0
+    },
+    {
+      "id": "S015",
+      "at": 67.75,
+      "hit": 69.108,
+      "intent": "原来你也会变招",
+      "action": "金色折痕映进 Astra 的眼睛，翡翠光重新涌起。",
+      "cameraNote": "反打近景，在眼下稍停",
+      "hitSource": "重音让金色倒映在眼底",
+      "cutReason": "重音让金色倒映在眼底",
+      "view": "smile",
+      "actors": "A",
+      "cast": "Astra",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "a02b"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "反打近景，在眼下稍停。虹膜先映出折纸的金光，翡翠随后向外满溢",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.43,
+        "events": [
+          69.108
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@a02b",
+      "resources": {
+        "a02b": "@a02b"
+      },
+      "drawingFrames": 164,
+      "rigFrames": 0
+    },
+    {
+      "id": "S016",
+      "at": 70.475,
+      "hit": 73.2,
+      "intent": "弧道被抢",
+      "action": "Neon 从下方追上来。Astra 引弧，直道突然向天空卷去。",
+      "cameraNote": "从侧方跟随交错的两道轨迹",
+      "hitSource": "重拍打断匀速前行",
+      "cutReason": "重拍打断匀速前行",
+      "view": "intercept",
+      "actors": "NA",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgVault",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。从侧方跟随交错的两道轨迹。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          73.2
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgVault": "@bgVault"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 245
+    },
+    {
+      "id": "S017",
+      "at": 74.558,
+      "hit": 77.3,
+      "intent": "借曲率脱身",
+      "action": "Neon 翻身越过外弯，借自己的电弧把两人的高低位置对调。",
+      "cameraNote": "沿用上一镜的空间相机，绕过弯心",
+      "hitSource": "旋律回升时出弯",
+      "cutReason": "旋律回升时出弯",
+      "view": "somersault",
+      "actors": "NA",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgVault",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。沿用上一镜的空间相机，绕过弯心。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.91,
+        "events": [
+          77.3
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgVault": "@bgVault"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 246
+    },
+    {
+      "id": "S018",
+      "at": 78.658,
+      "hit": 80.017,
+      "intent": "姐姐算到了落点",
+      "action": "Carbon 接住一缕翠色的残光，借晶面把它折向星门。",
+      "cameraNote": "斜向看棱晶与她的视线",
+      "hitSource": "短弓改变折射方向",
+      "cutReason": "短弓改变折射方向",
+      "view": "prism",
+      "actors": "C",
+      "cast": "Carbon",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "c03",
+        "Oculus"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "斜向看棱晶与她的视线。Neon 冲过的曲线上还留着翠色。Carbon 在棱镜尖截住一缕，把它折成通向星门的捷径。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "bloom",
+        "level": 0.69,
+        "events": [
+          80.017
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@c03",
+      "resources": {
+        "c03": "@c03"
+      },
+      "drawingFrames": 245,
+      "rigFrames": 0
+    },
+    {
+      "id": "S019",
+      "at": 82.742,
+      "hit": 85.467,
+      "intent": "先到一步",
+      "action": "Neon 伸手碰到门，赌约里的金环星在指尖亮起。她赢了这一局，门却没有打开。",
+      "cameraNote": "跟住剪影抬手，按指端位置接定格",
+      "hitSource": "低鼓把指尖前的闪光压入门心",
+      "cutReason": "低鼓把指尖前的闪光压入门心",
+      "view": "threshold",
+      "actors": "N",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "n03b",
+        "bgGate",
+        "Oculus",
+        "Relief",
+        "Stake"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。跟住剪影抬手，按指端位置接定格。衔接一个插画强调段，按绝对时间匹配光路。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "contact": true,
+          "reach": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.69,
+        "events": [
+          85.467
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "n03b": "@n03b",
+        "bgGate": "@bgGate"
+      },
+      "drawingFrames": 101,
+      "rigFrames": 144
+    },
+    {
+      "id": "S020",
+      "at": 86.833,
+      "hit": 87.183,
+      "intent": "门拒绝了她",
+      "action": "星门向心收缩，Neon 失重后仰，原来的光路从身后熄灭。",
+      "cameraNote": "由星门向外急撤",
+      "hitSource": "第一次突然抽空",
+      "cutReason": "第一次突然抽空",
+      "view": "reject",
+      "actors": "N",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgGate",
+        "Oculus",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。由星门向外急撤。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "fracture",
+        "level": 0.69,
+        "events": [
+          87.183
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgGate": "@bgGate"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 165
+    },
+    {
+      "id": "S021",
+      "at": 89.567,
+      "hit": 91.617,
+      "intent": "放弃领先的位置",
+      "action": "Carbon 选择拆掉自己脚下的捷径，散落的晶片转向下方。",
+      "cameraNote": "从她的眼神向伸出的手滑落",
+      "hitSource": "空拍后的单一重击让晶石碎开",
+      "cutReason": "空拍后的单一重击让晶石碎开",
+      "view": "decision",
+      "actors": "C",
+      "cast": "Carbon",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "c04"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "从她的眼神向伸出的手滑落。Carbon 松开通向星门的最后一块晶体，碎片掉进下方的缺口",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "fracture",
+        "level": 0.69,
+        "events": [
+          91.617
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@c04",
+      "resources": {
+        "c04": "@c04"
+      },
+      "drawingFrames": 163,
+      "rigFrames": 0
+    },
+    {
+      "id": "S022",
+      "at": 92.292,
+      "hit": 94.342,
+      "intent": "把地面递给她",
+      "action": "姐姐把桥接到脚下。Neon 终于明白，姐姐早料到她可能需要这条路。",
+      "cameraNote": "追随落下的身体，以目光停顿收尾",
+      "hitSource": "主奏重回，落脚接鼓点",
+      "cutReason": "主奏重回，落脚接鼓点",
+      "view": "catch",
+      "actors": "CN",
+      "cast": "Carbon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "neonAnswer",
+        "bgDusk",
+        "Relief",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。追随落下的身体，以目光停顿收尾。衔接一个插画强调段，按绝对时间匹配光路。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "contact": true,
+          "reach": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.69,
+        "events": [
+          94.342
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "resources": {
+        "neonAnswer": "@neonAnswer",
+        "bgDusk": "@bgDusk"
+      },
+      "drawingFrames": 51,
+      "rigFrames": 194,
+      "replies": [
+        {
+          "art": "neonAnswer",
+          "start": 95.546,
+          "end": 97.132,
+          "who": "Neon",
+          "text": "You knew."
+        }
+      ]
+    },
+    {
+      "id": "S023",
+      "at": 96.383,
+      "hit": 99.108,
+      "intent": "这次换我托住你",
+      "action": "那句轻声的回应还留在眼里，Neon 已借姐姐的落点反向起跳，送她一程。",
+      "cameraNote": "越过肩线俯看指尖和支撑脚",
+      "hitSource": "轻跳音向后传导",
+      "cutReason": "轻跳音向后传导",
+      "view": "return",
+      "actors": "NC",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "neonAnswer",
+        "bgDusk",
+        "Relief",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。越过肩线俯看指尖和支撑脚。衔接一个插画强调段，按绝对时间匹配光路。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "contact": true,
+          "reach": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.91,
+        "events": [
+          99.108
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "resources": {
+        "neonAnswer": "@neonAnswer",
+        "bgDusk": "@bgDusk"
+      },
+      "drawingFrames": 44,
+      "rigFrames": 202,
+      "replies": [
+        {
+          "art": "neonAnswer",
+          "start": 95.546,
+          "end": 97.132,
+          "who": "Neon",
+          "text": "You knew."
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "at": 100.475,
+      "hit": 103.208,
+      "intent": "两条互相点亮的路",
+      "action": "晶台抬升，两人向不同高度交叉加速，原本向下的支点成为上升的路。",
+      "cameraNote": "绕开晶台，两条尾迹换位",
+      "hitSource": "短弓旋回带出交叉",
+      "cutReason": "短弓旋回带出交叉",
+      "view": "lift",
+      "actors": "CN",
+      "cast": "Carbon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgDusk",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。绕开晶台，两条尾迹换位。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.91,
+        "events": [
+          103.208
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgDusk": "@bgDusk"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 246
+    },
+    {
+      "id": "S025",
+      "at": 104.567,
+      "hit": 107.292,
+      "intent": "也给它留条归路",
+      "action": "Carbon 把晶种分给 Fable，请她给纸鹤也留一条归路。光沿着晶体的切面折出一只翅膀。",
+      "cameraNote": "双人掌间横移",
+      "hitSource": "再次重奏时结盟",
+      "cutReason": "再次重奏时结盟",
+      "view": "alliance",
+      "actors": "FC",
+      "cast": "Fable",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "allianceB",
+        "Codex",
+        "Crane",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "双人掌间横移。Carbon 把晶种分给 Fable，请她给纸鹤也留一条归路。光沿着晶体的切面折出一只翅膀。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.69,
+        "events": [
+          107.292
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "image": "@allianceB",
+      "resources": {
+        "allianceB": "@allianceB"
+      },
+      "drawingFrames": 245,
+      "rigFrames": 0,
+      "replies": [
+        {
+          "art": "allianceB",
+          "start": 104.839,
+          "end": 108.137,
+          "who": "Carbon",
+          "text": "Give it a way back."
+        }
+      ]
+    },
+    {
+      "id": "S026",
+      "at": 108.658,
+      "hit": 110.7,
+      "intent": "伙伴没有交出选择",
+      "action": "一只带晶核的鹤离开金色鸟群，独自飞往星井。",
+      "cameraNote": "跟着翅尖扫过书页",
+      "hitSource": "密弓变长音，孤鹤离群",
+      "cutReason": "密弓变长音，孤鹤离群",
+      "view": "flock",
+      "actors": "F",
+      "cast": "Fable",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "f02",
+        "Codex",
+        "Crane"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "跟着翅尖扫过书页。群鹤遵从熟悉的路径，携带晶核的一只却忽然折向星井",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.69,
+        "events": [
+          110.7
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@f02",
+      "resources": {
+        "f02": "@f02"
+      },
+      "drawingFrames": 224,
+      "rigFrames": 0
+    },
+    {
+      "id": "S027",
+      "at": 112.4,
+      "hit": 115.483,
+      "intent": "追到井底",
+      "action": "Astra 接住蓝色光点，将纸鹤的直线牵成绕行掌心的轨道。",
+      "cameraNote": "横过伸出的手，停在判断的眼神上",
+      "hitSource": "低音主题返回，暂缓追逐",
+      "cutReason": "低音主题返回，暂缓追逐",
+      "view": "well",
+      "actors": "A",
+      "cast": "Astra",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "a03b",
+        "Crane"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "横过伸出的手，停在判断的眼神上。Astra 没有放走这只蓝翅鸟。她抽出晶体的光，使飞过掌心的金线弯回起点。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          115.483
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@a03b",
+      "resources": {
+        "a03b": "@a03b"
+      },
+      "drawingFrames": 308,
+      "rigFrames": 0
+    },
+    {
+      "id": "S028",
+      "at": 117.533,
+      "hit": 120.258,
+      "intent": "把孤鹤带回自己的轨道",
+      "action": "Astra 张开引力井，纸鹤的去路绕成闭环。井缘从前方折向背面。",
+      "cameraNote": "随手势升高，交给吸积盘特写",
+      "hitSource": "长弓拉出盘面",
+      "cutReason": "长弓拉出盘面",
+      "view": "distort",
+      "actors": "A",
+      "cast": "Astra",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgWell",
+        "Crane",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。随手势升高，交给吸积盘特写。衔接一个插画强调段，按绝对时间匹配光路。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          120.258
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 123,
+      "rigFrames": 204
+    },
+    {
+      "id": "S029",
+      "at": 122.983,
+      "hit": 125.717,
+      "intent": "不肯让路的旧友",
+      "action": "Fable 试图劈开闭环，Astra 抢先反转轨道。两人的视线隔着变弯的金线相撞。",
+      "cameraNote": "从隔井对峙切到双人对视",
+      "hitSource": "上行乐句逐级加压",
+      "cutReason": "上行乐句逐级加压",
+      "view": "answer",
+      "actors": "FA",
+      "cast": "Fable",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "duel",
+        "bgWell",
+        "Crane",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。从隔井对峙切到双人对视。衔接一个插画强调段，按绝对时间匹配光路。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          125.717
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "duel": "@duel",
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 152,
+      "rigFrames": 175
+    },
+    {
+      "id": "S030",
+      "at": 128.433,
+      "hit": 131.158,
+      "intent": "失去惯用的办法",
+      "action": "被送走的纸鹤返回掌心。翅膀由暖金退回素纸，Fable 没有再把它送出去。",
+      "cameraNote": "视线从掌中移到面颊",
+      "hitSource": "加速前停笔",
+      "cutReason": "加速前停笔",
+      "view": "refuse",
+      "actors": "F",
+      "cast": "Fable",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "f03b",
+        "Crane",
+        "Correspondence"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "视线从掌中移到面颊。纸鹤回到 Fable 掌心，羽翼从暖色冷却成素纸，她没有再往前送。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.43,
+        "events": [
+          131.158
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "letter"
+        ]
+      },
+      "letter": [
+        "For once,",
+        "I had no answer."
+      ],
+      "image": "@f03b",
+      "resources": {
+        "f03b": "@f03b"
+      },
+      "drawingFrames": 307,
+      "rigFrames": 0
+    },
+    {
+      "id": "S031",
+      "at": 133.55,
+      "hit": 135.075,
+      "intent": "奇点封门",
+      "action": "Astra 将星轨束向一点。四角星被缠住，星门闭合。",
+      "cameraNote": "从收手的剪影进入远景",
+      "hitSource": "短停与三记低鼓",
+      "cutReason": "短停与三记低鼓",
+      "view": "lock",
+      "actors": "A",
+      "cast": "Astra",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgGate",
+        "bgWell",
+        "Oculus",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。从收手的剪影进入远景。衔接一个插画强调段，按绝对时间匹配光路。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          135.075
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgGate": "@bgGate",
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 103,
+      "rigFrames": 122
+    },
+    {
+      "id": "S032",
+      "at": 137.3,
+      "hit": 138.658,
+      "intent": "妹妹再闯重围",
+      "action": "Neon 挑战三道倾斜轨道，Astra 扭转角度，迫使她连续改道。",
+      "cameraNote": "在同一空间追过三道星环",
+      "hitSource": "第三轮强拍",
+      "cutReason": "第三轮强拍",
+      "view": "slalom",
+      "actors": "NA",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgWell",
+        "Oculus",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。在同一空间追过三道星环。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          138.658
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 164
+    },
+    {
+      "id": "S033",
+      "at": 140.017,
+      "hit": 142.742,
+      "intent": "把阻力改成弹弓",
+      "action": "Neon 收腿旋身，借引力弹出。反作用力将 Astra 拖向井心，Carbon 从下方进入。",
+      "cameraNote": "追随内环留住回弹的一瞬",
+      "hitSource": "弦音急升",
+      "cutReason": "弦音急升",
+      "view": "bank",
+      "actors": "NAC",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgWell",
+        "Oculus",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。追随内环留住回弹的一瞬。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.91,
+        "events": [
+          142.742
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 246
+    },
+    {
+      "id": "S034",
+      "at": 144.117,
+      "hit": 146.833,
+      "intent": "空间也需要支点",
+      "action": "Carbon 跃入引力井，把结晶送到对手掌上。Astra 先接稳，才改变轨道。",
+      "cameraNote": "在井心反转，向两只手靠近",
+      "hitSource": "鼓点把折射传到另一侧",
+      "cutReason": "鼓点把折射传到另一侧",
+      "view": "bruise",
+      "actors": "CAN",
+      "cast": "Carbon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgWell",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。在井心反转，向两只手靠近。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.91,
+        "events": [
+          146.833
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 245
+    },
+    {
+      "id": "S035",
+      "at": 148.208,
+      "hit": 150.925,
+      "intent": "你回来接我了",
+      "action": "星井里，Carbon 向劲敌伸手。晶索绷紧，Astra 让自己的星轨也沿着晶格生长。",
+      "cameraNote": "顺着两只手之间的银线，接到 Astra 掌心",
+      "hitSource": "旋律重现时改变解法",
+      "cutReason": "旋律重现时改变解法",
+      "view": "borrow",
+      "actors": "AC",
+      "cast": "Astra",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "moorB",
+        "a04",
+        "Oculus",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "顺着两只手之间的银线，接到 Astra 掌心。Carbon 在坠落的星井里朝对手伸手，银色索线拉直了两人的距离。这次回到相同的掌心是一颗蓝晶，Astra 让轨道沿晶格展开成直线。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "bloom",
+        "level": 0.69,
+        "events": [
+          150.925
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "image": "@moorB",
+      "resources": {
+        "moorB": "@moorB",
+        "a04": "@a04"
+      },
+      "drawingFrames": 245,
+      "rigFrames": 0,
+      "replies": [
+        {
+          "art": "moorB",
+          "start": 148.244,
+          "end": 150.643,
+          "who": "Astra",
+          "text": "You came back for me?"
+        }
+      ]
+    },
+    {
+      "id": "S036",
+      "at": 152.292,
+      "hit": 153.65,
+      "intent": "还欠妹妹一颗星",
+      "action": "Carbon 一眼就认出了自己的办法。她只提醒 Astra，欠妹妹的那颗星得还。",
+      "cameraNote": "顺着反光停在神态特写",
+      "hitSource": "轻拍让翡翠六边形成为回应",
+      "cutReason": "轻拍让翡翠六边形成为回应",
+      "view": "nod",
+      "actors": "C",
+      "cast": "Carbon",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "c05",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "顺着反光停在神态特写。Carbon 一眼就认出了自己的办法。她只提醒 Astra，欠妹妹的那颗星得还。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.43,
+        "events": [
+          153.65
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "image": "@c05",
+      "resources": {
+        "c05": "@c05"
+      },
+      "drawingFrames": 164,
+      "rigFrames": 0,
+      "replies": [
+        {
+          "art": "c05",
+          "start": 152.388,
+          "end": 154.992,
+          "who": "Carbon",
+          "text": "You owe my sister a star."
+        }
+      ]
+    },
+    {
+      "id": "S037",
+      "at": 155.025,
+      "hit": 157.742,
+      "intent": "直线仍然到不了门后",
+      "action": "Neon 和金鹤并行，直路在门前弯回。折痕散成飞舞的纸页。",
+      "cameraNote": "追着鹤急转，让纸页落向下方",
+      "hitSource": "高频弓末端破碎",
+      "cutReason": "高频弓末端破碎",
+      "view": "lastpage",
+      "actors": "FN",
+      "cast": "Fable",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgGate",
+        "Codex",
+        "Crane",
+        "Oculus",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。追着鹤急转，让纸页落向下方。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "fracture",
+        "level": 0.91,
+        "events": [
+          157.742
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgGate": "@bgGate"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 250
+    },
+    {
+      "id": "S038",
+      "at": 159.2,
+      "hit": 160.467,
+      "intent": "旧法则已经写完",
+      "action": "散页在 Fable 的手边合拢。书合上，星门的光从闭着的眼睫退下去。",
+      "cameraNote": "顺同一张纸降至法典，再接眼睑",
+      "hitSource": "断奏让散页合拢，接短暂的呼吸",
+      "cutReason": "断奏让散页合拢，接短暂的呼吸",
+      "view": "silence",
+      "actors": "FN",
+      "cast": "Fable",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "f04",
+        "bgGate",
+        "Codex",
+        "Crane",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。顺同一张纸降至法典，再接眼睑。衔接一个插画强调段，按绝对时间匹配光路。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true
+        }
+      },
+      "fxPlan": {
+        "kind": "fracture",
+        "level": 0.43,
+        "events": [
+          160.467
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "f04": "@f04",
+        "bgGate": "@bgGate"
+      },
+      "drawingFrames": 141,
+      "rigFrames": 99
+    },
+    {
+      "id": "S039",
+      "at": 163.192,
+      "hit": 165.917,
+      "intent": "写到最后一笔之前",
+      "action": "Fable 放开法典，伸指在空中描出四角星，偏偏空出右侧最后一段。",
+      "cameraNote": "跟住食指尖，纸上保留同样的空缺",
+      "hitSource": "低音断奏的断点变成空缺",
+      "cutReason": "低音断奏的断点变成空缺",
+      "view": "blank",
+      "actors": "F",
+      "cast": "Fable",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "palimpsest",
+        "bgWell",
+        "Codex",
+        "Oculus",
+        "Correspondence",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。跟住食指尖，纸上保留同样的空缺。衔接一个插画强调段，按绝对时间匹配光路。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "contact": true,
+          "reach": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.69,
+        "events": [
+          165.917
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "letter"
+        ]
+      },
+      "letter": [
+        "So I left room",
+        "for one."
+      ],
+      "resources": {
+        "palimpsest": "@palimpsest",
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 145,
+      "rigFrames": 182
+    },
+    {
+      "id": "S040",
+      "at": 168.65,
+      "hit": 171.375,
+      "intent": "纸桥的另一端",
+      "action": "先是星轨替纸鹤让路的往事。随后是 Carbon 搭的小纸桥，光从另一头回来。Fable 终于知道该让谁写完那一笔。",
+      "cameraNote": "两段回忆在同一片金光里相接，沿桥拱上升到飞出的鹤",
+      "hitSource": "弓法重返最初的短句",
+      "cutReason": "弓法重返最初的短句",
+      "view": "memory",
+      "actors": "FAC",
+      "cast": "Astra",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "oldFriendB",
+        "paperSpanB",
+        "Crane"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "两段回忆在同一片金光里相接，沿桥拱上升到飞出的鹤。每次纸鹤起飞之前，另一双手已经为它让路还有一段回忆。Carbon 用一张纸搭了座桥，一束光从另一端走回来。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.43,
+        "events": [
+          171.375
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@oldFriendB",
+      "resources": {
+        "oldFriendB": "@oldFriendB",
+        "paperSpanB": "@paperSpanB"
+      },
+      "drawingFrames": 327,
+      "rigFrames": 0
+    },
+    {
+      "id": "S041",
+      "at": 174.1,
+      "hit": 176.5,
+      "intent": "把边界当成纸",
+      "action": "金鹤在门前自己展开，纸的边缘融进夜空。折痕爬过门框。",
+      "cameraNote": "随展开的双翼退向星门全景",
+      "hitSource": "第三次弦乐答句让折痕越出纸面",
+      "cutReason": "第三次弦乐答句让折痕越出纸面",
+      "view": "unfold",
+      "actors": "",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgUnfold",
+        "bgWell",
+        "Crane",
+        "Oculus"
+      ],
+      "motionPlan": {
+        "character": false,
+        "mode": "existing",
+        "reason": "随展开的双翼退向星门全景。金鹤摊平成纸张，折痕透进夜空。没有手伸过来，右侧的缺口却由反方向续上，折出的绿鹤逆向飞出。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": false
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          176.5
+        ],
+        "protect": [
+          "center"
+        ]
+      },
+      "image": "@bgUnfold",
+      "resources": {
+        "bgUnfold": "@bgUnfold",
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 328,
+      "rigFrames": 0
+    },
+    {
+      "id": "S042",
+      "at": 179.558,
+      "hit": 180.908,
+      "intent": "空白自己续写",
+      "action": "无人触碰，缺口从另一端长出逆行的绿线，自己完成最后一折，飞出一只翡翠鹤。",
+      "cameraNote": "延续上一扇门，跟住逆行的光",
+      "hitSource": "伴奏骤减，保留高音",
+      "cutReason": "伴奏骤减，保留高音",
+      "view": "impossible",
+      "actors": "",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgUnfold",
+        "bgWell",
+        "Crane",
+        "Oculus"
+      ],
+      "motionPlan": {
+        "character": false,
+        "mode": "existing",
+        "reason": "延续上一扇门，跟住逆行的光。金鹤摊平成纸张，折痕透进夜空。没有手伸过来，右侧的缺口却由反方向续上，折出的绿鹤逆向飞出。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": false
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          180.908
+        ],
+        "protect": [
+          "center"
+        ]
+      },
+      "image": "@bgUnfold",
+      "resources": {
+        "bgUnfold": "@bgUnfold",
+        "bgWell": "@bgWell"
+      },
+      "drawingFrames": 205,
+      "rigFrames": 0
+    },
+    {
+      "id": "S043",
+      "at": 182.983,
+      "hit": 185.033,
+      "intent": "她第一个看懂了",
+      "action": "翡翠鹤掠过 Astra 的眼睛。她望向折回的光，这时信里才承认是谁先看懂。",
+      "cameraNote": "停在受光的侧脸，让出视线前方",
+      "hitSource": "长音容纳反应",
+      "cutReason": "长音容纳反应",
+      "view": "understand",
+      "actors": "A",
+      "cast": "Astra",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "a05",
+        "Crane",
+        "Correspondence"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "停在受光的侧脸，让出视线前方。新生的绿鹤从虹膜前逆行掠过。只有在她认出它以后，才落下那句旧友的旁白。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.43,
+        "events": [
+          185.033
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "letter"
+        ]
+      },
+      "letter": [
+        "You saw it first."
+      ],
+      "image": "@a05",
+      "resources": {
+        "a05": "@a05"
+      },
+      "drawingFrames": 328,
+      "rigFrames": 0
+    },
+    {
+      "id": "S044",
+      "at": 188.442,
+      "hit": 191.167,
+      "intent": "这一回她把星轨交给旧友",
+      "action": "两人同时伸手。指尖在空心星内相遇，暖金与翡翠交换，朝彼此的方向散去。",
+      "cameraNote": "从对称双人推到同一接触点",
+      "hitSource": "高音滑落时交换手势",
+      "cutReason": "高音滑落时交换手势",
+      "view": "reply",
+      "actors": "AF",
+      "cast": "Astra",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgUnfold",
+        "Crane",
+        "Oculus",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。从对称双人推到同一接触点。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "contact": true,
+          "reach": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.69,
+        "events": [
+          191.167
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgUnfold": "@bgUnfold"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 286
+    },
+    {
+      "id": "S045",
+      "at": 193.208,
+      "hit": 194.575,
+      "intent": "从一座桥到万千支点",
+      "action": "Carbon 把掌中晶体的结构送进天空。霜枝不再只通往一个方向。",
+      "cameraNote": "沿指端向树冠移去",
+      "hitSource": "鼓组渐回",
+      "cutReason": "鼓组渐回",
+      "view": "bridge",
+      "actors": "C",
+      "cast": "Carbon",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "c06b",
+        "bgBough"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "沿指端向树冠移去。Carbon 再次托起同一颗晶石，却把一道桥拆成成千上万条可走的路。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "bloom",
+        "level": 0.91,
+        "events": [
+          194.575
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "image": "@c06b",
+      "resources": {
+        "c06b": "@c06b",
+        "bgBough": "@bgBough"
+      },
+      "drawingFrames": 205,
+      "rigFrames": 0
+    },
+    {
+      "id": "S046",
+      "at": 196.617,
+      "hit": 198.667,
+      "intent": "愿赌服输",
+      "action": "Neon 在转身中点燃支路。Astra 送来一颗带金环的星，兑现赌约。",
+      "cameraNote": "跟完一个转身，沿星的轨道看见两人的笑",
+      "hitSource": "快速上行",
+      "cutReason": "快速上行",
+      "view": "light",
+      "actors": "NA",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "keeper",
+        "bgBough",
+        "Relief",
+        "Marginalia",
+        "Stake"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。跟完一个转身，沿星的轨道看见两人的笑。以连续的光轨相接。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "contact": true,
+          "reach": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.91,
+        "events": [
+          198.667
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "resources": {
+        "keeper": "@keeper",
+        "bgBough": "@bgBough"
+      },
+      "drawingFrames": 60,
+      "rigFrames": 144,
+      "replies": [
+        {
+          "art": "keeper",
+          "start": 199.085,
+          "end": 201.231,
+          "who": "Astra",
+          "text": "A bet’s a bet."
+        }
+      ]
+    },
+    {
+      "id": "S047",
+      "at": 200.025,
+      "hit": 201.733,
+      "intent": "她把星送去了哪里",
+      "action": "Neon 让赢来的星离开手心，沿霓光加入另外三人的来路。四线合拢，寂静里只留下一点脉动。",
+      "cameraNote": "从摊开的手心跟到四条路相遇的地方",
+      "hitSource": "孤立高音前收束",
+      "cutReason": "孤立高音前收束",
+      "view": "inhalation",
+      "actors": "NA",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "keeper",
+        "bgCrown",
+        "bgUnfold",
+        "Oculus",
+        "Marginalia",
+        "Stake"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "从摊开的手心跟到四条路相遇的地方。Astra 兑现约定。Neon 让赢来的星离开掌心，送向四条路相接的地方。四种颜色卷入同一颗星。停一口气，光沿四条来路喷涌而出，缝里是另一片天。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "orbit",
+        "level": 0.69,
+        "events": [
+          201.733
+        ],
+        "protect": [
+          "center",
+          "face",
+          "hands",
+          "ink"
+        ]
+      },
+      "image": "@keeper",
+      "resources": {
+        "keeper": "@keeper",
+        "bgCrown": "@bgCrown",
+        "bgUnfold": "@bgUnfold"
+      },
+      "drawingFrames": 163,
+      "rigFrames": 0,
+      "cast": "Neon",
+      "replies": [
+        {
+          "art": "keeper",
+          "start": 199.085,
+          "end": 201.231,
+          "who": "Astra",
+          "text": "A bet’s a bet."
+        }
+      ]
+    },
+    {
+      "id": "S048",
+      "at": 202.75,
+      "hit": 204.117,
+      "intent": "门内是另一片天空",
+      "action": "蓄力后的星爆沿四条来路铺开，星云和晶体交织。门后露出碧蓝天空。",
+      "cameraNote": "保持星心，沿打开的缺口穿出",
+      "hitSource": "最后一次主题强入",
+      "cutReason": "最后一次主题强入",
+      "view": "supernova",
+      "actors": "",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgCrown",
+        "bgUnfold",
+        "Oculus"
+      ],
+      "motionPlan": {
+        "character": false,
+        "mode": "existing",
+        "reason": "保持星心，沿打开的缺口穿出。四种颜色卷入同一颗星。停一口气，光沿四条来路喷涌而出，缝里是另一片天。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": false
+        }
+      },
+      "fxPlan": {
+        "kind": "bloom",
+        "level": 0.91,
+        "events": [
+          204.117
+        ],
+        "protect": [
+          "center"
+        ]
+      },
+      "image": "@bgCrown",
+      "resources": {
+        "bgCrown": "@bgCrown",
+        "bgUnfold": "@bgUnfold"
+      },
+      "drawingFrames": 246,
+      "rigFrames": 0
+    },
+    {
+      "id": "S049",
+      "at": 206.842,
+      "hit": 209.567,
+      "intent": "还要比一次",
+      "action": "Neon 和 Astra 抢入空隙。上下转向的两条航迹交叉，另两人从下方赶来。",
+      "cameraNote": "侧向追越，沿航迹俯冲",
+      "hitSource": "高音的二次上冲",
+      "cutReason": "高音的二次上冲",
+      "view": "parallel",
+      "actors": "NAFC",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgBeyond",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。侧向追越，沿航迹俯冲。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.69,
+        "events": [
+          209.567
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgBeyond": "@bgBeyond"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 204
+    },
+    {
+      "id": "S050",
+      "at": 210.25,
+      "hit": 212.633,
+      "intent": "她们也没有退出比赛",
+      "action": "视点从上层落到下层，Fable 和 Carbon 交换位置，四条路被照亮。",
+      "cameraNote": "沿同一运动下降，贴近下方一对",
+      "hitSource": "再来一次的短句",
+      "cutReason": "再来一次的短句",
+      "view": "wings",
+      "actors": "FCNA",
+      "cast": "Fable",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgBeyond",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。沿同一运动下降，贴近下方一对。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.69,
+        "events": [
+          212.633
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgBeyond": "@bgBeyond"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 205
+    },
+    {
+      "id": "S051",
+      "at": 213.658,
+      "hit": 216.383,
+      "intent": "我还是想赢你",
+      "action": "Fable 向 Astra 坦白胜负心。两只鹤分开，双子已经冲到前面，正回头向她们笑。",
+      "cameraNote": "从旧友对视切向双子回看的反打，以晨光为轴",
+      "hitSource": "主题末尾留下那句仍想获胜的信",
+      "cutReason": "主题末尾留下那句仍想获胜的信",
+      "view": "salute",
+      "actors": "FACN",
+      "cast": "Fable",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "rivalsB",
+        "together",
+        "Crane",
+        "Correspondence"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hold",
+        "reason": "从旧友对视切向双子回看的反打，以晨光为轴。两只纸鹤从同一个点分开，Fable 承认自己还是想赢。姐妹俩早已抢先一步，回头等旧友追来。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": true
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.43,
+        "events": [
+          216.383
+        ],
+        "protect": [
+          "face",
+          "hands",
+          "letter"
+        ]
+      },
+      "letter": [
+        "I still want",
+        "to beat you."
+      ],
+      "image": "@rivalsB",
+      "resources": {
+        "rivalsB": "@rivalsB",
+        "together": "@together"
+      },
+      "drawingFrames": 245,
+      "rigFrames": 0
+    },
+    {
+      "id": "S052",
+      "at": 217.75,
+      "hit": 220.475,
+      "intent": "每人都有自己的下一步",
+      "action": "四人回望，各自转向天际，接连穿过星环，在同一句高音上再次加速。",
+      "cameraNote": "从正面看她们转身，再跟到背后",
+      "hitSource": "持续高音推到全景",
+      "cutReason": "持续高音推到全景",
+      "view": "race",
+      "actors": "NCFA",
+      "cast": "Neon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgInfinity",
+        "Oculus",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。从正面看她们转身，再跟到背后。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.91,
+        "events": [
+          220.475
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "resources": {
+        "bgInfinity": "@bgInfinity"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 245
+    },
+    {
+      "id": "S053",
+      "at": 221.833,
+      "hit": 223.542,
+      "intent": "星门之后还有无数星门",
+      "action": "视点留下，四人从画面中央远去。她们没有抵达最后一扇门。",
+      "cameraNote": "逐渐停止追赶，留出远方天光",
+      "hitSource": "最后两记强击撤回跟随的视点",
+      "cutReason": "最后两记强击撤回跟随的视点",
+      "view": "horizon",
+      "actors": "CFAN",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "bgInfinity",
+        "Oculus",
+        "Relief"
+      ],
+      "motionPlan": {
+        "character": true,
+        "mode": "hybrid",
+        "reason": "由场景代码对角色关节与曲面逐帧求值。逐渐停止追赶，留出远方天光。用空间相机投影剪影，保留发型与衣摆。",
+        "keepPainting": true,
+        "signals": {
+          "depth": true,
+          "locomotion": true
+        }
+      },
+      "fxPlan": {
+        "kind": "wake",
+        "level": 0.91,
+        "events": [
+          223.542
+        ],
+        "protect": [
+          "face",
+          "hands"
+        ]
+      },
+      "cast": "Carbon",
+      "rig": "anatomy.mjs / dance.mjs",
+      "performance": "acting",
+      "resources": {
+        "bgInfinity": "@bgInfinity"
+      },
+      "drawingFrames": 0,
+      "rigFrames": 123
+    },
+    {
+      "id": "S054",
+      "at": 223.8667,
+      "hit": 225.933,
+      "intent": "书页另一边的回信",
+      "action": "Fable 在左页签名。右页多了一句顽皮的回话，下面是 Carbon 和 Neon 两个名字。",
+      "cameraNote": "慢慢离开书脊，留足尾音",
+      "hitSource": "回声逐层消失",
+      "cutReason": "回声逐层消失",
+      "view": "coda",
+      "actors": "",
+      "style": "custom",
+      "script": "film.mjs",
+      "three": true,
+      "enter": "cut",
+      "draft": false,
+      "post": {
+        "glow": 0
+      },
+      "needs": [
+        "afterword",
+        "Codex",
+        "Crane",
+        "Correspondence",
+        "Marginalia"
+      ],
+      "motionPlan": {
+        "character": false,
+        "mode": "existing",
+        "reason": "慢慢离开书脊，留足尾音。Fable 在左页签名。右页多了一句顽皮的回话，下面是 Carbon 和 Neon 两个名字。",
+        "keepPainting": true,
+        "signals": {
+          "turn": false,
+          "depth": false,
+          "locomotion": false,
+          "reach": false,
+          "contact": false,
+          "quiet": false
+        }
+      },
+      "fxPlan": {
+        "kind": "pulse",
+        "level": 0.43,
+        "events": [
+          225.933
+        ],
+        "protect": [
+          "type",
+          "fold",
+          "letter",
+          "ink"
+        ]
+      },
+      "letter": [
+        "Fable"
+      ],
+      "image": "@afterword",
+      "resources": {
+        "afterword": "@afterword"
+      },
+      "drawingFrames": 504,
+      "rigFrames": 0,
+      "replies": [
+        {
+          "art": "afterword",
+          "start": 227.457,
+          "end": 231.305,
+          "who": "Carbon & Neon",
+          "text": "Catch us first."
+        },
+        {
+          "art": "afterword",
+          "start": 228.189,
+          "end": 231.305,
+          "who": "Carbon & Neon",
+          "text": "Carbon & Neon"
+        }
+      ]
+    }
+  ],
+  "mastering": {
+    "source": "in/source.mp3",
+    "sourceSha256": "f3eaf490663f32186f47e2dfbbb5297a9b9595fc3ff4491a508dc9e5e14d983f",
+    "gainDb": -4.2,
+    "rate": 48000,
+    "samples": 11149444,
+    "sha256": "cf00df3c01aa58fd818684c26cae382bdc37111e3c8a75a904a18eb88600a0eb",
+    "aac": "LC-512",
+    "pns": false,
+    "tns": false
+  }
+}

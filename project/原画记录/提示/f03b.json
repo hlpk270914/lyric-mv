@@ -1,0 +1,10 @@
+{
+  "name": "f03b",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/f03.png",
+    "原设/Claude_Fable.png"
+  ],
+  "prompt": "Make just TWO very localized corrections to the first frame to match the second character reference precisely. Preserve the entire wide shot. Her extended open hand must be BARE skin, warm pink painted human skin like her face in the sunset, elegant skin folds of her palm, visible nails, beautifully drawn thumb and FOUR slender relaxed fingers with natural joints, each slightly overlapping. NO glove, no jewelry on fingers. The current long DARK sleeve below that wrist should be replaced with the long IVORY WHITE gently billowing fabric sleeve with delicate gold filigree, a fine gold trim, ivory gathered ruffles and hanging fine gold ties of her character, as in second image. Make the silhouette of the arm completely natural and proportionate. No black or colored fabric on forearm. Preserve everything else faithfully, the lovely quiet expression of defeat, lovely warm orange hair, jewel and tassels, exact camera placement, navy night sky, gorgeous hand-drawn 2D anime film with delicate fine cel lines, light, composition, proportions. Keep her upturned palm level with the sternum at that exact position, nothing on the open palm, no crane or other props. No text or borders, same widescreen 16:9.",
+  "transparent": false
+}

@@ -1,0 +1,9 @@
+{
+  "name": "allianceB",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/alliance.png"
+  ],
+  "prompt": "Correct three small continuity errors in the FIRST illustrated image. Preserve the beautiful composition, sizes, action, the night sky and clouds, the exact drawing and faces. Keep the star maps on the pages exactly as shown. Fine anime 16:9 edge to edge.\n1. On the orange-haired woman at left: the sunflower temple ornament and its black bow are on the WRONG SIDE in this view. Move that ONE small golden sunflower hair clip to the FAR SIDE at the top right outline of the orange-haired woman's head, near the edge of the silhouette next to the open sky ABOVE HER FOREHEAD. Partially hidden, only a small part of the orange flower and tiny trailing gold tassel peeking out. Remove the present large orange flower and ivory black bow from the visible near side and show clean flowing copper hair there. Preserve her dangling gold earring, preserve the flower ON HER COLLAR.\n2. Remove the orange radial sunburst logo from the near shoulder ivory cloth. This emblem belongs on her other shoulder which is hidden here. Keep the delicate chains and embroidery.\n3. The violet cat-eared woman's one extended empty hand above the book should have slender and graceful anatomically correct fingers. Show FOUR DISTINCT gently curled fingers in addition to the thumb, clear negative space in between. Soft natural gesture cradling air, gently reaching LEFT and palm UP. Preserve absolutely everything else including her existing two hair stars on screen RIGHT. NO LETTERING.",
+  "transparent": false
+}

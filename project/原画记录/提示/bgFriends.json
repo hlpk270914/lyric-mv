@@ -1,0 +1,10 @@
+{
+  "name": "bgFriends",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/oldFriendB.png",
+    "studio/art/eyes.png"
+  ],
+  "prompt": "16:9 landscape widescreen edge-to-edge, an exquisite hand-painted background plate for an original high-budget Japanese theatrical anime. Watercolor and opaque gouache on finely grained illustration board, nuanced colored line, sharp, irregular edges where lit, gorgeous translucent atmospheric perspective, quiet darks, strong luminous midtones, selective fine specks. A convincing sense of extreme scale. No hard 3D modeling or render, no plastic, no image borders, no signature, no text or logo, NO people or creatures anywhere. Make the EMPTY environment plate for a camera move away from the two friends. Use the mood and location of the FIRST picture, with the world of the second one visible through the arches. The camera has pulled back to an eye-level wide shot of this intensely beautiful ruined Gothic observatory looking out at dawn. A U shaped open cloister of exquisitely weathered blue-black stone arches, slim graceful pillars and leaf filigree encompasses the scene but doesn't crowd. The arches continue to either side and their tops are cut off by the top edge, the dark colonnade across the distance, backlit by the pink-gold horizon crossing 56% from top. Glimpses of far mountains and mist over cloudy sky through the tall distant arches. Leftmost arch still has a sliver of intact old stained glass in rich translucent gold with beams spilling across, rightmost arch has indigo-turquoise stained glass. The quiet bottom quarter is the floor of the balcony, dark indigo mirror-smooth water on marble with streaks of diffuse peach reflections. Foreground kept entirely EMPTY for our two foreground characters. Few scattered tiny gold autumn leaves by the pillars. Soft shadows. Elegant stylized 2D theatrical anime background art, no characters, no cranes, NO astrolabe, no star or diagrams or glyphs. No pillars in the immediate foreground.",
+  "transparent": false
+}

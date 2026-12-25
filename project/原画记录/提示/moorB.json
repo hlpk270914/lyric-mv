@@ -1,0 +1,9 @@
+{
+  "name": "moorB",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/moor.png"
+  ],
+  "prompt": "Continuity clean-up of this approved anime film shot, wide 16:9. Preserve this exact drawing, facial expressions, identity, wardrobe, open-hand silhouettes, framing, background, original lighting and all spatial relationships. ONLY erase the red scrape on the purple-haired woman's lower cheek at approximately x=24%,y=70% that looks like a streak of dirt or a small wound beneath her earlobe. Restore the smooth unblemished peach skin of her jaw and the cool lavender shadow at her neck. Smooth natural skin, just as it is in the rest of her face. Her face is uninjured. The rest must be unchanged including the cat ears and their white fur, her calm smile and pink and gold eyes, luminosity and fine hair detail. Keep both hands and fingers in their current locations. Keep the open quiet sky clear. No objects or added effects, no lines between the hands, no text, no crop. Match existing 16:9 frame.",
+  "transparent": false
+}

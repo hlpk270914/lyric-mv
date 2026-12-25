@@ -1,0 +1,11 @@
+{
+  "name": "bgVault",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/bgRun.png",
+    "studio/art/bgIce.png",
+    "studio/art/divide.png"
+  ],
+  "prompt": "16:9 landscape widescreen edge-to-edge, an exquisite hand-painted background plate for an original high-budget Japanese theatrical anime. Watercolor and opaque gouache on finely grained illustration board, nuanced colored line, sharp, irregular edges where lit, gorgeous translucent atmospheric perspective, quiet darks, strong luminous midtones, selective fine specks. A convincing sense of extreme scale. No hard 3D modeling or render, no plastic, no image borders, no signature, no text or logo, NO people or creatures anywhere. A brand new establishing shot. The stratosphere above this same enchanted arena at night. Extreme panoramic vista from midair at the upper tier of the coliseum. Lower edge: the distant thin arc of a vast Roman aqueduct of elegant Gothic tracery over a glowing violet sea of cloud, disappearing from left to right through mist. A few immaculate spires at the extreme left only. Jagged transparent diamond peaks, some sharp crystal glints below low soft cloud. The middle half must be kept completely open, just radiant blue-purple sky with muted strokes of cloud in soft pink. Silvery band of light cutting across the stratosphere. Upper third: velvet midnight-blue with glittering depth, an enormous, glowing, pale periwinkle crescent of a tilted ringed world, cut off by upper right edge. Its rings sweep from upper right off to left. A few high wisps of aurora. Immense, breathtaking and reminiscent of illuminated manuscript borders but with depth: theatrical animation background art. No birds, no writing, no foreground building. Keep a coherent readable hierarchy and large simple shapes of light and dark. A touch of rose warm backlight near the left of the horizon from a sun below the hills. Avoid strong stars or flares in the center.",
+  "transparent": false
+}

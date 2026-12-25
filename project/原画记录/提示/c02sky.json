@@ -1,0 +1,9 @@
+{
+  "name": "c02sky",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/c02.png"
+  ],
+  "prompt": "Create the perfectly matching clean background plate for THIS EXACT IMAGE. It is the moment BEFORE the luminous ice crystal bridge appears. Remove ALL of the glass/crystal bridge from the foreground left to the converging branches at right, including its tiny icicles, filaments, rainbows and any shards, and fill its place with the continuation of the deep indigo misty CLOUDS below it in the same anime watercolor technique. The cloud chasm is completely empty. Preserve the tiny pale white historic stone aqueduct near the distant upper-right horizon. CRITICAL retain exactly the same sky, sunset, shafts of light, arrangement of mountains and clouds. Keep brightness, proportions, color, aspect ratio, framing, and all unrelated pixels identical. No new things, figures, text or framing.",
+  "transparent": false
+}

@@ -1,0 +1,9 @@
+{
+  "name": "n02b",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/n02.png"
+  ],
+  "prompt": "Tiny continuity edit to this anime still. In this REAR VIEW, the lavender-haired woman on the LEFT has an incorrect golden four-point star hairpin and its tiny hanging ornament between her right bun and right ear (at x=440 pixels of 1672). Remove this star pin and its ornament at that spot, leaving uninterrupted violet hair instead. Reposition her star clip to the FAR LEFT side of HER head instead, barely visible in profile just outside the left bun near the far left edge of the frame, because it belongs on the character's own left temple. DO NOT change the OTHER character with bright blue hair on the viewer's RIGHT, the other person's star pin must stay at its existing location. Preserve both separate characters, coiffures, violet cat ears, size of the women, shimmering star on shoulder, flecks of glass, background, colors, lighting AND EXACT framing and geometry of bridge. Nothing else changes.",
+  "transparent": false
+}

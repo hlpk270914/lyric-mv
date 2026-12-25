@@ -1,0 +1,1905 @@
+{
+  "errors": [],
+  "warnings": [],
+  "frames": 13937,
+  "expectedFrames": 13937,
+  "fps": 60.0,
+  "expectedDuration": 232.28333333333333,
+  "startSec": 0.0,
+  "limits": "64×36 缩略帧启发式筛查，不能代替闪光安全评估、审片或听检。音轨偏移正值表示成片较晚。",
+  "outputSize": [
+    1920,
+    1080
+  ],
+  "stream": {
+    "video": "h264",
+    "audio": "aac",
+    "width": 1920,
+    "height": 1080,
+    "pixelFormat": "yuv420p",
+    "sampleAspect": [
+      1,
+      1
+    ],
+    "range": "tv",
+    "matrix": "bt709",
+    "primaries": "bt709",
+    "transfer": "bt709"
+  },
+  "motion": {
+    "shots": [
+      {
+        "id": "S001",
+        "first": 0,
+        "frames": 350,
+        "cast": null,
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.1542,
+        "p95Delta": 1.6548,
+        "longestQuietFrames": 2,
+        "quietAt": 0,
+        "changeFrames": 346,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S002",
+        "first": 350,
+        "frames": 321,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.699,
+        "p95Delta": 3.3467,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 320,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S003",
+        "first": 671,
+        "frames": 327,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.7899,
+        "p95Delta": 2.0688,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 326,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S004",
+        "first": 998,
+        "frames": 327,
+        "cast": null,
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.1791,
+        "p95Delta": 3.5984,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 324,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S005",
+        "first": 1325,
+        "frames": 246,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.1188,
+        "p95Delta": 5.4387,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 245,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S006",
+        "first": 1571,
+        "frames": 244,
+        "cast": null,
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.3085,
+        "p95Delta": 4.3678,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 243,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S007",
+        "first": 1815,
+        "frames": 164,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.0917,
+        "p95Delta": 4.5981,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 163,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S008",
+        "first": 1979,
+        "frames": 327,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.4253,
+        "p95Delta": 1.9081,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 326,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S009",
+        "first": 2306,
+        "frames": 328,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 4.6067,
+        "p95Delta": 10.3874,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 327,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S010",
+        "first": 2634,
+        "frames": 328,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.9344,
+        "p95Delta": 2.544,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 327,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S011",
+        "first": 2962,
+        "frames": 326,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 5.7072,
+        "p95Delta": 12.5693,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 325,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S012",
+        "first": 3288,
+        "frames": 327,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.2074,
+        "p95Delta": 4.1468,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 326,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S013",
+        "first": 3615,
+        "frames": 246,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.0837,
+        "p95Delta": 4.3323,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 245,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S014",
+        "first": 3861,
+        "frames": 204,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.1795,
+        "p95Delta": 3.5076,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 203,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S015",
+        "first": 4065,
+        "frames": 164,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.0318,
+        "p95Delta": 3.827,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 163,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S016",
+        "first": 4229,
+        "frames": 245,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 4.6336,
+        "p95Delta": 7.1789,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S017",
+        "first": 4474,
+        "frames": 246,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 5.0873,
+        "p95Delta": 7.0781,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 245,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S018",
+        "first": 4720,
+        "frames": 245,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.7614,
+        "p95Delta": 2.222,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S019",
+        "first": 4965,
+        "frames": 245,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 5.4485,
+        "p95Delta": 11.0846,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S020",
+        "first": 5210,
+        "frames": 165,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 5.9341,
+        "p95Delta": 8.4203,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 164,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S021",
+        "first": 5375,
+        "frames": 163,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.4945,
+        "p95Delta": 2.4052,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 162,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S022",
+        "first": 5538,
+        "frames": 245,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 3.4259,
+        "p95Delta": 7.9297,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S023",
+        "first": 5783,
+        "frames": 246,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 3.4538,
+        "p95Delta": 7.2742,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 245,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S024",
+        "first": 6029,
+        "frames": 246,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 4.6998,
+        "p95Delta": 8.4925,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 245,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S025",
+        "first": 6275,
+        "frames": 245,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.0376,
+        "p95Delta": 2.5478,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S026",
+        "first": 6520,
+        "frames": 224,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 3.2165,
+        "p95Delta": 4.4727,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 223,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S027",
+        "first": 6744,
+        "frames": 308,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.0064,
+        "p95Delta": 2.7624,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 307,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S028",
+        "first": 7052,
+        "frames": 327,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 3.7353,
+        "p95Delta": 8.2834,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 326,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S029",
+        "first": 7379,
+        "frames": 327,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 3.7442,
+        "p95Delta": 7.2657,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 326,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S030",
+        "first": 7706,
+        "frames": 307,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.2408,
+        "p95Delta": 2.2094,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 306,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S031",
+        "first": 8013,
+        "frames": 225,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 5.9342,
+        "p95Delta": 10.7486,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 224,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S032",
+        "first": 8238,
+        "frames": 164,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 6.893,
+        "p95Delta": 9.6118,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 163,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S033",
+        "first": 8402,
+        "frames": 246,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 7.0884,
+        "p95Delta": 10.3923,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 245,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S034",
+        "first": 8648,
+        "frames": 245,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 5.1953,
+        "p95Delta": 10.6667,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S035",
+        "first": 8893,
+        "frames": 245,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.4113,
+        "p95Delta": 4.4615,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S036",
+        "first": 9138,
+        "frames": 164,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.7437,
+        "p95Delta": 4.2696,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 163,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S037",
+        "first": 9302,
+        "frames": 250,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 8.5762,
+        "p95Delta": 17.3953,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 249,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S038",
+        "first": 9552,
+        "frames": 240,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 4.0117,
+        "p95Delta": 13.6856,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 225,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S039",
+        "first": 9792,
+        "frames": 327,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 2.9952,
+        "p95Delta": 7.3895,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 326,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S040",
+        "first": 10119,
+        "frames": 327,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.834,
+        "p95Delta": 5.3178,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 326,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S041",
+        "first": 10446,
+        "frames": 328,
+        "cast": null,
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.2907,
+        "p95Delta": 3.9758,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 327,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S042",
+        "first": 10774,
+        "frames": 205,
+        "cast": null,
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.5456,
+        "p95Delta": 3.1959,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 152,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S043",
+        "first": 10979,
+        "frames": 328,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 0.9381,
+        "p95Delta": 2.1301,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 327,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S044",
+        "first": 11307,
+        "frames": 286,
+        "cast": "Astra",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 3.8989,
+        "p95Delta": 7.7118,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 285,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S045",
+        "first": 11593,
+        "frames": 205,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 2.3648,
+        "p95Delta": 3.1105,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 204,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S046",
+        "first": 11798,
+        "frames": 204,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 8.7983,
+        "p95Delta": 16.6212,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 203,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S047",
+        "first": 12002,
+        "frames": 163,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 3.1713,
+        "p95Delta": 6.3103,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 162,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S048",
+        "first": 12165,
+        "frames": 246,
+        "cast": null,
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 3.2571,
+        "p95Delta": 8.7347,
+        "longestQuietFrames": 58,
+        "quietAt": 12174,
+        "changeFrames": 186,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S049",
+        "first": 12411,
+        "frames": 204,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 4.4376,
+        "p95Delta": 6.2072,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 203,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S050",
+        "first": 12615,
+        "frames": 205,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 4.3788,
+        "p95Delta": 5.5737,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 204,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S051",
+        "first": 12820,
+        "frames": 245,
+        "cast": "Fable",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 1.951,
+        "p95Delta": 2.4918,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S052",
+        "first": 13065,
+        "frames": 245,
+        "cast": "Neon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 4.8485,
+        "p95Delta": 6.3579,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 244,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S053",
+        "first": 13310,
+        "frames": 123,
+        "cast": "Carbon",
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": "acting",
+        "meanDelta": 2.6076,
+        "p95Delta": 5.475,
+        "longestQuietFrames": 1,
+        "quietAt": null,
+        "changeFrames": 122,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      },
+      {
+        "id": "S054",
+        "first": 13433,
+        "frames": 504,
+        "cast": null,
+        "source": "film.mjs",
+        "layers": [],
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pops": [],
+        "reversals": [],
+        "jumps": [],
+        "performance": null,
+        "meanDelta": 0.7698,
+        "p95Delta": 1.1636,
+        "longestQuietFrames": 6,
+        "quietAt": 13931,
+        "changeFrames": 472,
+        "popsCount": 0,
+        "reversalsCount": 0,
+        "jumpsCount": 0
+      }
+    ],
+    "alerts": [],
+    "coordinates": "region 为归一化左、上、宽、高，默认全幅。帧号从片段零起算，songSec 是原曲绝对秒数。",
+    "rules": {
+      "quietDelta": 0.4,
+      "actingHoldSeconds": 0.6,
+      "defaultHoldSeconds": 1.5,
+      "changeDelta": 0.5,
+      "repeatMeanDistance": 2.2,
+      "phasePeakMin": 0.19,
+      "jumpShortSideFraction": 0.13,
+      "maxRetainedIndices": 32
+    },
+    "method": "192×108 解码图，按指定区域统计亮度差与相位相关主位移。剪辑边界重新计数。变化仅代表像素变化，不能证明人物自然或准确命中音乐。"
+  },
+  "videoDuration": 232.28333333333333,
+  "actualFps": 60.0,
+  "ptsCount": 13937,
+  "maxPtsErrorMs": 0.0,
+  "longestRuns": {
+    "black": {
+      "frames": 0,
+      "startFrame": null
+    },
+    "dark": {
+      "frames": 13,
+      "startFrame": 13924
+    },
+    "still": {
+      "frames": 58,
+      "startFrame": 12174
+    }
+  },
+  "pops": {
+    "count": 0,
+    "firstFrames": []
+  },
+  "flash": {
+    "general": {
+      "maxPerSecond": 2.5,
+      "windowStartFrame": 11835
+    },
+    "red": {
+      "maxPerSecond": 0.0,
+      "windowStartFrame": null
+    }
+  },
+  "audio": {
+    "samples": 11150336,
+    "duration": 232.29866666666666,
+    "peak": 0.8378807902336121,
+    "sampleRate": 48000,
+    "channelPeaks": [
+      0.8378807902336121,
+      0.8055522441864014
+    ],
+    "dropoutTimes": [],
+    "mismatchTimes": [],
+    "measuredWindows": [
+      {
+        "clipSec": 0.0,
+        "lagMs": 0.0,
+        "correlation": 0.9993
+      },
+      {
+        "clipSec": 3.0,
+        "lagMs": 0.0,
+        "correlation": 0.99977
+      },
+      {
+        "clipSec": 6.0,
+        "lagMs": 0.0,
+        "correlation": 0.99988
+      },
+      {
+        "clipSec": 9.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 12.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 15.0,
+        "lagMs": 0.0,
+        "correlation": 0.99996
+      },
+      {
+        "clipSec": 18.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 21.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 24.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 27.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 30.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 33.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 36.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 39.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 42.0,
+        "lagMs": 0.0,
+        "correlation": 0.99996
+      },
+      {
+        "clipSec": 45.0,
+        "lagMs": 0.0,
+        "correlation": 0.99999
+      },
+      {
+        "clipSec": 48.0,
+        "lagMs": 0.0,
+        "correlation": 0.99999
+      },
+      {
+        "clipSec": 51.0,
+        "lagMs": 0.0,
+        "correlation": 0.99999
+      },
+      {
+        "clipSec": 54.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 57.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 60.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 63.0,
+        "lagMs": 0.0,
+        "correlation": 0.99993
+      },
+      {
+        "clipSec": 66.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 69.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 72.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 75.0,
+        "lagMs": 0.0,
+        "correlation": 0.99991
+      },
+      {
+        "clipSec": 78.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 81.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 84.0,
+        "lagMs": 0.0,
+        "correlation": 0.9999
+      },
+      {
+        "clipSec": 87.0,
+        "lagMs": 0.0,
+        "correlation": 0.99991
+      },
+      {
+        "clipSec": 90.0,
+        "lagMs": 0.0,
+        "correlation": 0.99987
+      },
+      {
+        "clipSec": 93.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 96.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 99.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 102.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 105.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 108.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 111.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 114.0,
+        "lagMs": 0.0,
+        "correlation": 0.99999
+      },
+      {
+        "clipSec": 117.0,
+        "lagMs": 0.0,
+        "correlation": 0.99999
+      },
+      {
+        "clipSec": 120.0,
+        "lagMs": 0.0,
+        "correlation": 0.99999
+      },
+      {
+        "clipSec": 123.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 126.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 129.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 132.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 135.0,
+        "lagMs": 0.0,
+        "correlation": 0.99991
+      },
+      {
+        "clipSec": 138.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 141.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 144.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 147.0,
+        "lagMs": 0.0,
+        "correlation": 0.99992
+      },
+      {
+        "clipSec": 150.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 153.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 156.0,
+        "lagMs": 0.0,
+        "correlation": 0.99992
+      },
+      {
+        "clipSec": 159.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 162.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 165.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 168.0,
+        "lagMs": 0.0,
+        "correlation": 0.99993
+      },
+      {
+        "clipSec": 171.0,
+        "lagMs": 0.0,
+        "correlation": 0.99997
+      },
+      {
+        "clipSec": 174.0,
+        "lagMs": 0.0,
+        "correlation": 0.99996
+      },
+      {
+        "clipSec": 177.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 180.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 183.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 186.0,
+        "lagMs": 0.0,
+        "correlation": 0.99999
+      },
+      {
+        "clipSec": 189.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 192.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 195.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 198.0,
+        "lagMs": 0.0,
+        "correlation": 0.99998
+      },
+      {
+        "clipSec": 201.0,
+        "lagMs": 0.0,
+        "correlation": 0.99992
+      },
+      {
+        "clipSec": 204.0,
+        "lagMs": 0.0,
+        "correlation": 0.99994
+      },
+      {
+        "clipSec": 207.0,
+        "lagMs": 0.0,
+        "correlation": 0.99993
+      },
+      {
+        "clipSec": 210.0,
+        "lagMs": 0.0,
+        "correlation": 0.99993
+      },
+      {
+        "clipSec": 213.0,
+        "lagMs": 0.0,
+        "correlation": 0.99992
+      },
+      {
+        "clipSec": 216.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 219.0,
+        "lagMs": 0.0,
+        "correlation": 0.99992
+      },
+      {
+        "clipSec": 222.0,
+        "lagMs": 0.0,
+        "correlation": 0.9999
+      },
+      {
+        "clipSec": 225.0,
+        "lagMs": 0.0,
+        "correlation": 0.99995
+      },
+      {
+        "clipSec": 228.0,
+        "lagMs": 0.0,
+        "correlation": 0.99981
+      },
+      {
+        "clipSec": 231.0,
+        "lagMs": 0.0,
+        "correlation": 0.99258
+      }
+    ],
+    "lagMs": 0.0,
+    "reason": null,
+    "windows": [
+      {
+        "clipSec": 51.0,
+        "lagMs": 0.0,
+        "correlation": 1.0
+      },
+      {
+        "clipSec": 117.0,
+        "lagMs": 0.0,
+        "correlation": 1.0
+      },
+      {
+        "clipSec": 186.0,
+        "lagMs": 0.0,
+        "correlation": 1.0
+      }
+    ]
+  }
+}

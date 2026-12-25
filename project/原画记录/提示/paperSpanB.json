@@ -1,0 +1,9 @@
+{
+  "name": "paperSpanB",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/paperSpan.png"
+  ],
+  "prompt": "Minimal film animation continuity correction. Reproduce this original wide landscape 16:9 anime frame exactly except one small mark. Remove the flat orange radial flower-like sunburst icon at the extreme LEFT of the picture on the visible ivory shoulder (near the left margin at 4.7% of image width and 67% height). Keep the cream fabric, fine gold hem embroidery, chains and gentle cloth shadow underneath. The actual jeweled sunflowers at her neck and at the temple must both stay. Remove only that flat printed orange logo.\nLeave the rest of this image in place. Preserve the two women's expressions and bright eyes, the heroine on the right with her little white puffs inside cat ears and her one large and one little star, beautifully drawn hands, bridge position, the paper arch and its tabs, the stained glass and amber atmosphere. No added effects. No text. No cropping or letterboxing. Crisp 16:9 high detail.",
+  "transparent": false
+}

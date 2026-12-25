@@ -1,0 +1,330 @@
+{
+  "pointOfView": "Fable 写给 Astra 的英文信，夹着姐妹俩写在页边的对话。每个人都想抢先破解星门。",
+  "motif": "一座可以回头的桥和一颗作为赌注的星。纸鹤在另一端自己作答，旧友先看懂了它。",
+  "material": "手绘感二维插画承担环境、人物定格和情绪近景。复杂连续表演使用程序三维角色、空间相机和多种带有角色意象的特效剪影。二维人物不做变形或插帧。",
+  "light": "法典的金光和星轨的翡翠色在指尖交换。桥先透亮无色，随后染上霓虹的珠光。银色回线从棱桥走上纸桥。薄荷绿和玫红光点围绕同一颗金环星，标记赌约及其兑现。",
+  "arc": [
+    "一封信与两道影子",
+    "透明的棱镜",
+    "旧友的让路",
+    "第一次失败和互相借力",
+    "引力的回路",
+    "留下最后一笔",
+    "逆行的纸鹤",
+    "星门之外"
+  ],
+  "sound": "委托人提供的 Lindsey Stirling《The Arena》MP3，原曲原速，全曲统一留出 4.2 dB 余量，48 kHz 双声道，不加拟音和人声。",
+  "delivery": "1920×1080p60 / MP4 / 离线播放器共用此文件",
+  "risks": [
+    "单一立绘未展示的后侧结构按裁片和束发位置补全。",
+    "重点复查指尖接触、支撑脚、袖口和发束。",
+    "印刷体与信件均使用英文，不在人物抬手时标注技能。"
+  ],
+  "references": [
+    {
+      "file": "@Carbon",
+      "observation": "941×1672。面宽约十五厘米的风格化窄颌，画面左粉右金异瞳，含蓄合唇。猫耳、发环、上翘发钩、画面右大星小星。双肩晶冠、长手套式深紫钟袖、六角腰饰、长燕尾折光裙和三层白褶，腿套、紫金厚底鞋和猫尾。右手提裙、左掌托钻。"
+    },
+    {
+      "file": "@Neon",
+      "observation": "941×1672。与 Carbon 同源，笑口露小尖牙，眼裂更圆，短上衣、露腰与宽束带、侧蝴蝶结、吊链、短蓬裙和腿环、两道飘带。蓝紫粉波纹发，头顶发钩和猫耳双髻。右臂斜指、右足收起。"
+    },
+    {
+      "file": "@Fable",
+      "observation": "937×1678。狭长金棕眼，长斜刘海、铜橘色分绺卷发、左鬓金葵与黑白缎带、金流苏耳饰。米白短斗篷和多重领褶、黑色束腰、鎏金花边、暖橘衬里、葵结与高跟系带鞋。右手捧法典，左手托鹤。"
+    },
+    {
+      "file": "@Astra",
+      "observation": "1672×941 透明横图。柔和翡翠眼，薄荷灰长卷发，右鬓白绿结徽和绿绸结。立领和白褶边，分离袖、绿丝带、胸前结徽、束腰的金线、左右长褶和垂穗，象牙白长礼服与交叉带鞋。左手近颊，右手展掌。"
+    }
+  ],
+  "assets": [
+    {
+      "id": "Codex",
+      "type": "prop",
+      "route": "code"
+    },
+    {
+      "id": "Crane",
+      "type": "prop",
+      "route": "code"
+    },
+    {
+      "id": "Oculus",
+      "type": "prop",
+      "route": "code"
+    },
+    {
+      "id": "Correspondence",
+      "type": "type",
+      "route": "procedural"
+    },
+    {
+      "id": "Relief",
+      "type": "character",
+      "performance": true,
+      "articulated": true,
+      "route": "code"
+    },
+    {
+      "id": "Marginalia",
+      "type": "type",
+      "route": "procedural"
+    },
+    {
+      "id": "Stake",
+      "type": "prop",
+      "route": "code"
+    },
+    {
+      "id": "openBook",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "oldFriendB",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "divide",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "eyes",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "c00b",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "c01",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "c02",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "c02sky",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "n01",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "n02b",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "skyDuet",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgRun",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "inklingB",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "f01",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgAurum",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "a01",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "wager",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "twoFriendsB",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "flourish",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "a02b",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgVault",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "c03",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "n03b",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgGate",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "c04",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "neonAnswer",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgDusk",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "allianceB",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "f02",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "a03b",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgWell",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "duel",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "f03b",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "moorB",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "a04",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "c05",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "f04",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "palimpsest",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "paperSpanB",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgUnfold",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "a05",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "c06b",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgBough",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "keeper",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgCrown",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgBeyond",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "rivalsB",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "together",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "bgInfinity",
+      "type": "illustration",
+      "route": "key-art"
+    },
+    {
+      "id": "afterword",
+      "type": "illustration",
+      "route": "key-art"
+    }
+  ]
+}

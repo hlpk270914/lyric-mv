@@ -1,0 +1,10 @@
+{
+  "name": "a03b",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/a03.png",
+    "原设/GPT_大_Astra.png"
+  ],
+  "prompt": "Precise edit of the first image, identical cinematic composition, same woman, same face and hair, same expression and eye shapes, necklace, direction of light and position, the same midnight space with crescent moon and open palm in the lower left. Match her design in the SECOND image a little closer.\n1. Fix the colour of both knot medallions (head, chest). The SIX interweaving bands must be GREEN, with the background and the negative spaces WHITE, NOT reversed as now. Use the original exactly from image 2: small white scalloped porcelain disc with the dark EMERALD sixfold interlocking OpenAI knot mark. Keep it on the visible LEFT side of her forehead.\n2. Refine the upturned hand. Delicate, slender, graceful proportions with a more naturally relaxed arrangement of the four curling fingers, not rigid or bulky. Show five fingers in all including thumb. A soft negative space between each of the fingers. The hand is held out to catch a small falling light.\n3. Keep the flowing hair a pale SILVER MINT, delicate cool teal to ivory highlights, sharp clean japanese animation shadows and fine lines in an epic night atmosphere. Preserve the blue empty area over the hand unaltered for VFX. No new things or effects. No text, 16:9 art.",
+  "transparent": false
+}

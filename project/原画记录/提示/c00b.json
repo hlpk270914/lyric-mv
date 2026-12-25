@@ -1,0 +1,9 @@
+{
+  "name": "c00b",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/c00.png"
+  ],
+  "prompt": "Retouch THIS FRAME of original anime. Modify ONLY the finger fan of this hand to explicitly show FIVE digits instead of the FOUR in the current painting. It is a woman's LEFT hand held open, palm up. There is one missing finger. Preserve the thumb on the left pointing just a little up halfway across the composition. Beyond it must be FOUR soft slender natural separated fingers in perspective, with graceful, gently bent curves, staggered. Add the missing INDEX fingertip in the open sky BEHIND the group of three on the right, its tip should be near x=1090 out of 1672 and y=360 out of 941, just to the LEFT of the three raised fingers. Ensure correct anatomy and lengths. Five separate readable fingertips. Do not change the rest, the same colors, painterly linework, cuff, empty sky and distant stone arches. No accessories or text. 16:9 horizontal.",
+  "transparent": false
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rivalsB",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/rivals.png",
+    "原设/GPT_大_Astra.png",
+    "原设/Claude_Fable.png"
+  ],
+  "prompt": "Edit the FIRST supplied 16:9 2D anime film frame. Keep the same composition, framing, poses, brushstrokes, streaks of sunlight, the two specific women looking into each other's eyes, windswept hair, sky and colors. Correct only the following points of the costumes and character acting using the original full-body designs in images 2 and 3. \n(1) MOST IMPORTANT. On the right woman with mint-white hair, the green bow and the ivory six-loop hairclip are on the wrong temple. Remove the clip, bow and ribbons from the upper right corner completely and replace with flowing mint curls in the wind. Her visible left temple and ear and silver mint hair should now be free and unobstructed. Move this single clip and green bow onto the RIGHT side of HER OWN HEAD, i.e. her OTHER far temple, just to the LEFT of her forehead on screen, placed on the far side of her head in the silhouette near the top center of the picture, foreshortened. It should be a tiny sliver barely peeking from behind her bangs, with a single dark green bow just visible behind her head there. NO additional hair ornaments. Keep her separate chest brooch. Give her a more dainty, happy, soft open laughing smile and bright eyes, lift her eyebrows a little. The women are old friends racing one another, playful, not angry or cruel. \n(2) The young woman on the left with copper hair wears her orange daisy motif on her FAR (hidden) shoulder, so remove just the orange radial graphic in the lower left corner. Leave the gold trim and chains exactly as they are. Keep her smile, give the eyes an even more tender, bright, amused gleam as she looks up at her friend's eyes. Preserve all three sunflower designs on her hair, neck and ribbon in the original sheet where visible. Do not add any ornaments or additional symbols. \nKeep the loose, light-kissed wisps of hair, expressive feature animation quality, luminous sky, crisp painterly details and palette of the first frame intact. 16:9 aspect ratio, edge-to-edge, no typography, no lettering, no watermarks.",
+  "transparent": false
+}

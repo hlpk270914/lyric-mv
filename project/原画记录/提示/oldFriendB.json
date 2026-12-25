@@ -1,0 +1,11 @@
+{
+  "name": "oldFriendB",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/oldFriend.png",
+    "原设/GPT_大_Astra.png",
+    "原设/Claude_Fable.png"
+  ],
+  "prompt": "Make small CHARACTER CONTINUITY CORRECTIONS to the FIRST horizontal painting only. Preserve its exact cinematic staging, deep empty blue space in center, outfits, color, painted texture, light, faces, warm smiles, eyes and hair. Use the second and third reference only as character design guides. \n1) For the mint-haired lady on the right, her white and green knot rosette hair clip and dark green ribbon bow MUST BE ON THE OPPOSITE SIDE OF HER HEAD. Completely remove them from their current place above the visible ear (x=1390) and reposition them toward the CENTER of the composition at the HALL SIDE of her hair (x=1185 y=221), on the far edge of the crown just above her forehead and near the central negative space. We see that medallion in a slightly foreshortened perspective, not looking directly at us. Use exactly the green six-loop knot on a porcelain white medallion like reference 2 on her own right temple. Match her chest ornament to ref 2, green interwoven strands on white. \n2) Correct the orange-haired lady's raised, open LEFT palm (center-left at x=602 y=688) and make all FIVE gently curved fingers anatomically legible and properly connected, one thumb on the left and FOUR subtly fanned fingers on the right. Keep hand size and position. Add simple gold chain to the far side across her other shoulder. \n3) Right lady's hand, a naturally curled hand with thumb, three curled fingers, and one index finger extended to make a very fine gesture. Keep it exactly where it is.\nNo additions or changes otherwise, no writing, keep center completely empty. One finished wide shot.",
+  "transparent": false
+}

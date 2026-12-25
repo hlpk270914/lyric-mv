@@ -1,0 +1,10 @@
+{
+  "name": "bgAurum",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/bgFriends.png",
+    "studio/art/divide.png"
+  ],
+  "prompt": "16:9 landscape widescreen edge-to-edge, an exquisite hand-painted background plate for an original high-budget Japanese theatrical anime. Watercolor and opaque gouache on finely grained illustration board, nuanced colored line, sharp, irregular edges where lit, gorgeous translucent atmospheric perspective, quiet darks, strong luminous midtones, selective fine specks. A convincing sense of extreme scale. No hard 3D modeling or render, no plastic, no image borders, no signature, no text or logo, NO people or creatures anywhere. A fresh background for the celestial library from the image. Widescreen. Interior shot looking through enormous, very tall gothic arches opening onto a distant golden cloud ocean in the sky with a layered vista of distant purple peaks and ruins made golden at the edges. A strong but restrained area of glowing peach-gold light framed by a single broad pointed arch just LEFT OF CENTER (at 38% across, 43% down), framed at the top corners with the edges of a massive STAINED GLASS masterpiece of a golden sunflower with honey yellow petals, gold leaves and immaculate airy cream and periwinkle leaded tracery, catching the sun with beams of orange beneath it. Perspective, nuanced textures and thought out structure in old midnight blue stone. Vast ether. Open in the middle of frame for dramatic dark silhouettes of characters to be painted in later. Leave a lot of long diffuse ambient sunset light across the center. Right third, looking through another tall arch, cool midnight blue open starlit sky with sunset clouds low in the picture. Just the lowest tenth is a dark submerged reflecting floor, sparks of amber light floating on small ripples in it. No furniture, objects, writing, books, paper, stars-as-symbols, or people.",
+  "transparent": false
+}

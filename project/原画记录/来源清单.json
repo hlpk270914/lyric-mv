@@ -1,0 +1,2559 @@
+{
+  "format": 1,
+  "checked": "2026-12-17T04:11:53.378Z",
+  "revision": "265d9e15d4a6c80fd315605256b8ea73db52905138e7cae314e9d6dfd51fa4cb",
+  "scope": "本片按委托人提供的四张立绘、一首音乐和创作任务制作。未使用外部曲库或素材站。四张立绘的原作者、公开发表时间和素材对外发行许可未独立核实。配乐署名按任务书及本地文件记载。所有 file 和 prompt 路径从交付目录起算。originalPath 和 inPrompt 保留创作时的相对路径。archived 为 ImageGen 文件归档时间，不是公开发布时间。",
+  "provided": [
+    {
+      "id": "Fable",
+      "originalName": "Claude_Fable.png",
+      "providedBy": "项目委托人",
+      "author": null,
+      "title": "Fable",
+      "published": null,
+      "notes": "角色造型原设。用于造型、二维参考与定妆对照。",
+      "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+      "bytes": 2511906,
+      "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+    },
+    {
+      "id": "Carbon",
+      "originalName": "Gemini_Carbon.png",
+      "providedBy": "项目委托人",
+      "author": null,
+      "title": "Carbon",
+      "published": null,
+      "notes": "角色造型原设。用于造型、二维参考与定妆对照。",
+      "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+      "bytes": 2062857,
+      "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+    },
+    {
+      "id": "Neon",
+      "originalName": "Gemini_Neon.png",
+      "providedBy": "项目委托人",
+      "author": null,
+      "title": "Neon",
+      "published": null,
+      "notes": "角色造型原设。用于造型、二维参考与定妆对照。",
+      "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+      "bytes": 2258910,
+      "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+    },
+    {
+      "id": "Astra",
+      "originalName": "GPT_大_Astra.png",
+      "providedBy": "项目委托人",
+      "author": null,
+      "title": "Astra",
+      "published": null,
+      "notes": "角色造型原设。用于造型、二维参考与定妆对照。",
+      "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+      "bytes": 701517,
+      "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+    },
+    {
+      "id": "music",
+      "originalName": "Lindsey Stirling - The Arena.mp3",
+      "providedBy": "项目委托人",
+      "author": "Lindsey Stirling",
+      "title": "The Arena",
+      "published": null,
+      "notes": "随项目提供的本地 MP3。完整曲长，原速使用。",
+      "file": "projects/arena/in/source.mp3",
+      "bytes": 9507716,
+      "sha256": "f3eaf490663f32186f47e2dfbbb5297a9b9595fc3ff4491a508dc9e5e14d983f"
+    }
+  ],
+  "artwork": [
+    {
+      "id": "openBook",
+      "title": "一封信",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/openBook.png",
+      "providerFile": "exec-fbb75ef6-383d-4d66-90ba-77074fd9d841.png",
+      "archived": "2026-12-16T22:33:43.5558118+08:00",
+      "used": true,
+      "shots": [
+        "S001"
+      ],
+      "prompt": "原画记录/提示/openBook.json",
+      "promptSha256": "cb99b6d4bbd92f5bb48069d1e009f0f983477b32ed08a4d16850994c25d9b450",
+      "file": "projects/arena/assets/openBook-0a2a50dc00d6ce7d.png",
+      "bytes": 3238149,
+      "sha256": "0a2a50dc00d6ce7dda49b8e349b6d55738d35eb2455f8fa1897272aed0bee4da",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        }
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "看见了路",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c01.png",
+      "providerFile": "exec-05e9ee5b-d96e-424a-9660-571e4abaa5cd.png",
+      "archived": "2026-12-16T21:39:42.5605590+08:00",
+      "used": true,
+      "shots": [
+        "S005"
+      ],
+      "prompt": "原画记录/提示/c01.json",
+      "promptSha256": "3549aba4b83c449d8d78a783a566818f2c156eb8d86f8ac468bf935ebe452a8c",
+      "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+      "bytes": 2368025,
+      "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        }
+      ]
+    },
+    {
+      "id": "oldFriendB",
+      "title": "让路",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/oldFriendB.png",
+      "providerFile": "exec-e0933565-493c-4fab-bc19-581ebc2ce2d4.png",
+      "archived": "2026-12-16T22:38:15.3966778+08:00",
+      "used": true,
+      "shots": [
+        "S002",
+        "S040"
+      ],
+      "prompt": "原画记录/提示/oldFriendB.json",
+      "promptSha256": "fecd885bddc27e3c865058e0497d1ac391e2e676a0660f01531e1608c5a38cdf",
+      "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+      "bytes": 2939815,
+      "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428",
+      "references": [
+        {
+          "inPrompt": "studio/art/oldFriend.png",
+          "id": "oldFriend",
+          "file": "原画记录/上游参考/oldFriend.png",
+          "sha256": "ca0c3615205541f21bf87626d6879d65a25c5c3b0f58dd208dceb52c912611d4"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        }
+      ]
+    },
+    {
+      "id": "oldFriend",
+      "title": "oldFriend",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/oldFriend.png",
+      "providerFile": "exec-380b6538-133d-46ad-afb0-0a48db309a80.png",
+      "archived": "2026-12-16T22:36:30.0557888+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/oldFriend.json",
+      "promptSha256": "c069db32eb96beed7b43430bbe6f1c47abaaf4c1ff2813f32fbcc264ed7b69c5",
+      "file": "原画记录/上游参考/oldFriend.png",
+      "bytes": 3072539,
+      "sha256": "ca0c3615205541f21bf87626d6879d65a25c5c3b0f58dd208dceb52c912611d4",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/openBook.png",
+          "id": "openBook",
+          "file": "projects/arena/assets/openBook-0a2a50dc00d6ce7d.png",
+          "sha256": "0a2a50dc00d6ce7dda49b8e349b6d55738d35eb2455f8fa1897272aed0bee4da"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        }
+      ]
+    },
+    {
+      "id": "divide",
+      "title": "两条倒影",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/divide.png",
+      "providerFile": "exec-6497f70d-b72c-4828-8e44-7d62b173faf8.png",
+      "archived": "2026-12-16T23:17:11.1887118+08:00",
+      "used": true,
+      "shots": [
+        "S003"
+      ],
+      "prompt": "原画记录/提示/divide.json",
+      "promptSha256": "6fa70040d1f923eb5c0701eec9e4f5b06fac34da399df49aefde4599fd6fb588",
+      "file": "projects/arena/assets/divide-78d561ccec27cf66.png",
+      "bytes": 3133643,
+      "sha256": "78d561ccec27cf66bc3f18345a1163003076ada364d0dc497584de74ee85a337",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/bgFriends.png",
+          "id": "bgFriends",
+          "file": "原画记录/上游参考/bgFriends.png",
+          "sha256": "65bb868ca8d233a9017f7e59b1deca7c3fee337d2ca8f4597e8d1e3b6bf3449d"
+        },
+        {
+          "inPrompt": "studio/art/oldFriendB.png",
+          "id": "oldFriendB",
+          "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428"
+        }
+      ]
+    },
+    {
+      "id": "bgFriends",
+      "title": "bgFriends",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgFriends.png",
+      "providerFile": "exec-74b54495-d790-43ec-aec8-b80114e4ed15.png",
+      "archived": "2026-12-16T22:48:32.0659953+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/bgFriends.json",
+      "promptSha256": "b92b845618fde8f849d0899fe779c5250d9a2f4c27a60061058a008e88c248b2",
+      "file": "原画记录/上游参考/bgFriends.png",
+      "bytes": 2947196,
+      "sha256": "65bb868ca8d233a9017f7e59b1deca7c3fee337d2ca8f4597e8d1e3b6bf3449d",
+      "references": [
+        {
+          "inPrompt": "studio/art/oldFriendB.png",
+          "id": "oldFriendB",
+          "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428"
+        },
+        {
+          "inPrompt": "studio/art/eyes.png",
+          "id": "eyes",
+          "file": "projects/arena/assets/eyes-07e4a75b5dfaa287.png",
+          "sha256": "07e4a75b5dfaa28740e9706ceb83823f320cc87581033abc36c6bfeac48bab3a"
+        }
+      ]
+    },
+    {
+      "id": "eyes",
+      "title": "空心星",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/eyes.png",
+      "providerFile": "exec-5effdc39-3c91-4fc4-a28c-b64831f3bb51.png",
+      "archived": "2026-12-16T22:45:26.4150078+08:00",
+      "used": true,
+      "shots": [
+        "S004"
+      ],
+      "prompt": "原画记录/提示/eyes.json",
+      "promptSha256": "e16b67a0fbf41275d3ec0b356a1c0ff9ef41f435ad0067b1589c005bbf5d68ef",
+      "file": "projects/arena/assets/eyes-07e4a75b5dfaa287.png",
+      "bytes": 2717183,
+      "sha256": "07e4a75b5dfaa28740e9706ceb83823f320cc87581033abc36c6bfeac48bab3a",
+      "references": [
+        {
+          "inPrompt": "studio/art/openBook.png",
+          "id": "openBook",
+          "file": "projects/arena/assets/openBook-0a2a50dc00d6ce7d.png",
+          "sha256": "0a2a50dc00d6ce7dda49b8e349b6d55738d35eb2455f8fa1897272aed0bee4da"
+        },
+        {
+          "inPrompt": "studio/art/bgIce.png",
+          "id": "bgIce",
+          "file": "原画记录/上游参考/bgIce.png",
+          "sha256": "efa366fb3db1829be7da97ae459a3961fe1594bb1a99b4cbfa4f9ff333a726cb"
+        }
+      ]
+    },
+    {
+      "id": "bgIce",
+      "title": "bgIce",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgIce.png",
+      "providerFile": "exec-b2a017ff-106e-4d5a-8ede-5690c9be109b.png",
+      "archived": "2026-12-16T21:45:20.5391278+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/bgIce.json",
+      "promptSha256": "87b27f797baeaef61b0718be6ba1d8cfab8a5d42d6b129237527418202722f65",
+      "file": "原画记录/上游参考/bgIce.png",
+      "bytes": 2022073,
+      "sha256": "efa366fb3db1829be7da97ae459a3961fe1594bb1a99b4cbfa4f9ff333a726cb",
+      "references": [
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        }
+      ]
+    },
+    {
+      "id": "c00b",
+      "title": "第一粒晶核",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c00b.png",
+      "providerFile": "exec-ae77a37b-3737-4b76-a0d9-795f6fc9d982.png",
+      "archived": "2026-12-16T22:17:14.9960905+08:00",
+      "used": true,
+      "shots": [
+        "S005"
+      ],
+      "prompt": "原画记录/提示/c00b.json",
+      "promptSha256": "5b42f477ad034e3e669413e45c37038f04fed4b245e37689b6a06469851f91b1",
+      "file": "projects/arena/assets/c00b-57f1572660cf94e2.png",
+      "bytes": 1673401,
+      "sha256": "57f1572660cf94e2e0d47e5e11deb485e9cd6b2e79aab8e3d43671d2b11d9d36",
+      "references": [
+        {
+          "inPrompt": "studio/art/c00.png",
+          "id": "c00",
+          "file": "原画记录/上游参考/c00.png",
+          "sha256": "f33e498fcd25082954ea1cee4974f62c2807d2f6dae128023ba53244bca5e70e"
+        }
+      ]
+    },
+    {
+      "id": "c00",
+      "title": "c00",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c00.png",
+      "providerFile": "exec-2aadb362-c9ec-4fad-9ca1-7151c29ef94a.png",
+      "archived": "2026-12-16T22:15:18.3769666+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/c00.json",
+      "promptSha256": "2a38e4dd59ca795c19d2cee195255d83b139a5c8a04fb4e5185360d6b96971ac",
+      "file": "原画记录/上游参考/c00.png",
+      "bytes": 1651851,
+      "sha256": "f33e498fcd25082954ea1cee4974f62c2807d2f6dae128023ba53244bca5e70e",
+      "references": [
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        },
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "无色的桥",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c02.png",
+      "providerFile": "exec-bd5e333f-bbdf-4977-81d0-02cd344ba054.png",
+      "archived": "2026-12-16T22:09:41.0967013+08:00",
+      "used": true,
+      "shots": [
+        "S006"
+      ],
+      "prompt": "原画记录/提示/c02.json",
+      "promptSha256": "06a6c02e29c628dcc3c565e0b4df0ba455968aded19307f6182dc8271a5104b4",
+      "file": "projects/arena/assets/c02-203fed8df0798cda.png",
+      "bytes": 2576292,
+      "sha256": "203fed8df0798cda564ab487e98610a0c90f0c09f4a91da49fbdb6a06a39a18f",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgIce.png",
+          "id": "bgIce",
+          "file": "原画记录/上游参考/bgIce.png",
+          "sha256": "efa366fb3db1829be7da97ae459a3961fe1594bb1a99b4cbfa4f9ff333a726cb"
+        }
+      ]
+    },
+    {
+      "id": "c02sky",
+      "title": "桥下的云海",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c02sky.png",
+      "providerFile": "exec-2dbf65a3-f359-4cd2-af1a-06dfa93a692c.png",
+      "archived": "2026-12-16T22:11:41.2991422+08:00",
+      "used": true,
+      "shots": [
+        "S006"
+      ],
+      "prompt": "原画记录/提示/c02sky.json",
+      "promptSha256": "3bb52869e0892d51a7131e22b73e515c3ec0323ce2fc087b77ed7be4cd244b2f",
+      "file": "projects/arena/assets/c02sky-b5eb7f2f7d9daa3a.png",
+      "bytes": 2091173,
+      "sha256": "b5eb7f2f7d9daa3aa6a69317c53f05485d9a5f8255f8fbd0dc10446765c12a71",
+      "references": [
+        {
+          "inPrompt": "studio/art/c02.png",
+          "id": "c02",
+          "file": "projects/arena/assets/c02-203fed8df0798cda.png",
+          "sha256": "203fed8df0798cda564ab487e98610a0c90f0c09f4a91da49fbdb6a06a39a18f"
+        }
+      ]
+    },
+    {
+      "id": "n01",
+      "title": "霓虹起点",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/n01.png",
+      "providerFile": "exec-4d4c425c-c9f0-430f-a19a-b9ec5827ca2d.png",
+      "archived": "2026-12-16T22:14:00.4529928+08:00",
+      "used": true,
+      "shots": [
+        "S007"
+      ],
+      "prompt": "原画记录/提示/n01.json",
+      "promptSha256": "0b698f25042ce9796739dd46d6bfec192cdfc2c7823d984208a398559389ec20",
+      "file": "projects/arena/assets/n01-293c5b4b185fb4b4.png",
+      "bytes": 2702287,
+      "sha256": "293c5b4b185fb4b46fadd2150d67b8b2d013b18a11af84a95a19f50d89dc7515",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        },
+        {
+          "inPrompt": "studio/art/c02.png",
+          "id": "c02",
+          "file": "projects/arena/assets/c02-203fed8df0798cda.png",
+          "sha256": "203fed8df0798cda564ab487e98610a0c90f0c09f4a91da49fbdb6a06a39a18f"
+        }
+      ]
+    },
+    {
+      "id": "n02b",
+      "title": "两束光",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/n02b.png",
+      "providerFile": "exec-ad56d2f6-d152-4f01-a981-674a17d4321b.png",
+      "archived": "2026-12-16T22:23:33.1719766+08:00",
+      "used": true,
+      "shots": [
+        "S008"
+      ],
+      "prompt": "原画记录/提示/n02b.json",
+      "promptSha256": "cdd83b6c0f55c5079efb1cdf7d15d4798b568c4859d9e00eb8a592a6eccba737",
+      "file": "projects/arena/assets/n02b-353f28a8b93de890.png",
+      "bytes": 2398151,
+      "sha256": "353f28a8b93de8900855edce484103a04e8fd75aef3fe361fb85d131dc2bd704",
+      "references": [
+        {
+          "inPrompt": "studio/art/n02.png",
+          "id": "n02",
+          "file": "原画记录/上游参考/n02.png",
+          "sha256": "9767ed2cd299830335c2c97b92ccfd8586274ea6ba185788db48497384c49836"
+        }
+      ]
+    },
+    {
+      "id": "n02",
+      "title": "n02",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/n02.png",
+      "providerFile": "exec-007ec80e-c9bc-4ac3-919d-0bf195d997c4.png",
+      "archived": "2026-12-16T22:21:03.9355524+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/n02.json",
+      "promptSha256": "440589c06da363de31bee9e203da67b1e2e1170e7c4de488cb8f7b690aab9789",
+      "file": "原画记录/上游参考/n02.png",
+      "bytes": 2634421,
+      "sha256": "9767ed2cd299830335c2c97b92ccfd8586274ea6ba185788db48497384c49836",
+      "references": [
+        {
+          "inPrompt": "studio/art/c02.png",
+          "id": "c02",
+          "file": "projects/arena/assets/c02-203fed8df0798cda.png",
+          "sha256": "203fed8df0798cda564ab487e98610a0c90f0c09f4a91da49fbdb6a06a39a18f"
+        },
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "studio/art/n01.png",
+          "id": "n01",
+          "file": "projects/arena/assets/n01-293c5b4b185fb4b4.png",
+          "sha256": "293c5b4b185fb4b46fadd2150d67b8b2d013b18a11af84a95a19f50d89dc7515"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        }
+      ]
+    },
+    {
+      "id": "skyDuet",
+      "title": "拱廊尽头",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/skyDuet.png",
+      "providerFile": "exec-18dcb8c2-bb35-4222-a7dc-7849d3b4b83f.png",
+      "archived": "2026-12-16T22:50:26.4177926+08:00",
+      "used": true,
+      "shots": [
+        "S008"
+      ],
+      "prompt": "原画记录/提示/skyDuet.json",
+      "promptSha256": "6cfd06cee2fbfb42a36b346c8448bc5abbd716ac1bc88687c8d731b199a3cc44",
+      "file": "projects/arena/assets/skyDuet-92384558789870cf.png",
+      "bytes": 2245044,
+      "sha256": "92384558789870cf58d602bf3a4a82c5883b0273bffd886b116b64cb8f23e58e",
+      "references": [
+        {
+          "inPrompt": "studio/art/n02b.png",
+          "id": "n02b",
+          "file": "projects/arena/assets/n02b-353f28a8b93de890.png",
+          "sha256": "353f28a8b93de8900855edce484103a04e8fd75aef3fe361fb85d131dc2bd704"
+        }
+      ]
+    },
+    {
+      "id": "bgRun",
+      "title": "离开直路",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgRun.png",
+      "providerFile": "exec-edaede79-274c-4b32-b1dd-0a65104dec50.png",
+      "archived": "2026-12-16T23:00:30.8349450+08:00",
+      "used": true,
+      "shots": [
+        "S009"
+      ],
+      "prompt": "原画记录/提示/bgRun.json",
+      "promptSha256": "71d1ffae3a3903efd62b5052f3b6200397e335bc689c8834e9a45778edb05459",
+      "file": "projects/arena/assets/bgRun-c209dc7f16035533.png",
+      "bytes": 2136362,
+      "sha256": "c209dc7f16035533c729c9d2043a701daf45bb853dd7c4fc86d545c2a2e52bc1",
+      "references": [
+        {
+          "inPrompt": "studio/art/skyDuet.png",
+          "id": "skyDuet",
+          "file": "projects/arena/assets/skyDuet-92384558789870cf.png",
+          "sha256": "92384558789870cf58d602bf3a4a82c5883b0273bffd886b116b64cb8f23e58e"
+        },
+        {
+          "inPrompt": "studio/art/c02.png",
+          "id": "c02",
+          "file": "projects/arena/assets/c02-203fed8df0798cda.png",
+          "sha256": "203fed8df0798cda564ab487e98610a0c90f0c09f4a91da49fbdb6a06a39a18f"
+        }
+      ]
+    },
+    {
+      "id": "inklingB",
+      "title": "折起一道光",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/inklingB.png",
+      "providerFile": "exec-123481d1-0192-4e37-99b8-bbe66bd14de9.png",
+      "archived": "2026-12-17T10:34:28.0440106+08:00",
+      "used": true,
+      "shots": [
+        "S010"
+      ],
+      "prompt": "原画记录/提示/inklingB.json",
+      "promptSha256": "709f03e8de5a99c0c6ad64029b4f13767bbd7a971637edac99045a1e91c75ef5",
+      "file": "projects/arena/assets/inklingB-fbc17de7f5c232bb.png",
+      "bytes": 2690766,
+      "sha256": "fbc17de7f5c232bbc7b780b3809e70905826f6fd10a4ec1799071c35942a5964",
+      "references": [
+        {
+          "inPrompt": "studio/art/inkling.png",
+          "id": "inkling",
+          "file": "原画记录/上游参考/inkling.png",
+          "sha256": "e4cfe299db2bab087b0ec8660a168399e86f97df1bf690276a71584ca8009e34"
+        }
+      ]
+    },
+    {
+      "id": "inkling",
+      "title": "inkling",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/inkling.png",
+      "providerFile": "exec-7d40124b-69c7-4a69-bd04-24ee0a24bf08.png",
+      "archived": "2026-12-17T10:33:26.2241047+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/inkling.json",
+      "promptSha256": "f1526e0ab58978efa12b922e6d53801dfd05ef426d7e1bb9eb42c5b52dd58ac5",
+      "file": "原画记录/上游参考/inkling.png",
+      "bytes": 2771730,
+      "sha256": "e4cfe299db2bab087b0ec8660a168399e86f97df1bf690276a71584ca8009e34",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "studio/art/n01.png",
+          "id": "n01",
+          "file": "projects/arena/assets/n01-293c5b4b185fb4b4.png",
+          "sha256": "293c5b4b185fb4b46fadd2150d67b8b2d013b18a11af84a95a19f50d89dc7515"
+        },
+        {
+          "inPrompt": "studio/art/f01.png",
+          "id": "f01",
+          "file": "projects/arena/assets/f01-46f3eb08de59337a.png",
+          "sha256": "46f3eb08de59337a7553dcb413f126f049ee208491b30ba5851ecb5a8756e4a0"
+        }
+      ]
+    },
+    {
+      "id": "f01",
+      "title": "法典",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/f01.png",
+      "providerFile": "exec-618db869-df7b-4a49-8f0c-beba9ebe00ce.png",
+      "archived": "2026-12-16T23:10:25.2685582+08:00",
+      "used": true,
+      "shots": [
+        "S010"
+      ],
+      "prompt": "原画记录/提示/f01.json",
+      "promptSha256": "682e7984b45a7966e29b1f647b335b65646e123a3b0d025da76bfb6acc3266aa",
+      "file": "projects/arena/assets/f01-46f3eb08de59337a.png",
+      "bytes": 2636134,
+      "sha256": "46f3eb08de59337a7553dcb413f126f049ee208491b30ba5851ecb5a8756e4a0",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "studio/art/oldFriendB.png",
+          "id": "oldFriendB",
+          "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428"
+        },
+        {
+          "inPrompt": "studio/art/openBook.png",
+          "id": "openBook",
+          "file": "projects/arena/assets/openBook-0a2a50dc00d6ce7d.png",
+          "sha256": "0a2a50dc00d6ce7dda49b8e349b6d55738d35eb2455f8fa1897272aed0bee4da"
+        }
+      ]
+    },
+    {
+      "id": "bgAurum",
+      "title": "长窗下",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgAurum.png",
+      "providerFile": "exec-b0e523a5-cc78-46f0-87e2-f44ca92504ee.png",
+      "archived": "2026-12-16T23:31:38.3954062+08:00",
+      "used": true,
+      "shots": [
+        "S011"
+      ],
+      "prompt": "原画记录/提示/bgAurum.json",
+      "promptSha256": "2780a93145bd869aabae76f185d74a3121a9d36790bbcc9cf5abb2f1a2df71e5",
+      "file": "projects/arena/assets/bgAurum-891c8dfff233a82a.png",
+      "bytes": 3006301,
+      "sha256": "891c8dfff233a82acc0587cc64f2fecf0bd14bbc6659d0c28ee955f6e326c8a0",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgFriends.png",
+          "id": "bgFriends",
+          "file": "原画记录/上游参考/bgFriends.png",
+          "sha256": "65bb868ca8d233a9017f7e59b1deca7c3fee337d2ca8f4597e8d1e3b6bf3449d"
+        },
+        {
+          "inPrompt": "studio/art/divide.png",
+          "id": "divide",
+          "file": "projects/arena/assets/divide-78d561ccec27cf66.png",
+          "sha256": "78d561ccec27cf66bc3f18345a1163003076ada364d0dc497584de74ee85a337"
+        }
+      ]
+    },
+    {
+      "id": "a01",
+      "title": "纸鹤来访",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/a01.png",
+      "providerFile": "exec-58edffe3-2392-4747-9823-a056761e411a.png",
+      "archived": "2026-12-16T23:12:55.5787379+08:00",
+      "used": true,
+      "shots": [
+        "S012"
+      ],
+      "prompt": "原画记录/提示/a01.json",
+      "promptSha256": "84b3d1aec703b1bf8155d74c9dc22fc1a54483d8b1bc71792efc1e0a7b4b81f0",
+      "file": "projects/arena/assets/a01-141ed987d40b78dc.png",
+      "bytes": 2657629,
+      "sha256": "141ed987d40b78dc6a543db0ba147ff31d1d2a0693e9de74bb9c6e549ee7fdce",
+      "references": [
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/oldFriendB.png",
+          "id": "oldFriendB",
+          "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428"
+        }
+      ]
+    },
+    {
+      "id": "wager",
+      "title": "赌一颗星",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/wager.png",
+      "providerFile": "exec-a0ecc7b9-fce3-4140-92a2-df9743593460.png",
+      "archived": "2026-12-17T10:35:58.7955563+08:00",
+      "used": true,
+      "shots": [
+        "S012"
+      ],
+      "prompt": "原画记录/提示/wager.json",
+      "promptSha256": "24290bfd9012bd73b5b5cfb7e8e76470b8056ba15c4bd08774ad9c5c32cfe071",
+      "file": "projects/arena/assets/wager-d179109f64564a8f.png",
+      "bytes": 2999504,
+      "sha256": "d179109f64564a8f6f62217be74226ab3f79c29d5cd7cea9006d8ea76352fbdd",
+      "references": [
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "studio/art/a01.png",
+          "id": "a01",
+          "file": "projects/arena/assets/a01-141ed987d40b78dc.png",
+          "sha256": "141ed987d40b78dc6a543db0ba147ff31d1d2a0693e9de74bb9c6e549ee7fdce"
+        },
+        {
+          "inPrompt": "studio/art/n01.png",
+          "id": "n01",
+          "file": "projects/arena/assets/n01-293c5b4b185fb4b4.png",
+          "sha256": "293c5b4b185fb4b46fadd2150d67b8b2d013b18a11af84a95a19f50d89dc7515"
+        }
+      ]
+    },
+    {
+      "id": "twoFriendsB",
+      "title": "旧习惯",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/twoFriendsB.png",
+      "providerFile": "exec-152cd739-ab14-49fd-b704-d3016ee06f31.png",
+      "archived": "2026-12-16T23:23:28.0549393+08:00",
+      "used": true,
+      "shots": [
+        "S013"
+      ],
+      "prompt": "原画记录/提示/twoFriendsB.json",
+      "promptSha256": "44af50409197dc5697f3785e792b50f8bfe39d9ce198ace3dc8226ec1c1f7532",
+      "file": "projects/arena/assets/twoFriendsB-ad64cd743e48152f.png",
+      "bytes": 2684350,
+      "sha256": "ad64cd743e48152f16e7e677ad62dd4f087e51b9344af442b62f1a1ebe49d405",
+      "references": [
+        {
+          "inPrompt": "studio/art/twoFriends.png",
+          "id": "twoFriends",
+          "file": "原画记录/上游参考/twoFriends.png",
+          "sha256": "1b7f3034f023081594f033a6825afab76b56b36fd32364ed8ce1f09ef06b79d1"
+        }
+      ]
+    },
+    {
+      "id": "twoFriends",
+      "title": "twoFriends",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/twoFriends.png",
+      "providerFile": "exec-40d147b4-3b3a-44d1-b94f-e25c8b8a3b47.png",
+      "archived": "2026-12-16T23:20:28.4539535+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/twoFriends.json",
+      "promptSha256": "afc266b37bef7bc9bed7a10b438080bd25999bca26f940652b31a127cbdfeb6b",
+      "file": "原画记录/上游参考/twoFriends.png",
+      "bytes": 3025228,
+      "sha256": "1b7f3034f023081594f033a6825afab76b56b36fd32364ed8ce1f09ef06b79d1",
+      "references": [
+        {
+          "inPrompt": "studio/art/oldFriendB.png",
+          "id": "oldFriendB",
+          "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428"
+        },
+        {
+          "inPrompt": "studio/art/a01.png",
+          "id": "a01",
+          "file": "projects/arena/assets/a01-141ed987d40b78dc.png",
+          "sha256": "141ed987d40b78dc6a543db0ba147ff31d1d2a0693e9de74bb9c6e549ee7fdce"
+        },
+        {
+          "inPrompt": "studio/art/f01.png",
+          "id": "f01",
+          "file": "projects/arena/assets/f01-46f3eb08de59337a.png",
+          "sha256": "46f3eb08de59337a7553dcb413f126f049ee208491b30ba5851ecb5a8756e4a0"
+        },
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        }
+      ]
+    },
+    {
+      "id": "flourish",
+      "title": "墨滴",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/flourish.png",
+      "providerFile": "exec-457a0400-4143-478f-9bf9-45cd66656bca.png",
+      "archived": "2026-12-16T23:25:19.0423516+08:00",
+      "used": true,
+      "shots": [
+        "S014"
+      ],
+      "prompt": "原画记录/提示/flourish.json",
+      "promptSha256": "da1717314b5790de770fcf7b6c2c05e8a9584591dfc8ae2e8036e9ac5d006d48",
+      "file": "projects/arena/assets/flourish-21922b9a1d459876.png",
+      "bytes": 2141150,
+      "sha256": "21922b9a1d459876488028a135541085c5d98f371e54b5448298f44deeec0959",
+      "references": [
+        {
+          "inPrompt": "studio/art/twoFriendsB.png",
+          "id": "twoFriendsB",
+          "file": "projects/arena/assets/twoFriendsB-ad64cd743e48152f.png",
+          "sha256": "ad64cd743e48152f16e7e677ad62dd4f087e51b9344af442b62f1a1ebe49d405"
+        },
+        {
+          "inPrompt": "studio/art/a01.png",
+          "id": "a01",
+          "file": "projects/arena/assets/a01-141ed987d40b78dc.png",
+          "sha256": "141ed987d40b78dc6a543db0ba147ff31d1d2a0693e9de74bb9c6e549ee7fdce"
+        }
+      ]
+    },
+    {
+      "id": "a02b",
+      "title": "这一步有趣",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/a02b.png",
+      "providerFile": "exec-48c74700-c062-46a8-86b1-29afe89be4e3.png",
+      "archived": "2026-12-16T23:42:42.6020520+08:00",
+      "used": true,
+      "shots": [
+        "S015"
+      ],
+      "prompt": "原画记录/提示/a02b.json",
+      "promptSha256": "e54ab71010b60bb66e3b75e9b6f7c48605eedef5a0b48d9675424f06fd7ca66c",
+      "file": "projects/arena/assets/a02b-77317208a8e079a7.png",
+      "bytes": 2562859,
+      "sha256": "77317208a8e079a7d83b9e9a4a2d94b6e7548f2f0f6e7d9da7f4d1460ae6ade5",
+      "references": [
+        {
+          "inPrompt": "studio/art/a02.png",
+          "id": "a02",
+          "file": "原画记录/上游参考/a02.png",
+          "sha256": "6baf19792c29a3018f00b3942b5867d498c0aac54cfe81cea2f1f9929062e796"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/a01.png",
+          "id": "a01",
+          "file": "projects/arena/assets/a01-141ed987d40b78dc.png",
+          "sha256": "141ed987d40b78dc6a543db0ba147ff31d1d2a0693e9de74bb9c6e549ee7fdce"
+        }
+      ]
+    },
+    {
+      "id": "a02",
+      "title": "a02",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/a02.png",
+      "providerFile": "exec-deba33f5-31bc-499e-8ac6-912fe9f58dd6.png",
+      "archived": "2026-12-16T23:40:53.8190760+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/a02.json",
+      "promptSha256": "255fbb2ebdfc6c12d9339229d617aaaaf59eb5c65372e611fd9f580875df992c",
+      "file": "原画记录/上游参考/a02.png",
+      "bytes": 2474544,
+      "sha256": "6baf19792c29a3018f00b3942b5867d498c0aac54cfe81cea2f1f9929062e796",
+      "references": [
+        {
+          "inPrompt": "studio/art/a01.png",
+          "id": "a01",
+          "file": "projects/arena/assets/a01-141ed987d40b78dc.png",
+          "sha256": "141ed987d40b78dc6a543db0ba147ff31d1d2a0693e9de74bb9c6e549ee7fdce"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/twoFriendsB.png",
+          "id": "twoFriendsB",
+          "file": "projects/arena/assets/twoFriendsB-ad64cd743e48152f.png",
+          "sha256": "ad64cd743e48152f16e7e677ad62dd4f087e51b9344af442b62f1a1ebe49d405"
+        }
+      ]
+    },
+    {
+      "id": "bgVault",
+      "title": "天空弯道",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgVault.png",
+      "providerFile": "exec-aca084bd-9fee-48cc-a6e6-e28f7beb4edc.png",
+      "archived": "2026-12-16T23:46:19.8156677+08:00",
+      "used": true,
+      "shots": [
+        "S016",
+        "S017"
+      ],
+      "prompt": "原画记录/提示/bgVault.json",
+      "promptSha256": "22b374710dbb1594f2d5ab2dc25b8eb24d986b00db3a017fa8c0f59a301b5a66",
+      "file": "projects/arena/assets/bgVault-f5c0da154b4d4682.png",
+      "bytes": 2066299,
+      "sha256": "f5c0da154b4d46828ec7ed182a4f9b3b55cbf2e91577077cf65ea5dfb7a96665",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgRun.png",
+          "id": "bgRun",
+          "file": "projects/arena/assets/bgRun-c209dc7f16035533.png",
+          "sha256": "c209dc7f16035533c729c9d2043a701daf45bb853dd7c4fc86d545c2a2e52bc1"
+        },
+        {
+          "inPrompt": "studio/art/bgIce.png",
+          "id": "bgIce",
+          "file": "原画记录/上游参考/bgIce.png",
+          "sha256": "efa366fb3db1829be7da97ae459a3961fe1594bb1a99b4cbfa4f9ff333a726cb"
+        },
+        {
+          "inPrompt": "studio/art/divide.png",
+          "id": "divide",
+          "file": "projects/arena/assets/divide-78d561ccec27cf66.png",
+          "sha256": "78d561ccec27cf66bc3f18345a1163003076ada364d0dc497584de74ee85a337"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "借来的光",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c03.png",
+      "providerFile": "exec-da5ef381-d961-4591-8d67-a0443476e96b.png",
+      "archived": "2026-12-16T23:52:36.5776109+08:00",
+      "used": true,
+      "shots": [
+        "S018"
+      ],
+      "prompt": "原画记录/提示/c03.json",
+      "promptSha256": "ddaa949f9bac25d3c3fdde3be96eb2e95f7622fc0805846a8916fd3642fb8c87",
+      "file": "projects/arena/assets/c03-b90effa281c6d57b.png",
+      "bytes": 2494461,
+      "sha256": "b90effa281c6d57b652dbf98c1c5cb81e98971edb3ac8e434c2e32e67be9510b",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        },
+        {
+          "inPrompt": "studio/art/bgIce.png",
+          "id": "bgIce",
+          "file": "原画记录/上游参考/bgIce.png",
+          "sha256": "efa366fb3db1829be7da97ae459a3961fe1594bb1a99b4cbfa4f9ff333a726cb"
+        }
+      ]
+    },
+    {
+      "id": "n03b",
+      "title": "毫厘之间",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/n03b.png",
+      "providerFile": "exec-afa81bd7-f7f4-43be-8992-0de78dd0f36f.png",
+      "archived": "2026-12-16T23:59:48.4788652+08:00",
+      "used": true,
+      "shots": [
+        "S019"
+      ],
+      "prompt": "原画记录/提示/n03b.json",
+      "promptSha256": "459aa55966ff0b62a1c145e09bc51383d88782db0cec96959a2756121ebb0638",
+      "file": "projects/arena/assets/n03b-e35aceee0d3f8fdf.png",
+      "bytes": 2309158,
+      "sha256": "e35aceee0d3f8fdfcd61859d5421a2ffe87c70778adee66d539962ca4601c8a6",
+      "references": [
+        {
+          "inPrompt": "studio/art/n03.png",
+          "id": "n03",
+          "file": "原画记录/上游参考/n03.png",
+          "sha256": "90ff70a6aa899e5293f738b8c69e3621ec27b745e8ed4920dd13386d45922cdd"
+        }
+      ]
+    },
+    {
+      "id": "n03",
+      "title": "n03",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/n03.png",
+      "providerFile": "exec-5c248893-b8d6-420c-8abe-83950ebbfeb8.png",
+      "archived": "2026-12-16T23:57:48.5981069+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/n03.json",
+      "promptSha256": "9ea29c7052b4525c20c9987f8ebe87956c21c212b87149e7fbf595acf226be7b",
+      "file": "原画记录/上游参考/n03.png",
+      "bytes": 2409995,
+      "sha256": "90ff70a6aa899e5293f738b8c69e3621ec27b745e8ed4920dd13386d45922cdd",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "studio/art/n01.png",
+          "id": "n01",
+          "file": "projects/arena/assets/n01-293c5b4b185fb4b4.png",
+          "sha256": "293c5b4b185fb4b46fadd2150d67b8b2d013b18a11af84a95a19f50d89dc7515"
+        },
+        {
+          "inPrompt": "studio/art/n02b.png",
+          "id": "n02b",
+          "file": "projects/arena/assets/n02b-353f28a8b93de890.png",
+          "sha256": "353f28a8b93de8900855edce484103a04e8fd75aef3fe361fb85d131dc2bd704"
+        },
+        {
+          "inPrompt": "studio/art/bgGate.png",
+          "id": "bgGate",
+          "file": "projects/arena/assets/bgGate-89d3c345e0f2e882.png",
+          "sha256": "89d3c345e0f2e882d273fe2821cf9fa24fabd52cd77866e7e676026782cbaaec"
+        }
+      ]
+    },
+    {
+      "id": "bgGate",
+      "title": "拒绝",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgGate.png",
+      "providerFile": "exec-08fcec3e-466b-499b-b285-b599bbfba02f.png",
+      "archived": "2026-12-16T23:55:22.8218467+08:00",
+      "used": true,
+      "shots": [
+        "S019",
+        "S020",
+        "S031",
+        "S037",
+        "S038"
+      ],
+      "prompt": "原画记录/提示/bgGate.json",
+      "promptSha256": "1c5ca4ac2f219fcc24643bcbaa17f787b93fcaef0152c8f3b1c26c28a045bf36",
+      "file": "projects/arena/assets/bgGate-89d3c345e0f2e882.png",
+      "bytes": 3268620,
+      "sha256": "89d3c345e0f2e882d273fe2821cf9fa24fabd52cd77866e7e676026782cbaaec",
+      "references": [
+        {
+          "inPrompt": "studio/art/eyes.png",
+          "id": "eyes",
+          "file": "projects/arena/assets/eyes-07e4a75b5dfaa287.png",
+          "sha256": "07e4a75b5dfaa28740e9706ceb83823f320cc87581033abc36c6bfeac48bab3a"
+        },
+        {
+          "inPrompt": "studio/art/bgVault.png",
+          "id": "bgVault",
+          "file": "projects/arena/assets/bgVault-f5c0da154b4d4682.png",
+          "sha256": "f5c0da154b4d46828ec7ed182a4f9b3b55cbf2e91577077cf65ea5dfb7a96665"
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "放手",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c04.png",
+      "providerFile": "exec-6381e8d3-e226-41a0-a105-ea69e6cf7f90.png",
+      "archived": "2026-12-17T00:02:36.8902236+08:00",
+      "used": true,
+      "shots": [
+        "S021"
+      ],
+      "prompt": "原画记录/提示/c04.json",
+      "promptSha256": "eeab032b25d586e586f37f605b1826654b4ccb0b73dfeae1ce27b0b2f80f4979",
+      "file": "projects/arena/assets/c04-f0db209850bd562d.png",
+      "bytes": 2237745,
+      "sha256": "f0db209850bd562d0fb0936412f8bc11f6bc403ea85873cbc2d9bee20d613b70",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "studio/art/c03.png",
+          "id": "c03",
+          "file": "projects/arena/assets/c03-b90effa281c6d57b.png",
+          "sha256": "b90effa281c6d57b652dbf98c1c5cb81e98971edb3ac8e434c2e32e67be9510b"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        }
+      ]
+    },
+    {
+      "id": "neonAnswer",
+      "title": "回头",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/neonAnswer.png",
+      "providerFile": "exec-58dc3bca-90f2-42ab-9f45-b6d172fb7925.png",
+      "archived": "2026-12-17T00:11:04.5836799+08:00",
+      "used": true,
+      "shots": [
+        "S022",
+        "S023"
+      ],
+      "prompt": "原画记录/提示/neonAnswer.json",
+      "promptSha256": "52f9f51893d468ec67a8b42458038b8adfe25080d734adc3b787d043497bd531",
+      "file": "projects/arena/assets/neonAnswer-09e49638776371b8.png",
+      "bytes": 2544939,
+      "sha256": "09e49638776371b8d13960fa2b5defd09fd154b0b5f1754a949c7a7ee7eb05b3",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "studio/art/n03b.png",
+          "id": "n03b",
+          "file": "projects/arena/assets/n03b-e35aceee0d3f8fdf.png",
+          "sha256": "e35aceee0d3f8fdfcd61859d5421a2ffe87c70778adee66d539962ca4601c8a6"
+        },
+        {
+          "inPrompt": "studio/art/n01.png",
+          "id": "n01",
+          "file": "projects/arena/assets/n01-293c5b4b185fb4b4.png",
+          "sha256": "293c5b4b185fb4b46fadd2150d67b8b2d013b18a11af84a95a19f50d89dc7515"
+        },
+        {
+          "inPrompt": "studio/art/bgDusk.png",
+          "id": "bgDusk",
+          "file": "projects/arena/assets/bgDusk-f285b475ff63aa60.png",
+          "sha256": "f285b475ff63aa60ae37688e4c7818723016eeec2168ad313363d0dec8731791"
+        }
+      ]
+    },
+    {
+      "id": "bgDusk",
+      "title": "立足之处",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgDusk.png",
+      "providerFile": "exec-74987348-127c-4d11-a6c2-17ac9d4e6804.png",
+      "archived": "2026-12-17T00:03:51.8935833+08:00",
+      "used": true,
+      "shots": [
+        "S022",
+        "S023",
+        "S024"
+      ],
+      "prompt": "原画记录/提示/bgDusk.json",
+      "promptSha256": "b56693459283ca4c8f302839056dfd2b04ce3f22dd5e6eac6776cc40df9d1ef7",
+      "file": "projects/arena/assets/bgDusk-f285b475ff63aa60.png",
+      "bytes": 2201316,
+      "sha256": "f285b475ff63aa60ae37688e4c7818723016eeec2168ad313363d0dec8731791",
+      "references": [
+        {
+          "inPrompt": "studio/art/c04.png",
+          "id": "c04",
+          "file": "projects/arena/assets/c04-f0db209850bd562d.png",
+          "sha256": "f0db209850bd562d0fb0936412f8bc11f6bc403ea85873cbc2d9bee20d613b70"
+        },
+        {
+          "inPrompt": "studio/art/bgIce.png",
+          "id": "bgIce",
+          "file": "原画记录/上游参考/bgIce.png",
+          "sha256": "efa366fb3db1829be7da97ae459a3961fe1594bb1a99b4cbfa4f9ff333a726cb"
+        }
+      ]
+    },
+    {
+      "id": "allianceB",
+      "title": "从晶面到纸页",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/allianceB.png",
+      "providerFile": "exec-7a50242d-5e5d-448d-b4c1-e6d45101c949.png",
+      "archived": "2026-12-17T00:16:23.8383102+08:00",
+      "used": true,
+      "shots": [
+        "S025"
+      ],
+      "prompt": "原画记录/提示/allianceB.json",
+      "promptSha256": "3bea5b4496ac3625254d5984bef98a3d4e181fae54fcfcca6bc1af07015faaa4",
+      "file": "projects/arena/assets/allianceB-4c83b7b50818bab9.png",
+      "bytes": 2721219,
+      "sha256": "4c83b7b50818bab9b935cb77a018e34985a6fe843efbc0d94776aef0dbff0e09",
+      "references": [
+        {
+          "inPrompt": "studio/art/alliance.png",
+          "id": "alliance",
+          "file": "原画记录/上游参考/alliance.png",
+          "sha256": "449a6a1e1b2f4e15b048f98220232ca806b1494b795613c259664c4626e637a4"
+        }
+      ]
+    },
+    {
+      "id": "alliance",
+      "title": "alliance",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/alliance.png",
+      "providerFile": "exec-f265ef79-01f3-4dd2-9b95-c9b0b064f555.png",
+      "archived": "2026-12-17T00:14:17.8645033+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/alliance.json",
+      "promptSha256": "d1db761403d7c10ce88e64d9bab01273b4294dca3c0512ed79428c03f745e37c",
+      "file": "原画记录/上游参考/alliance.png",
+      "bytes": 2865738,
+      "sha256": "449a6a1e1b2f4e15b048f98220232ca806b1494b795613c259664c4626e637a4",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "studio/art/f01.png",
+          "id": "f01",
+          "file": "projects/arena/assets/f01-46f3eb08de59337a.png",
+          "sha256": "46f3eb08de59337a7553dcb413f126f049ee208491b30ba5851ecb5a8756e4a0"
+        },
+        {
+          "inPrompt": "studio/art/c04.png",
+          "id": "c04",
+          "file": "projects/arena/assets/c04-f0db209850bd562d.png",
+          "sha256": "f0db209850bd562d0fb0936412f8bc11f6bc403ea85873cbc2d9bee20d613b70"
+        },
+        {
+          "inPrompt": "studio/art/bgDusk.png",
+          "id": "bgDusk",
+          "file": "projects/arena/assets/bgDusk-f285b475ff63aa60.png",
+          "sha256": "f285b475ff63aa60ae37688e4c7818723016eeec2168ad313363d0dec8731791"
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "title": "离群",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/f02.png",
+      "providerFile": "exec-6f12cd07-9e73-430a-83e3-3232148cf4ef.png",
+      "archived": "2026-12-17T00:20:17.7054618+08:00",
+      "used": true,
+      "shots": [
+        "S026"
+      ],
+      "prompt": "原画记录/提示/f02.json",
+      "promptSha256": "1f0a6bb5f16fd727ea293bf3be7e2aecb08cd58f71368582c56dc64884bc7854",
+      "file": "projects/arena/assets/f02-ba5dac18133de395.png",
+      "bytes": 2676417,
+      "sha256": "ba5dac18133de39592e03a65f6d6f5f754258695a675c9fc8da71b9cfc1b5271",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "studio/art/f01.png",
+          "id": "f01",
+          "file": "projects/arena/assets/f01-46f3eb08de59337a.png",
+          "sha256": "46f3eb08de59337a7553dcb413f126f049ee208491b30ba5851ecb5a8756e4a0"
+        },
+        {
+          "inPrompt": "studio/art/allianceB.png",
+          "id": "allianceB",
+          "file": "projects/arena/assets/allianceB-4c83b7b50818bab9.png",
+          "sha256": "4c83b7b50818bab9b935cb77a018e34985a6fe843efbc0d94776aef0dbff0e09"
+        }
+      ]
+    },
+    {
+      "id": "a03b",
+      "title": "引力",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/a03b.png",
+      "providerFile": "exec-492af1bd-8388-4763-ba75-ff7b3adadeb6.png",
+      "archived": "2026-12-17T00:24:28.4234250+08:00",
+      "used": true,
+      "shots": [
+        "S027"
+      ],
+      "prompt": "原画记录/提示/a03b.json",
+      "promptSha256": "7e121e0b345902c644e1cf9274a8fac4f2c8d871404b981aa4c214b6762d433d",
+      "file": "projects/arena/assets/a03b-534006189f435539.png",
+      "bytes": 2580077,
+      "sha256": "534006189f4355392094a80f5f72c97e89e0bd388c840b43b416d896ae82f5da",
+      "references": [
+        {
+          "inPrompt": "studio/art/a03.png",
+          "id": "a03",
+          "file": "原画记录/上游参考/a03.png",
+          "sha256": "d1eaf9bfc704baea37b47b4f522ab4e1f282cecf798b6e91a6baf204d71c2c47"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        }
+      ]
+    },
+    {
+      "id": "a03",
+      "title": "a03",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/a03.png",
+      "providerFile": "exec-51dcba7c-2e2f-4076-a48a-e2c186ad7d26.png",
+      "archived": "2026-12-17T00:22:41.8619542+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/a03.json",
+      "promptSha256": "7d701a9820a1af03d4e838946ee7d27a2cf7dfab3954f06940187694e737009b",
+      "file": "原画记录/上游参考/a03.png",
+      "bytes": 2636398,
+      "sha256": "d1eaf9bfc704baea37b47b4f522ab4e1f282cecf798b6e91a6baf204d71c2c47",
+      "references": [
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/a01.png",
+          "id": "a01",
+          "file": "projects/arena/assets/a01-141ed987d40b78dc.png",
+          "sha256": "141ed987d40b78dc6a543db0ba147ff31d1d2a0693e9de74bb9c6e549ee7fdce"
+        },
+        {
+          "inPrompt": "studio/art/a02b.png",
+          "id": "a02b",
+          "file": "projects/arena/assets/a02b-77317208a8e079a7.png",
+          "sha256": "77317208a8e079a7d83b9e9a4a2d94b6e7548f2f0f6e7d9da7f4d1460ae6ade5"
+        },
+        {
+          "inPrompt": "studio/art/f02.png",
+          "id": "f02",
+          "file": "projects/arena/assets/f02-ba5dac18133de395.png",
+          "sha256": "ba5dac18133de39592e03a65f6d6f5f754258695a675c9fc8da71b9cfc1b5271"
+        }
+      ]
+    },
+    {
+      "id": "bgWell",
+      "title": "星井",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgWell.png",
+      "providerFile": "exec-ad5dd38c-66c7-45b5-a8e1-c6eedd44a77f.png",
+      "archived": "2026-12-17T00:31:14.3135772+08:00",
+      "used": true,
+      "shots": [
+        "S028",
+        "S029",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S039",
+        "S041",
+        "S042"
+      ],
+      "prompt": "原画记录/提示/bgWell.json",
+      "promptSha256": "7bdaafb4ccc44ef700ee868ae1f9d6b767c281c73d154223aebb07095809532b",
+      "file": "projects/arena/assets/bgWell-e4b6f1f59fbd8aa5.png",
+      "bytes": 2141093,
+      "sha256": "e4b6f1f59fbd8aa5e0f731c17e6a8d2d9df1568985b1d57323e1970811590da9",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgDusk.png",
+          "id": "bgDusk",
+          "file": "projects/arena/assets/bgDusk-f285b475ff63aa60.png",
+          "sha256": "f285b475ff63aa60ae37688e4c7818723016eeec2168ad313363d0dec8731791"
+        },
+        {
+          "inPrompt": "studio/art/a03b.png",
+          "id": "a03b",
+          "file": "projects/arena/assets/a03b-534006189f435539.png",
+          "sha256": "534006189f4355392094a80f5f72c97e89e0bd388c840b43b416d896ae82f5da"
+        }
+      ]
+    },
+    {
+      "id": "duel",
+      "title": "回环",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/duel.png",
+      "providerFile": "exec-1635e281-054d-4eb3-b0ca-d5b6a58bc997.png",
+      "archived": "2026-12-17T00:34:16.5855455+08:00",
+      "used": true,
+      "shots": [
+        "S029"
+      ],
+      "prompt": "原画记录/提示/duel.json",
+      "promptSha256": "7373851d4204ba14d1ec21be889092c9d9bbacf83f3ab1ddceed07e002c6d65b",
+      "file": "projects/arena/assets/duel-83eb1864c16f54f0.png",
+      "bytes": 3013421,
+      "sha256": "83eb1864c16f54f06803ef8d408b770357d0b59a0217f81ff48d7d33f46a85e5",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/oldFriendB.png",
+          "id": "oldFriendB",
+          "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428"
+        },
+        {
+          "inPrompt": "studio/art/a03b.png",
+          "id": "a03b",
+          "file": "projects/arena/assets/a03b-534006189f435539.png",
+          "sha256": "534006189f4355392094a80f5f72c97e89e0bd388c840b43b416d896ae82f5da"
+        },
+        {
+          "inPrompt": "studio/art/f02.png",
+          "id": "f02",
+          "file": "projects/arena/assets/f02-ba5dac18133de395.png",
+          "sha256": "ba5dac18133de39592e03a65f6d6f5f754258695a675c9fc8da71b9cfc1b5271"
+        }
+      ]
+    },
+    {
+      "id": "f03b",
+      "title": "失语",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/f03b.png",
+      "providerFile": "exec-5caa7909-a945-48f2-b072-2cdc0aad717c.png",
+      "archived": "2026-12-17T00:37:04.6100639+08:00",
+      "used": true,
+      "shots": [
+        "S030"
+      ],
+      "prompt": "原画记录/提示/f03b.json",
+      "promptSha256": "496cd8c2fbb410a3011edea3cbfaec1d666675b8718e39c5ec3ef96c197b434e",
+      "file": "projects/arena/assets/f03b-087d4efce6f958ec.png",
+      "bytes": 2299299,
+      "sha256": "087d4efce6f958ec1006a334fd056092cad6981cd57be3a0234708a556daf57f",
+      "references": [
+        {
+          "inPrompt": "studio/art/f03.png",
+          "id": "f03",
+          "file": "原画记录/上游参考/f03.png",
+          "sha256": "d32f89aef3c2869a1ef8c796b6fd859c8c3d2f77737f187dddb44ff2e217e0e5"
+        },
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "title": "f03",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/f03.png",
+      "providerFile": "exec-82ca0f36-7c71-4852-b6b6-2b2683742ad4.png",
+      "archived": "2026-12-17T00:35:51.7252885+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/f03.json",
+      "promptSha256": "2f29a31032f602a3cd53a637730c3c28ca260c1dd31cb5882bbaf25fe0491331",
+      "file": "原画记录/上游参考/f03.png",
+      "bytes": 2385876,
+      "sha256": "d32f89aef3c2869a1ef8c796b6fd859c8c3d2f77737f187dddb44ff2e217e0e5",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "studio/art/f02.png",
+          "id": "f02",
+          "file": "projects/arena/assets/f02-ba5dac18133de395.png",
+          "sha256": "ba5dac18133de39592e03a65f6d6f5f754258695a675c9fc8da71b9cfc1b5271"
+        },
+        {
+          "inPrompt": "studio/art/f01.png",
+          "id": "f01",
+          "file": "projects/arena/assets/f01-46f3eb08de59337a.png",
+          "sha256": "46f3eb08de59337a7553dcb413f126f049ee208491b30ba5851ecb5a8756e4a0"
+        },
+        {
+          "inPrompt": "studio/art/duel.png",
+          "id": "duel",
+          "file": "projects/arena/assets/duel-83eb1864c16f54f0.png",
+          "sha256": "83eb1864c16f54f06803ef8d408b770357d0b59a0217f81ff48d7d33f46a85e5"
+        },
+        {
+          "inPrompt": "studio/art/bgWell.png",
+          "id": "bgWell",
+          "file": "projects/arena/assets/bgWell-e4b6f1f59fbd8aa5.png",
+          "sha256": "e4b6f1f59fbd8aa5e0f731c17e6a8d2d9df1568985b1d57323e1970811590da9"
+        }
+      ]
+    },
+    {
+      "id": "moorB",
+      "title": "星井里的两只手",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/moorB.png",
+      "providerFile": "exec-b6536a27-7564-48d2-a814-9dddfcb8ce49.png",
+      "archived": "2026-12-17T10:38:37.9975517+08:00",
+      "used": true,
+      "shots": [
+        "S035"
+      ],
+      "prompt": "原画记录/提示/moorB.json",
+      "promptSha256": "f0acecefb0b42cd87c2bd0d4071375097f1d6af0270fb94c0aeabba6ebb44275",
+      "file": "projects/arena/assets/moorB-f8465aad4df9cd3a.png",
+      "bytes": 2289762,
+      "sha256": "f8465aad4df9cd3acd0f97fad2b26dfe5d4f527ba57c16a93e7bfdb3f491c977",
+      "references": [
+        {
+          "inPrompt": "studio/art/moor.png",
+          "id": "moor",
+          "file": "原画记录/上游参考/moor.png",
+          "sha256": "8f8a11f310f5c183afe15277a1716aaa62817e465384d8f92f3bd1a2b7a98958"
+        }
+      ]
+    },
+    {
+      "id": "moor",
+      "title": "moor",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/moor.png",
+      "providerFile": "exec-8fc60ad6-aa5f-4978-8f8e-abd2d9d0c9cf.png",
+      "archived": "2026-12-17T10:37:46.7120354+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/moor.json",
+      "promptSha256": "2f2475c5049b28afccb8d523322018548c833ae48f408643db6d406af1f68b86",
+      "file": "原画记录/上游参考/moor.png",
+      "bytes": 2440193,
+      "sha256": "8f8a11f310f5c183afe15277a1716aaa62817e465384d8f92f3bd1a2b7a98958",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        },
+        {
+          "inPrompt": "studio/art/a04.png",
+          "id": "a04",
+          "file": "projects/arena/assets/a04-a55aa6058c1363d8.png",
+          "sha256": "a55aa6058c1363d83036d0253c76c1864ddd5dc31096f666caabff3e795f316a"
+        },
+        {
+          "inPrompt": "studio/art/bgWell.png",
+          "id": "bgWell",
+          "file": "projects/arena/assets/bgWell-e4b6f1f59fbd8aa5.png",
+          "sha256": "e4b6f1f59fbd8aa5e0f731c17e6a8d2d9df1568985b1d57323e1970811590da9"
+        }
+      ]
+    },
+    {
+      "id": "a04",
+      "title": "接住",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/a04.png",
+      "providerFile": "exec-00043e22-4dc8-4e48-9b45-fecc4f6274a1.png",
+      "archived": "2026-12-17T00:45:46.1014904+08:00",
+      "used": true,
+      "shots": [
+        "S035"
+      ],
+      "prompt": "原画记录/提示/a04.json",
+      "promptSha256": "076012ca40a9b7f16aae38c455bd82eb250310f4119b455f50e399194fd505ec",
+      "file": "projects/arena/assets/a04-a55aa6058c1363d8.png",
+      "bytes": 2624257,
+      "sha256": "a55aa6058c1363d83036d0253c76c1864ddd5dc31096f666caabff3e795f316a",
+      "references": [
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/a03b.png",
+          "id": "a03b",
+          "file": "projects/arena/assets/a03b-534006189f435539.png",
+          "sha256": "534006189f4355392094a80f5f72c97e89e0bd388c840b43b416d896ae82f5da"
+        },
+        {
+          "inPrompt": "studio/art/a02b.png",
+          "id": "a02b",
+          "file": "projects/arena/assets/a02b-77317208a8e079a7.png",
+          "sha256": "77317208a8e079a7d83b9e9a4a2d94b6e7548f2f0f6e7d9da7f4d1460ae6ade5"
+        },
+        {
+          "inPrompt": "studio/art/bgIce.png",
+          "id": "bgIce",
+          "file": "原画记录/上游参考/bgIce.png",
+          "sha256": "efa366fb3db1829be7da97ae459a3961fe1594bb1a99b4cbfa4f9ff333a726cb"
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "认出",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c05.png",
+      "providerFile": "exec-b6e3926a-f55a-41c6-890d-116f2e86a251.png",
+      "archived": "2026-12-17T00:48:03.3267197+08:00",
+      "used": true,
+      "shots": [
+        "S036"
+      ],
+      "prompt": "原画记录/提示/c05.json",
+      "promptSha256": "3dfc3d22503f611098f6c75e51c60ecee7bf734e2c95cb10a45b9204519b9519",
+      "file": "projects/arena/assets/c05-b47b67c6af5a3b36.png",
+      "bytes": 2405036,
+      "sha256": "b47b67c6af5a3b365b5b4edad8b554a51018a6e464c5d3ca5cf0e29b2bbb22bc",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "studio/art/c00b.png",
+          "id": "c00b",
+          "file": "projects/arena/assets/c00b-57f1572660cf94e2.png",
+          "sha256": "57f1572660cf94e2e0d47e5e11deb485e9cd6b2e79aab8e3d43671d2b11d9d36"
+        },
+        {
+          "inPrompt": "studio/art/c03.png",
+          "id": "c03",
+          "file": "projects/arena/assets/c03-b90effa281c6d57b.png",
+          "sha256": "b90effa281c6d57b652dbf98c1c5cb81e98971edb3ac8e434c2e32e67be9510b"
+        },
+        {
+          "inPrompt": "studio/art/a04.png",
+          "id": "a04",
+          "file": "projects/arena/assets/a04-a55aa6058c1363d8.png",
+          "sha256": "a55aa6058c1363d83036d0253c76c1864ddd5dc31096f666caabff3e795f316a"
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "title": "闭眼",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/f04.png",
+      "providerFile": "exec-ca2bce7d-00c0-4e78-8a8c-3226a634e6d5.png",
+      "archived": "2026-12-17T00:58:47.6329214+08:00",
+      "used": true,
+      "shots": [
+        "S038"
+      ],
+      "prompt": "原画记录/提示/f04.json",
+      "promptSha256": "dabd9e9b44b5fc8a9d47a7e7affbf3367946a734f044951b5af93b24a5f442e3",
+      "file": "projects/arena/assets/f04-288e495f5dd9c9e2.png",
+      "bytes": 2764490,
+      "sha256": "288e495f5dd9c9e274807652c3d435d2c4614e793636074591a0939a5897969b",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "studio/art/f03b.png",
+          "id": "f03b",
+          "file": "projects/arena/assets/f03b-087d4efce6f958ec.png",
+          "sha256": "087d4efce6f958ec1006a334fd056092cad6981cd57be3a0234708a556daf57f"
+        },
+        {
+          "inPrompt": "studio/art/oldFriendB.png",
+          "id": "oldFriendB",
+          "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428"
+        },
+        {
+          "inPrompt": "studio/art/openBook.png",
+          "id": "openBook",
+          "file": "projects/arena/assets/openBook-0a2a50dc00d6ce7d.png",
+          "sha256": "0a2a50dc00d6ce7dda49b8e349b6d55738d35eb2455f8fa1897272aed0bee4da"
+        }
+      ]
+    },
+    {
+      "id": "palimpsest",
+      "title": "空下一笔",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/palimpsest.png",
+      "providerFile": "exec-4ed4176e-0ff6-448e-bda4-f010235f799e.png",
+      "archived": "2026-12-17T01:06:18.9953663+08:00",
+      "used": true,
+      "shots": [
+        "S039"
+      ],
+      "prompt": "原画记录/提示/palimpsest.json",
+      "promptSha256": "cd2e8eb12affcd2984fad74d3cba9aaf1d5fba0f3ffd686cafcf07853ce2765e",
+      "file": "projects/arena/assets/palimpsest-e5103e0c07d3fbbd.png",
+      "bytes": 2766595,
+      "sha256": "e5103e0c07d3fbbd4745d89ef61f01ad5082a389b4bfcaab81bbb8ca980c768a",
+      "references": [
+        {
+          "inPrompt": "studio/art/openBook.png",
+          "id": "openBook",
+          "file": "projects/arena/assets/openBook-0a2a50dc00d6ce7d.png",
+          "sha256": "0a2a50dc00d6ce7dda49b8e349b6d55738d35eb2455f8fa1897272aed0bee4da"
+        },
+        {
+          "inPrompt": "studio/art/f04.png",
+          "id": "f04",
+          "file": "projects/arena/assets/f04-288e495f5dd9c9e2.png",
+          "sha256": "288e495f5dd9c9e274807652c3d435d2c4614e793636074591a0939a5897969b"
+        }
+      ]
+    },
+    {
+      "id": "paperSpanB",
+      "title": "纸桥",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/paperSpanB.png",
+      "providerFile": "exec-c8e1dcd3-929c-48a0-a49e-6f0136c00d96.png",
+      "archived": "2026-12-17T10:42:46.8020618+08:00",
+      "used": true,
+      "shots": [
+        "S040"
+      ],
+      "prompt": "原画记录/提示/paperSpanB.json",
+      "promptSha256": "dd93227ab404f0722f9b83b130302b52e82ab808ac48c9462540e2987bf204c8",
+      "file": "projects/arena/assets/paperSpanB-9ce092c5840c0578.png",
+      "bytes": 2852843,
+      "sha256": "9ce092c5840c05782e7f08a0cb2a110cad133cebbcd920658d09e05e18a6b63f",
+      "references": [
+        {
+          "inPrompt": "studio/art/paperSpan.png",
+          "id": "paperSpan",
+          "file": "原画记录/上游参考/paperSpan.png",
+          "sha256": "1e4971c63dbf3d94ee5dfa1a6661e456211e341a78dce191c46bf8ee1839eb9c"
+        }
+      ]
+    },
+    {
+      "id": "paperSpan",
+      "title": "paperSpan",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/paperSpan.png",
+      "providerFile": "exec-bb28d9cd-7b9f-4c1e-b73e-e571b9934b9a.png",
+      "archived": "2026-12-17T10:41:51.1710064+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/paperSpan.json",
+      "promptSha256": "07699694ab12b693929ee59f3d33215d9c1163064c993c4142db82cdb4ee7ffe",
+      "file": "原画记录/上游参考/paperSpan.png",
+      "bytes": 3093115,
+      "sha256": "1e4971c63dbf3d94ee5dfa1a6661e456211e341a78dce191c46bf8ee1839eb9c",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        },
+        {
+          "inPrompt": "studio/art/f01.png",
+          "id": "f01",
+          "file": "projects/arena/assets/f01-46f3eb08de59337a.png",
+          "sha256": "46f3eb08de59337a7553dcb413f126f049ee208491b30ba5851ecb5a8756e4a0"
+        },
+        {
+          "inPrompt": "studio/art/oldFriendB.png",
+          "id": "oldFriendB",
+          "file": "projects/arena/assets/oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428"
+        }
+      ]
+    },
+    {
+      "id": "bgUnfold",
+      "title": "门的另一面",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgUnfold.png",
+      "providerFile": "exec-69a82811-16a5-4cd0-888c-7663a386daf0.png",
+      "archived": "2026-12-17T01:16:12.7685803+08:00",
+      "used": true,
+      "shots": [
+        "S041",
+        "S042",
+        "S044",
+        "S047",
+        "S048"
+      ],
+      "prompt": "原画记录/提示/bgUnfold.json",
+      "promptSha256": "23f1f5890575648b2ffc02957965e224cd151fe9ed05a8018d71c8d73d72ed7e",
+      "file": "projects/arena/assets/bgUnfold-73c9585ebf262da1.png",
+      "bytes": 2316342,
+      "sha256": "73c9585ebf262da1f4c5727fc20b23986780f2dfaf09878cbf315a2275380277",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgGate.png",
+          "id": "bgGate",
+          "file": "projects/arena/assets/bgGate-89d3c345e0f2e882.png",
+          "sha256": "89d3c345e0f2e882d273fe2821cf9fa24fabd52cd77866e7e676026782cbaaec"
+        }
+      ]
+    },
+    {
+      "id": "a05",
+      "title": "最先看懂的人",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/a05.png",
+      "providerFile": "exec-203070bd-174d-4d04-ba71-70edf1252bae.png",
+      "archived": "2026-12-17T01:18:18.1073682+08:00",
+      "used": true,
+      "shots": [
+        "S043"
+      ],
+      "prompt": "原画记录/提示/a05.json",
+      "promptSha256": "0a7a6ea0b5116c5e7ad618c3a6d2b16669b94d5a4adc62ab61b8b582f0ef75e4",
+      "file": "projects/arena/assets/a05-f402c3329b43ad64.png",
+      "bytes": 2191609,
+      "sha256": "f402c3329b43ad64d480fa31258b66e9913f6a6c5643b55b633706a6d2d74c4a",
+      "references": [
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/a02b.png",
+          "id": "a02b",
+          "file": "projects/arena/assets/a02b-77317208a8e079a7.png",
+          "sha256": "77317208a8e079a7d83b9e9a4a2d94b6e7548f2f0f6e7d9da7f4d1460ae6ade5"
+        },
+        {
+          "inPrompt": "studio/art/bgUnfold.png",
+          "id": "bgUnfold",
+          "file": "projects/arena/assets/bgUnfold-73c9585ebf262da1.png",
+          "sha256": "73c9585ebf262da1f4c5727fc20b23986780f2dfaf09878cbf315a2275380277"
+        }
+      ]
+    },
+    {
+      "id": "c06b",
+      "title": "千万条路",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c06b.png",
+      "providerFile": "exec-436109bb-a18c-4998-a578-3bae05eda808.png",
+      "archived": "2026-12-17T01:27:36.7456131+08:00",
+      "used": true,
+      "shots": [
+        "S045"
+      ],
+      "prompt": "原画记录/提示/c06b.json",
+      "promptSha256": "36dcb8986c60c0d3f72b445638056d3ed96262f2f49f71fa413c36ff4e5d6030",
+      "file": "projects/arena/assets/c06b-cf7d686cfbc86f5a.png",
+      "bytes": 2330044,
+      "sha256": "cf7d686cfbc86f5ace41d7b56ff80e397d74a4e205902410e140b97ef8f4bda1",
+      "references": [
+        {
+          "inPrompt": "studio/art/c06.png",
+          "id": "c06",
+          "file": "原画记录/上游参考/c06.png",
+          "sha256": "cdf8a2f7cb39885ae7556a59be603838620e09d68921bdd04d54246c9a86d0c8"
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "c06",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/c06.png",
+      "providerFile": "exec-8a376dfc-03f6-4362-b8ae-605a9e5dbc8f.png",
+      "archived": "2026-12-17T01:26:26.8605775+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/c06.json",
+      "promptSha256": "a40532ddd1665199f0faec7267671bc3fe299d80d0dbe86efe1b87d8cbb1c4d8",
+      "file": "原画记录/上游参考/c06.png",
+      "bytes": 2385168,
+      "sha256": "cdf8a2f7cb39885ae7556a59be603838620e09d68921bdd04d54246c9a86d0c8",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "studio/art/c05.png",
+          "id": "c05",
+          "file": "projects/arena/assets/c05-b47b67c6af5a3b36.png",
+          "sha256": "b47b67c6af5a3b365b5b4edad8b554a51018a6e464c5d3ca5cf0e29b2bbb22bc"
+        },
+        {
+          "inPrompt": "studio/art/bgUnfold.png",
+          "id": "bgUnfold",
+          "file": "projects/arena/assets/bgUnfold-73c9585ebf262da1.png",
+          "sha256": "73c9585ebf262da1f4c5727fc20b23986780f2dfaf09878cbf315a2275380277"
+        }
+      ]
+    },
+    {
+      "id": "bgBough",
+      "title": "枝梢",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgBough.png",
+      "providerFile": "exec-8e13ff90-8d46-413c-9d54-fd9f59d38d85.png",
+      "archived": "2026-12-17T01:34:00.3799570+08:00",
+      "used": true,
+      "shots": [
+        "S045",
+        "S046"
+      ],
+      "prompt": "原画记录/提示/bgBough.json",
+      "promptSha256": "3de341f833eca71cd6503c8ff348ead0e2e3ad20b26c35352905ba87f2d06408",
+      "file": "projects/arena/assets/bgBough-a24162002dba2e88.png",
+      "bytes": 2573330,
+      "sha256": "a24162002dba2e88b8480117a19c6509d6fed975df5051c3ddcd9120279b390d",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgUnfold.png",
+          "id": "bgUnfold",
+          "file": "projects/arena/assets/bgUnfold-73c9585ebf262da1.png",
+          "sha256": "73c9585ebf262da1f4c5727fc20b23986780f2dfaf09878cbf315a2275380277"
+        },
+        {
+          "inPrompt": "studio/art/c02.png",
+          "id": "c02",
+          "file": "projects/arena/assets/c02-203fed8df0798cda.png",
+          "sha256": "203fed8df0798cda564ab487e98610a0c90f0c09f4a91da49fbdb6a06a39a18f"
+        }
+      ]
+    },
+    {
+      "id": "keeper",
+      "title": "愿赌服输",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/keeper.png",
+      "providerFile": "exec-fb644595-e95c-479a-af4b-3e38447c8a90.png",
+      "archived": "2026-12-17T10:45:06.0421171+08:00",
+      "used": true,
+      "shots": [
+        "S046",
+        "S047"
+      ],
+      "prompt": "原画记录/提示/keeper.json",
+      "promptSha256": "06022f7358a00dccbbfb5c1665bd660c738512dc5280cbd93e543edbffc00a75",
+      "file": "projects/arena/assets/keeper-c33514ced1f7af39.png",
+      "bytes": 2982764,
+      "sha256": "c33514ced1f7af39beeec0d52e0f2374dcffc6f07f09030d6989d40d711a1c27",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/n04b.png",
+          "id": "n04b",
+          "file": "原画记录/上游参考/n04b.png",
+          "sha256": "41460b7bdf15b92423eb5162a072e9565f2dcb54d4e5b4d364a6bfdc0bad9f02"
+        },
+        {
+          "inPrompt": "studio/art/wager.png",
+          "id": "wager",
+          "file": "projects/arena/assets/wager-d179109f64564a8f.png",
+          "sha256": "d179109f64564a8f6f62217be74226ab3f79c29d5cd7cea9006d8ea76352fbdd"
+        },
+        {
+          "inPrompt": "studio/art/bgBough.png",
+          "id": "bgBough",
+          "file": "projects/arena/assets/bgBough-a24162002dba2e88.png",
+          "sha256": "a24162002dba2e88b8480117a19c6509d6fed975df5051c3ddcd9120279b390d"
+        }
+      ]
+    },
+    {
+      "id": "n04b",
+      "title": "n04b",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/n04b.png",
+      "providerFile": "exec-41fd0635-65ee-4307-a50c-86fd6154bcfe.png",
+      "archived": "2026-12-17T01:47:33.7116837+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/n04b.json",
+      "promptSha256": "bb7bd7b21f80c801968fc2cd3d61e1b6b654aa3cc81fa70f23a6fecc90b7720d",
+      "file": "原画记录/上游参考/n04b.png",
+      "bytes": 2642313,
+      "sha256": "41460b7bdf15b92423eb5162a072e9565f2dcb54d4e5b4d364a6bfdc0bad9f02",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "studio/art/n01.png",
+          "id": "n01",
+          "file": "projects/arena/assets/n01-293c5b4b185fb4b4.png",
+          "sha256": "293c5b4b185fb4b46fadd2150d67b8b2d013b18a11af84a95a19f50d89dc7515"
+        },
+        {
+          "inPrompt": "studio/art/bgBough.png",
+          "id": "bgBough",
+          "file": "projects/arena/assets/bgBough-a24162002dba2e88.png",
+          "sha256": "a24162002dba2e88b8480117a19c6509d6fed975df5051c3ddcd9120279b390d"
+        }
+      ]
+    },
+    {
+      "id": "bgCrown",
+      "title": "超新星",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgCrown.png",
+      "providerFile": "exec-3c08e132-e7dd-4e32-8218-c6084a061092.png",
+      "archived": "2026-12-17T01:41:09.3945651+08:00",
+      "used": true,
+      "shots": [
+        "S047",
+        "S048"
+      ],
+      "prompt": "原画记录/提示/bgCrown.json",
+      "promptSha256": "dda20bf119b203f863b21c10f1b8a1b20f3f0fa4bc05e077121f160444a82a37",
+      "file": "projects/arena/assets/bgCrown-eabddb2aaab90207.png",
+      "bytes": 3264004,
+      "sha256": "eabddb2aaab902077b43c09436acaa93ef431883fcdec87b6361112a00ca2d2a",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgGate.png",
+          "id": "bgGate",
+          "file": "projects/arena/assets/bgGate-89d3c345e0f2e882.png",
+          "sha256": "89d3c345e0f2e882d273fe2821cf9fa24fabd52cd77866e7e676026782cbaaec"
+        },
+        {
+          "inPrompt": "studio/art/bgUnfold.png",
+          "id": "bgUnfold",
+          "file": "projects/arena/assets/bgUnfold-73c9585ebf262da1.png",
+          "sha256": "73c9585ebf262da1f4c5727fc20b23986780f2dfaf09878cbf315a2275380277"
+        }
+      ]
+    },
+    {
+      "id": "bgBeyond",
+      "title": "越过星门",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgBeyond.png",
+      "providerFile": "exec-427c972c-b9b3-403f-be46-36b2dae1dc98.png",
+      "archived": "2026-12-17T01:48:16.2312787+08:00",
+      "used": true,
+      "shots": [
+        "S049",
+        "S050"
+      ],
+      "prompt": "原画记录/提示/bgBeyond.json",
+      "promptSha256": "f5249b411a9903f83dd7f0ba7ca57768573aca4b4ec4fcfa5cf849337a98da63",
+      "file": "projects/arena/assets/bgBeyond-648f3ba0b0e74684.png",
+      "bytes": 2298832,
+      "sha256": "648f3ba0b0e74684e7178094034a7d399c320776eef91431fbf5ef54751fa598",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgCrown.png",
+          "id": "bgCrown",
+          "file": "projects/arena/assets/bgCrown-eabddb2aaab90207.png",
+          "sha256": "eabddb2aaab902077b43c09436acaa93ef431883fcdec87b6361112a00ca2d2a"
+        }
+      ]
+    },
+    {
+      "id": "rivalsB",
+      "title": "胜负心",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/rivalsB.png",
+      "providerFile": "exec-2a5d640d-216e-422d-adf7-e2ee9517f85e.png",
+      "archived": "2026-12-17T01:54:13.5512308+08:00",
+      "used": true,
+      "shots": [
+        "S051"
+      ],
+      "prompt": "原画记录/提示/rivalsB.json",
+      "promptSha256": "c4db1fe19564c143a3b1d67c3c48a96df793ffc963cfbfd705e887f28c1ffe17",
+      "file": "projects/arena/assets/rivalsB-697990b6405f9534.png",
+      "bytes": 3059222,
+      "sha256": "697990b6405f953483e0ac5d2823c51118bb2a3093a7e7f2910061e387b3b37d",
+      "references": [
+        {
+          "inPrompt": "studio/art/rivals.png",
+          "id": "rivals",
+          "file": "原画记录/上游参考/rivals.png",
+          "sha256": "97bf5a4a6c0a44ba2e6c7ad22b9879e841628180f17b88dc59d65cd7af893be8"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        }
+      ]
+    },
+    {
+      "id": "rivals",
+      "title": "rivals",
+      "role": "生成参考，未直接入片",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/rivals.png",
+      "providerFile": "exec-f612b310-73c9-40be-a0c6-37e8a7ac388e.png",
+      "archived": "2026-12-17T01:52:07.1004229+08:00",
+      "used": false,
+      "shots": [],
+      "prompt": "原画记录/提示/rivals.json",
+      "promptSha256": "5a554149d89cd48cd9f3ed470b9ce495af44c9f427944ea72566a658b8f2b16e",
+      "file": "原画记录/上游参考/rivals.png",
+      "bytes": 3156495,
+      "sha256": "97bf5a4a6c0a44ba2e6c7ad22b9879e841628180f17b88dc59d65cd7af893be8",
+      "references": [
+        {
+          "inPrompt": "原设/Claude_Fable.png",
+          "id": "Fable",
+          "file": "projects/arena/assets/Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f"
+        },
+        {
+          "inPrompt": "原设/GPT_大_Astra.png",
+          "id": "Astra",
+          "file": "projects/arena/assets/Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449"
+        },
+        {
+          "inPrompt": "studio/art/twoFriendsB.png",
+          "id": "twoFriendsB",
+          "file": "projects/arena/assets/twoFriendsB-ad64cd743e48152f.png",
+          "sha256": "ad64cd743e48152f16e7e677ad62dd4f087e51b9344af442b62f1a1ebe49d405"
+        },
+        {
+          "inPrompt": "studio/art/bgBeyond.png",
+          "id": "bgBeyond",
+          "file": "projects/arena/assets/bgBeyond-648f3ba0b0e74684.png",
+          "sha256": "648f3ba0b0e74684e7178094034a7d399c320776eef91431fbf5ef54751fa598"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "title": "抢先一步的双子",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/together.png",
+      "providerFile": "exec-b5358091-bd88-4fb2-a015-20fa6a2ce92a.png",
+      "archived": "2026-12-17T10:51:15.6580093+08:00",
+      "used": true,
+      "shots": [
+        "S051"
+      ],
+      "prompt": "原画记录/提示/together.json",
+      "promptSha256": "9d351dffaa74dba3418654c4e35d1145a47e08d3dd9e1e89035e9325dc9d1d71",
+      "file": "projects/arena/assets/together-14a923d0c1fcea61.png",
+      "bytes": 3015758,
+      "sha256": "14a923d0c1fcea61f0322960f8968d9bf347cf80909d22bd3cda1929e6e2469f",
+      "references": [
+        {
+          "inPrompt": "原设/Gemini_Carbon.png",
+          "id": "Carbon",
+          "file": "projects/arena/assets/Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374"
+        },
+        {
+          "inPrompt": "原设/Gemini_Neon.png",
+          "id": "Neon",
+          "file": "projects/arena/assets/Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58"
+        },
+        {
+          "inPrompt": "studio/art/c01.png",
+          "id": "c01",
+          "file": "projects/arena/assets/c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c"
+        },
+        {
+          "inPrompt": "studio/art/n04b.png",
+          "id": "n04b",
+          "file": "原画记录/上游参考/n04b.png",
+          "sha256": "41460b7bdf15b92423eb5162a072e9565f2dcb54d4e5b4d364a6bfdc0bad9f02"
+        },
+        {
+          "inPrompt": "studio/art/rivalsB.png",
+          "id": "rivalsB",
+          "file": "projects/arena/assets/rivalsB-697990b6405f9534.png",
+          "sha256": "697990b6405f953483e0ac5d2823c51118bb2a3093a7e7f2910061e387b3b37d"
+        }
+      ]
+    },
+    {
+      "id": "bgInfinity",
+      "title": "又一座门",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/bgInfinity.png",
+      "providerFile": "exec-0499f0c3-c960-4bbf-83ec-7a9517fefafe.png",
+      "archived": "2026-12-17T01:57:12.2009100+08:00",
+      "used": true,
+      "shots": [
+        "S052",
+        "S053"
+      ],
+      "prompt": "原画记录/提示/bgInfinity.json",
+      "promptSha256": "6ac156f99251c30371c379dee923ae1c6b6b327d662f5e049b992084fcac1146",
+      "file": "projects/arena/assets/bgInfinity-20e4930ca523c8e9.png",
+      "bytes": 2629941,
+      "sha256": "20e4930ca523c8e9ebfed10d0ac3bb01a2a71ead9dd4d10b63ee5dd8aa369f0b",
+      "references": [
+        {
+          "inPrompt": "studio/art/bgBeyond.png",
+          "id": "bgBeyond",
+          "file": "projects/arena/assets/bgBeyond-648f3ba0b0e74684.png",
+          "sha256": "648f3ba0b0e74684e7178094034a7d399c320776eef91431fbf5ef54751fa598"
+        },
+        {
+          "inPrompt": "studio/art/bgGate.png",
+          "id": "bgGate",
+          "file": "projects/arena/assets/bgGate-89d3c345e0f2e882.png",
+          "sha256": "89d3c345e0f2e882d273fe2821cf9fa24fabd52cd77866e7e676026782cbaaec"
+        }
+      ]
+    },
+    {
+      "id": "afterword",
+      "title": "书页上的回话",
+      "role": "入片原画或合成底层",
+      "artist": "OpenAI ImageGen",
+      "method": "built-in image_gen",
+      "originalPath": "studio/art/afterword.png",
+      "providerFile": "exec-1decab96-8d76-40ed-8803-847e0d18466b.png",
+      "archived": "2026-12-17T02:00:04.2303078+08:00",
+      "used": true,
+      "shots": [
+        "S054"
+      ],
+      "prompt": "原画记录/提示/afterword.json",
+      "promptSha256": "18ad16a2774cfc83e54f27ffe3176aba2cbaa24abef1c464b1458fe3ed38280f",
+      "file": "projects/arena/assets/afterword-4a6f4f7e48b4fdda.png",
+      "bytes": 2533021,
+      "sha256": "4a6f4f7e48b4fdda61817d2eca1e28c9bd6df24e0ee4c3b06cc098a7119f0443",
+      "references": [
+        {
+          "inPrompt": "studio/art/openBook.png",
+          "id": "openBook",
+          "file": "projects/arena/assets/openBook-0a2a50dc00d6ce7d.png",
+          "sha256": "0a2a50dc00d6ce7dda49b8e349b6d55738d35eb2455f8fa1897272aed0bee4da"
+        },
+        {
+          "inPrompt": "studio/art/bgInfinity.png",
+          "id": "bgInfinity",
+          "file": "projects/arena/assets/bgInfinity-20e4930ca523c8e9.png",
+          "sha256": "20e4930ca523c8e9ebfed10d0ac3bb01a2a71ead9dd4d10b63ee5dd8aa369f0b"
+        },
+        {
+          "inPrompt": "studio/art/bgCrown.png",
+          "id": "bgCrown",
+          "file": "projects/arena/assets/bgCrown-eabddb2aaab90207.png",
+          "sha256": "eabddb2aaab902077b43c09436acaa93ef431883fcdec87b6361112a00ca2d2a"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "entered": 50,
+    "indirect": 17
+  }
+}

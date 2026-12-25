@@ -1,0 +1,11 @@
+{
+  "name": "a02b",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/a02.png",
+    "原设/GPT_大_Astra.png",
+    "studio/art/a01.png"
+  ],
+  "prompt": "Use first frame as the base. Make a precise costume correction ONLY to the hair ornament and composition. Keep the same close-up shot, the smile, parted lips, eye expression, and softly illuminated face. Widescreen 16:9. Place her face on the right half of the frame with the exact same head angle, looking to viewer left as in first drawing. The green six-loop knot and the dark green bow should be on her OWN RIGHT temple — that is to our LEFT on the far side of her hair. They are worn on the wrong side in the first frame. Remove them from the upper RIGHT of the picture and accurately paint the flowing unadorned loose pale silver-mint locks there, move that knot badge and bow to the upper LEFT of her forehead just past her fringe, as seen in second and third references. The knot emblem is emerald on a white six-lobed backing, not surrounded by additional flowers. Keep the badge comfortably in the picture. Foreground rim light on bangs, stars of gold in her green irises, soft warm glints and green celestial reflected light in her hair, subtle dark blue background. No hands or new elements, no text, no stars in front. Single full bleed image.",
+  "transparent": false
+}

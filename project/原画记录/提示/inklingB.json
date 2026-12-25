@@ -1,0 +1,9 @@
+{
+  "name": "inklingB",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/inkling.png"
+  ],
+  "prompt": "Precise continuity correction to this wide anime key frame. Keep the entire composition, framing, existing color balance, drawing style and fine bright features intact. This is the exact shot we need, not a reinterpretation. Preserve the intense ultramarine and amber contrast, fine inks, expressive round faces, gazes, cat ears with white inner fur, cool blue-violet hair, graceful hand pointing down into clear space, bright orange curls, jewel, book and distant cathedral. The girl at left STAYS upside down.\n1. There are three four-point stars at the temple of the inverted girl. Remove ONLY the LOWEST tiny star, the one toward the lower tip of her ear at x=19%, y=40% of the whole image. Replace it with natural strands of blue hair. Keep the large rainbow four-point gold-trimmed star and the single small one ABOVE it. Exactly two stars in total. This is her single big and one little matching hair accessory.\n2. The orange-haired woman on the right is NOT a catgirl. She has ordinary human teeth, so gently smooth the edge of the one tiny pointed canine into the gleaming upper edge of the teeth in her open smiling mouth. Keep her shy, surprised, warmly delighted expression and looking into her friend's eyes. Do not change any other feature or the angle. Keep the other, upside-down catgirl's little fang!\nNo extra props or effects, no lettering. Same wide horizontal 16:9 composition, no crop or border.",
+  "transparent": false
+}

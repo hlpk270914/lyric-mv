@@ -1,0 +1,9 @@
+{
+  "name": "twoFriendsB",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/twoFriends.png"
+  ],
+  "prompt": "Local retouch of supplied first frame, preserve the same 16:9 composition, characters faces sizes, expressions, light and palette, background, costume, detail and positions as precisely as possible. Keep their faces and the gap of sky between their hands IDENTICAL. Only fix the grip of the orange-haired (screen left) woman on her white calligraphy feather. Give her a convincing delicate yet firm writing grip. The shaft passes between the visible thumb pad and the index finger and rests against middle finger. Index curves over the shaft, no finger gaps at pinch. The wrist, palm and curled fingers connect naturally, with delicate fingernails. Calm, skilful. Preserve the pen's diagonal and golden pointed nib hanging in the air opposite the other woman's fingertip near the center of frame. Keep all other hands where they are and maintain exactly five fully connected and proportional fingers per hand, even if some hidden. Please keep both temple jewels, bow ribbons, black corset and all other details faithful and exactly as drawn. Do not paint any new elements, no trails, text, letters or birds. Match thin tapered anime inks and watercolor.",
+  "transparent": false
+}

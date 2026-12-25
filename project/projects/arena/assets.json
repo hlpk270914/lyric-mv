@@ -1,0 +1,1253 @@
+{
+  "format": 1,
+  "current": {
+    "Carbon": "083a9b4cbc135897e5f92e3ca44542c2c6f2228a2eca34fba5c5001cd64171c7",
+    "Neon": "dcef187e104e9c3d5fc48d2329acd9f3146d20e2c66efd8834a7c71388882565",
+    "Fable": "8c35f97525efea35d712b64d8071fc28d80ac83821a5d3d1369a8ea6154f2100",
+    "Astra": "9dcf80093a52590ac58cce2c59553facf66e10aaad610a8281c704c9851b8d17",
+    "openBook": "70c4463501dea09aea8a92843e85621217191bf1f8291f248a03caff81d1f80d",
+    "oldFriendB": "70a40f018efb57bdc93e54aedcb3a68fe9e15ae16f1aa14b32050354407c8228",
+    "divide": "c67e143b76a26e6d316b6499268cb77bc3e72a496cfc5023e6be47eba1b06785",
+    "eyes": "dc4851e1aac85a748f2af1ee4cb34f0e0e8a3656d3c6245c7ff0baf4f9c20314",
+    "c00b": "f05eb48dd59834395716c8385fa7e4c099daf6887b2eba8b8435ae28659d01a4",
+    "c01": "1973e1d9441ff26d58ea4057793c779cf8589bc484398f8712a04f314440b832",
+    "c02": "c5854abcb88a1d1dca7b4b7bc50fd35d04037c589d8d81a6145180ca83c17959",
+    "c02sky": "79c0289cd0d9817161d8454d4950fd31f5693dd4823744bf78eac2d4e47324d0",
+    "n01": "2a79b53ab454bc505eccb28fdb27c55f05986e1a75c74a66944dcdc6450164dd",
+    "n02b": "f3640f75b7931438823a3b5719b7a3b927eac225c11976917a5c21a929499e02",
+    "skyDuet": "dfdb89b1781a3b0ff70dab82c166d6e9cbcf6a463cd0f77094bdf16f33281583",
+    "bgRun": "08556def588bbeeacb89abfe462f2e0a2e233d83407642925353c8cfe211a59a",
+    "inklingB": "df0cc0bee5e00be91bbf3aebbde09ccf79ec19e60e37e93155a86285e7fdd0ee",
+    "f01": "30654e9f0f164ecd3cf9dd754cb0e1cad3980e62b9eb8517db3d797c60c70dd9",
+    "bgAurum": "f6db314f825a9c390e41974deb7c378dbafc98b7f4393717352cd2d9f9cc2f25",
+    "a01": "b6cc7fa70fd0f252d849a7a4c497e3f1996b57d2eb931bd36c6cd6dec7bcb5f5",
+    "wager": "0d4e0be7e16a6dc03f9fe9b40fccc8ebfb06ae8861395a4c2b2f33bcafe7e7a0",
+    "twoFriendsB": "208e4996db63ae64f3c04601b3b606bc64cbb31c08157dbfaa052702947088c4",
+    "flourish": "05dbe5392de892918a63ceaf9cd3a03a63307f2a67f0e3ddb3e3fbe08e3763ef",
+    "a02b": "44880544671cf7f441f9274bc558323ed0ab70e24d9298e00a29d3124a815866",
+    "bgVault": "2f5ee947d8f44eb734441fa77204341a06445255eea744513b91ebb5a0a421f3",
+    "c03": "a35946a7d32eda0c6a76be2123bb6e338946809882fd77ed578df4e12cd3efb0",
+    "n03b": "bb3757a047cf2f80b33cf058b26d44303baf54ee597c1d5db79ad572b49e2dd2",
+    "bgGate": "d0532443e79624c8a3c99555beb8094ab637615e4001fc386fa3035290b654e2",
+    "c04": "66e0e631cddabc151d758be7ba35e34b6e96cda76033d5e9009750f6ad76de6e",
+    "neonAnswer": "90a0504750efdc41df77ab03d9070e1eef962fd2579407382628e668a824bd94",
+    "bgDusk": "b2f7fd127b394dfa61129ebcd3aab5d12c3af7b040789322f8868b87fcfbe3e1",
+    "allianceB": "12509fa44d096e3df98cde9665199d9788c6230d8745b6bbec15ba1e5a13c589",
+    "f02": "96aa29997cd03481c2ed6e8909b6ece11d44578b7ff3c0a6f79155d47faf6d86",
+    "a03b": "f9adcf0c8d3ce970ddfee8ec482e07b859469e4a261750ace98260d6d7feb0ea",
+    "bgWell": "dbdd289d81900949cc80692298fc9334257eaacfef024262c3844e03c26ac41c",
+    "duel": "a3c4f78d4e9a7df79f8c5655e31b571980716a2b3a3f81b9a251835d544ad9d8",
+    "f03b": "0a355e43180447e560c4c2b6fbfa926b141caf90d5d246620520c7de7153f10f",
+    "moorB": "642bbb54ab17645697c7095aaee29535c094d763bfc7d6afbca1e6e96460e39a",
+    "a04": "33802b6c817a010238880e53effdaa14de87322117738a508dff817e06620832",
+    "c05": "88fcf05654d690dc319df7533f835f67574e76cf39d708921f788e617b91b5db",
+    "f04": "f977aa932f41dfba8e38c972194f2bb0a8f7df52748f33646447424f5e328e8a",
+    "palimpsest": "116e630156333c29743a24d363e9395b1eb63b4b5e88659c2c4e594019ecae74",
+    "paperSpanB": "c1b897c398851c67d0f1151131d1ff4b0340e6e80da9ceb1290ddc68f8add545",
+    "bgUnfold": "023c179cff4c1f858c929fcb9d8d0ef572a11a1c5afc8de3d46dc1065ac17215",
+    "a05": "188c5350599600f0ebee5f6ed27f361e74948517aa681fbb14da16d8f215d5e8",
+    "c06b": "1f4e8a12f769559165c261bea79ce5a43705e81d2c4258fffc14e9caa541b8cd",
+    "bgBough": "4f0fb00608111d85461043e69fe9ac2618d36eb80098e832b96f3f7fe3746521",
+    "keeper": "5630c6a3b337761c29196caa46e5d45889124d620a217644a10bcc231f5b1178",
+    "bgCrown": "f7663f9c32e1a4331b70649671ac5e5517c40c3799ecb805a7664bef8e724235",
+    "bgBeyond": "8d5d7f6b7dd90b21121beb8f80293fd53b78a78dfdb667c78d30cefe6a41aceb",
+    "rivalsB": "72fba844ee2c73941e9bd7675989c7ca519d2e82f623c9382d65d6f3efaab4e2",
+    "together": "f96193aa66ef0c2f086761db45a6ac2f8e5e07104673b1b44d81078dcdcce8e5",
+    "bgInfinity": "79535a8189e12629a6042a3ee63bc9bc17d6f713f109d8156ed6105644cf19bc",
+    "afterword": "0edbf3bc6171f9612c789995691e43b15996d65712e23c8cb668dc9d386ec1cf"
+  },
+  "entries": {
+    "083a9b4cbc135897e5f92e3ca44542c2c6f2228a2eca34fba5c5001cd64171c7": {
+      "id": "Carbon",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "Carbon-e9e85a8af6c71f2b.png",
+          "sha256": "e9e85a8af6c71f2b0cf4f4970dcf8db7d695239943bad5100634775d0189e374",
+          "bytes": 2062857,
+          "width": 941,
+          "height": 1672,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "委托人提供 · 本地原设/Gemini_Carbon.png",
+        "method": "本机原稿原样登记，仅作三维造型依据",
+        "rights": "仅本项目本地制作和核对，未核实对外发行许可",
+        "reusable": false,
+        "original": "Gemini_Carbon.png"
+      },
+      "created": "2026-12-16T09:16:04.298Z"
+    },
+    "dcef187e104e9c3d5fc48d2329acd9f3146d20e2c66efd8834a7c71388882565": {
+      "id": "Neon",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "Neon-b29524efa26869b0.png",
+          "sha256": "b29524efa26869b0bd5a07eb64802ef899bdb4529f39d9217728ed0adc2e1e58",
+          "bytes": 2258910,
+          "width": 941,
+          "height": 1672,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "委托人提供 · 本地原设/Gemini_Neon.png",
+        "method": "本机原稿原样登记，仅作三维造型依据",
+        "rights": "仅本项目本地制作和核对，未核实对外发行许可",
+        "reusable": false,
+        "original": "Gemini_Neon.png"
+      },
+      "created": "2026-12-16T09:16:04.304Z"
+    },
+    "8c35f97525efea35d712b64d8071fc28d80ac83821a5d3d1369a8ea6154f2100": {
+      "id": "Fable",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "Fable-46dc657158a1127f.png",
+          "sha256": "46dc657158a1127fae8811e45698e3c82d4beaad1d5f70fc7e680b928c585f0f",
+          "bytes": 2511906,
+          "width": 937,
+          "height": 1678,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "source": "委托人提供 · 本地原设/Claude_Fable.png",
+        "method": "本机原稿原样登记，仅作三维造型依据",
+        "rights": "仅本项目本地制作和核对，未核实对外发行许可",
+        "reusable": false,
+        "original": "Claude_Fable.png"
+      },
+      "created": "2026-12-16T09:16:04.311Z"
+    },
+    "9dcf80093a52590ac58cce2c59553facf66e10aaad610a8281c704c9851b8d17": {
+      "id": "Astra",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "Astra-b090ebf45e2c700d.png",
+          "sha256": "b090ebf45e2c700d7a88fbe5c5c3a6428af93b3d91c3a0cf66d1ade6e8068449",
+          "bytes": 701517,
+          "width": 1672,
+          "height": 941,
+          "alpha": true
+        }
+      ],
+      "origin": {
+        "source": "委托人提供 · 本地原设/GPT_大_Astra.png",
+        "method": "本机原稿原样登记，仅作三维造型依据",
+        "rights": "仅本项目本地制作和核对，未核实对外发行许可",
+        "reusable": false,
+        "original": "GPT_大_Astra.png"
+      },
+      "created": "2026-12-16T09:16:04.316Z"
+    },
+    "70c4463501dea09aea8a92843e85621217191bf1f8291f248a03caff81d1f80d": {
+      "id": "openBook",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "openBook-0a2a50dc00d6ce7d.png",
+          "sha256": "0a2a50dc00d6ce7dda49b8e349b6d55738d35eb2455f8fa1897272aed0bee4da",
+          "bytes": 3238149,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / openBook · exec-fbb75ef6-383d-4d66-90ba-77074fd9d841.png · prompts/openBook.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "openBook.png"
+      },
+      "created": "2026-12-16T18:25:21.690Z"
+    },
+    "70a40f018efb57bdc93e54aedcb3a68fe9e15ae16f1aa14b32050354407c8228": {
+      "id": "oldFriendB",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "oldFriendB-8c1ad60311127ec5.png",
+          "sha256": "8c1ad60311127ec57f91be6ef6882c35989b839a09c8be2ccdfeae03adb71428",
+          "bytes": 2939815,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / oldFriendB · exec-e0933565-493c-4fab-bc19-581ebc2ce2d4.png · prompts/oldFriendB.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "oldFriendB.png"
+      },
+      "created": "2026-12-16T18:25:21.700Z"
+    },
+    "c67e143b76a26e6d316b6499268cb77bc3e72a496cfc5023e6be47eba1b06785": {
+      "id": "divide",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "divide-78d561ccec27cf66.png",
+          "sha256": "78d561ccec27cf66bc3f18345a1163003076ada364d0dc497584de74ee85a337",
+          "bytes": 3133643,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / divide · exec-6497f70d-b72c-4828-8e44-7d62b173faf8.png · prompts/divide.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "divide.png"
+      },
+      "created": "2026-12-16T18:25:21.709Z"
+    },
+    "dc4851e1aac85a748f2af1ee4cb34f0e0e8a3656d3c6245c7ff0baf4f9c20314": {
+      "id": "eyes",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "eyes-07e4a75b5dfaa287.png",
+          "sha256": "07e4a75b5dfaa28740e9706ceb83823f320cc87581033abc36c6bfeac48bab3a",
+          "bytes": 2717183,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / eyes · exec-5effdc39-3c91-4fc4-a28c-b64831f3bb51.png · prompts/eyes.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "eyes.png"
+      },
+      "created": "2026-12-16T18:25:21.718Z"
+    },
+    "f05eb48dd59834395716c8385fa7e4c099daf6887b2eba8b8435ae28659d01a4": {
+      "id": "c00b",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "c00b-57f1572660cf94e2.png",
+          "sha256": "57f1572660cf94e2e0d47e5e11deb485e9cd6b2e79aab8e3d43671d2b11d9d36",
+          "bytes": 1673401,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / c00b · exec-ae77a37b-3737-4b76-a0d9-795f6fc9d982.png · prompts/c00b.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "c00b.png"
+      },
+      "created": "2026-12-16T18:25:21.726Z"
+    },
+    "1973e1d9441ff26d58ea4057793c779cf8589bc484398f8712a04f314440b832": {
+      "id": "c01",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "c01-4da31047bc0c4e27.png",
+          "sha256": "4da31047bc0c4e2734245228eb76753683b77c844e45dc31f71023b741b82b8c",
+          "bytes": 2368025,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / c01 · exec-05e9ee5b-d96e-424a-9660-571e4abaa5cd.png · prompts/c01.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "c01.png"
+      },
+      "created": "2026-12-16T18:25:21.735Z"
+    },
+    "c5854abcb88a1d1dca7b4b7bc50fd35d04037c589d8d81a6145180ca83c17959": {
+      "id": "c02",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "c02-203fed8df0798cda.png",
+          "sha256": "203fed8df0798cda564ab487e98610a0c90f0c09f4a91da49fbdb6a06a39a18f",
+          "bytes": 2576292,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / c02 · exec-bd5e333f-bbdf-4977-81d0-02cd344ba054.png · prompts/c02.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "c02.png"
+      },
+      "created": "2026-12-16T18:25:21.745Z"
+    },
+    "79c0289cd0d9817161d8454d4950fd31f5693dd4823744bf78eac2d4e47324d0": {
+      "id": "c02sky",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "c02sky-b5eb7f2f7d9daa3a.png",
+          "sha256": "b5eb7f2f7d9daa3aa6a69317c53f05485d9a5f8255f8fbd0dc10446765c12a71",
+          "bytes": 2091173,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / c02sky · exec-2dbf65a3-f359-4cd2-af1a-06dfa93a692c.png · prompts/c02sky.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "c02sky.png"
+      },
+      "created": "2026-12-16T18:25:21.764Z"
+    },
+    "2a79b53ab454bc505eccb28fdb27c55f05986e1a75c74a66944dcdc6450164dd": {
+      "id": "n01",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "n01-293c5b4b185fb4b4.png",
+          "sha256": "293c5b4b185fb4b46fadd2150d67b8b2d013b18a11af84a95a19f50d89dc7515",
+          "bytes": 2702287,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / n01 · exec-4d4c425c-c9f0-430f-a19a-b9ec5827ca2d.png · prompts/n01.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "n01.png"
+      },
+      "created": "2026-12-16T18:25:21.773Z"
+    },
+    "f3640f75b7931438823a3b5719b7a3b927eac225c11976917a5c21a929499e02": {
+      "id": "n02b",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "n02b-353f28a8b93de890.png",
+          "sha256": "353f28a8b93de8900855edce484103a04e8fd75aef3fe361fb85d131dc2bd704",
+          "bytes": 2398151,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / n02b · exec-ad56d2f6-d152-4f01-a981-674a17d4321b.png · prompts/n02b.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "n02b.png"
+      },
+      "created": "2026-12-16T18:25:21.781Z"
+    },
+    "dfdb89b1781a3b0ff70dab82c166d6e9cbcf6a463cd0f77094bdf16f33281583": {
+      "id": "skyDuet",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "skyDuet-92384558789870cf.png",
+          "sha256": "92384558789870cf58d602bf3a4a82c5883b0273bffd886b116b64cb8f23e58e",
+          "bytes": 2245044,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / skyDuet · exec-18dcb8c2-bb35-4222-a7dc-7849d3b4b83f.png · prompts/skyDuet.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "skyDuet.png"
+      },
+      "created": "2026-12-16T18:25:21.789Z"
+    },
+    "08556def588bbeeacb89abfe462f2e0a2e233d83407642925353c8cfe211a59a": {
+      "id": "bgRun",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgRun-c209dc7f16035533.png",
+          "sha256": "c209dc7f16035533c729c9d2043a701daf45bb853dd7c4fc86d545c2a2e52bc1",
+          "bytes": 2136362,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgRun · exec-edaede79-274c-4b32-b1dd-0a65104dec50.png · prompts/bgRun.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgRun.png"
+      },
+      "created": "2026-12-16T18:25:21.796Z"
+    },
+    "df0cc0bee5e00be91bbf3aebbde09ccf79ec19e60e37e93155a86285e7fdd0ee": {
+      "id": "inklingB",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "inklingB-fbc17de7f5c232bb.png",
+          "sha256": "fbc17de7f5c232bbc7b780b3809e70905826f6fd10a4ec1799071c35942a5964",
+          "bytes": 2690766,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / inklingB · exec-123481d1-0192-4e37-99b8-bbe66bd14de9.png · prompts/inklingB.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "inklingB.png"
+      },
+      "created": "2026-12-17T03:00:58.276Z"
+    },
+    "30654e9f0f164ecd3cf9dd754cb0e1cad3980e62b9eb8517db3d797c60c70dd9": {
+      "id": "f01",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "f01-46f3eb08de59337a.png",
+          "sha256": "46f3eb08de59337a7553dcb413f126f049ee208491b30ba5851ecb5a8756e4a0",
+          "bytes": 2636134,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / f01 · exec-618db869-df7b-4a49-8f0c-beba9ebe00ce.png · prompts/f01.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "f01.png"
+      },
+      "created": "2026-12-16T18:25:21.805Z"
+    },
+    "f6db314f825a9c390e41974deb7c378dbafc98b7f4393717352cd2d9f9cc2f25": {
+      "id": "bgAurum",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgAurum-891c8dfff233a82a.png",
+          "sha256": "891c8dfff233a82acc0587cc64f2fecf0bd14bbc6659d0c28ee955f6e326c8a0",
+          "bytes": 3006301,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgAurum · exec-b0e523a5-cc78-46f0-87e2-f44ca92504ee.png · prompts/bgAurum.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgAurum.png"
+      },
+      "created": "2026-12-16T18:25:21.814Z"
+    },
+    "b6cc7fa70fd0f252d849a7a4c497e3f1996b57d2eb931bd36c6cd6dec7bcb5f5": {
+      "id": "a01",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "a01-141ed987d40b78dc.png",
+          "sha256": "141ed987d40b78dc6a543db0ba147ff31d1d2a0693e9de74bb9c6e549ee7fdce",
+          "bytes": 2657629,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / a01 · exec-58edffe3-2392-4747-9823-a056761e411a.png · prompts/a01.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "a01.png"
+      },
+      "created": "2026-12-16T18:25:21.822Z"
+    },
+    "0d4e0be7e16a6dc03f9fe9b40fccc8ebfb06ae8861395a4c2b2f33bcafe7e7a0": {
+      "id": "wager",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "wager-d179109f64564a8f.png",
+          "sha256": "d179109f64564a8f6f62217be74226ab3f79c29d5cd7cea9006d8ea76352fbdd",
+          "bytes": 2999504,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / wager · exec-a0ecc7b9-fce3-4140-92a2-df9743593460.png · prompts/wager.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "wager.png"
+      },
+      "created": "2026-12-17T03:00:58.285Z"
+    },
+    "208e4996db63ae64f3c04601b3b606bc64cbb31c08157dbfaa052702947088c4": {
+      "id": "twoFriendsB",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "twoFriendsB-ad64cd743e48152f.png",
+          "sha256": "ad64cd743e48152f16e7e677ad62dd4f087e51b9344af442b62f1a1ebe49d405",
+          "bytes": 2684350,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / twoFriendsB · exec-152cd739-ab14-49fd-b704-d3016ee06f31.png · prompts/twoFriendsB.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "twoFriendsB.png"
+      },
+      "created": "2026-12-16T18:25:21.830Z"
+    },
+    "05dbe5392de892918a63ceaf9cd3a03a63307f2a67f0e3ddb3e3fbe08e3763ef": {
+      "id": "flourish",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "flourish-21922b9a1d459876.png",
+          "sha256": "21922b9a1d459876488028a135541085c5d98f371e54b5448298f44deeec0959",
+          "bytes": 2141150,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / flourish · exec-457a0400-4143-478f-9bf9-45cd66656bca.png · prompts/flourish.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "flourish.png"
+      },
+      "created": "2026-12-16T18:25:21.838Z"
+    },
+    "44880544671cf7f441f9274bc558323ed0ab70e24d9298e00a29d3124a815866": {
+      "id": "a02b",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "a02b-77317208a8e079a7.png",
+          "sha256": "77317208a8e079a7d83b9e9a4a2d94b6e7548f2f0f6e7d9da7f4d1460ae6ade5",
+          "bytes": 2562859,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / a02b · exec-48c74700-c062-46a8-86b1-29afe89be4e3.png · prompts/a02b.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "a02b.png"
+      },
+      "created": "2026-12-16T18:25:21.846Z"
+    },
+    "2f5ee947d8f44eb734441fa77204341a06445255eea744513b91ebb5a0a421f3": {
+      "id": "bgVault",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgVault-f5c0da154b4d4682.png",
+          "sha256": "f5c0da154b4d46828ec7ed182a4f9b3b55cbf2e91577077cf65ea5dfb7a96665",
+          "bytes": 2066299,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgVault · exec-aca084bd-9fee-48cc-a6e6-e28f7beb4edc.png · prompts/bgVault.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgVault.png"
+      },
+      "created": "2026-12-16T18:25:21.853Z"
+    },
+    "a35946a7d32eda0c6a76be2123bb6e338946809882fd77ed578df4e12cd3efb0": {
+      "id": "c03",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "c03-b90effa281c6d57b.png",
+          "sha256": "b90effa281c6d57b652dbf98c1c5cb81e98971edb3ac8e434c2e32e67be9510b",
+          "bytes": 2494461,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / c03 · exec-da5ef381-d961-4591-8d67-a0443476e96b.png · prompts/c03.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "c03.png"
+      },
+      "created": "2026-12-16T18:25:21.862Z"
+    },
+    "bb3757a047cf2f80b33cf058b26d44303baf54ee597c1d5db79ad572b49e2dd2": {
+      "id": "n03b",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "n03b-e35aceee0d3f8fdf.png",
+          "sha256": "e35aceee0d3f8fdfcd61859d5421a2ffe87c70778adee66d539962ca4601c8a6",
+          "bytes": 2309158,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / n03b · exec-afa81bd7-f7f4-43be-8992-0de78dd0f36f.png · prompts/n03b.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "n03b.png"
+      },
+      "created": "2026-12-16T18:25:21.869Z"
+    },
+    "d0532443e79624c8a3c99555beb8094ab637615e4001fc386fa3035290b654e2": {
+      "id": "bgGate",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgGate-89d3c345e0f2e882.png",
+          "sha256": "89d3c345e0f2e882d273fe2821cf9fa24fabd52cd77866e7e676026782cbaaec",
+          "bytes": 3268620,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgGate · exec-08fcec3e-466b-499b-b285-b599bbfba02f.png · prompts/bgGate.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgGate.png"
+      },
+      "created": "2026-12-16T18:25:21.880Z"
+    },
+    "66e0e631cddabc151d758be7ba35e34b6e96cda76033d5e9009750f6ad76de6e": {
+      "id": "c04",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "c04-f0db209850bd562d.png",
+          "sha256": "f0db209850bd562d0fb0936412f8bc11f6bc403ea85873cbc2d9bee20d613b70",
+          "bytes": 2237745,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / c04 · exec-6381e8d3-e226-41a0-a105-ea69e6cf7f90.png · prompts/c04.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "c04.png"
+      },
+      "created": "2026-12-16T18:25:21.888Z"
+    },
+    "90a0504750efdc41df77ab03d9070e1eef962fd2579407382628e668a824bd94": {
+      "id": "neonAnswer",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "neonAnswer-09e49638776371b8.png",
+          "sha256": "09e49638776371b8d13960fa2b5defd09fd154b0b5f1754a949c7a7ee7eb05b3",
+          "bytes": 2544939,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / neonAnswer · exec-58dc3bca-90f2-42ab-9f45-b6d172fb7925.png · prompts/neonAnswer.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "neonAnswer.png"
+      },
+      "created": "2026-12-16T18:25:21.896Z"
+    },
+    "b2f7fd127b394dfa61129ebcd3aab5d12c3af7b040789322f8868b87fcfbe3e1": {
+      "id": "bgDusk",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgDusk-f285b475ff63aa60.png",
+          "sha256": "f285b475ff63aa60ae37688e4c7818723016eeec2168ad313363d0dec8731791",
+          "bytes": 2201316,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgDusk · exec-74987348-127c-4d11-a6c2-17ac9d4e6804.png · prompts/bgDusk.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgDusk.png"
+      },
+      "created": "2026-12-16T18:25:21.904Z"
+    },
+    "12509fa44d096e3df98cde9665199d9788c6230d8745b6bbec15ba1e5a13c589": {
+      "id": "allianceB",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "allianceB-4c83b7b50818bab9.png",
+          "sha256": "4c83b7b50818bab9b935cb77a018e34985a6fe843efbc0d94776aef0dbff0e09",
+          "bytes": 2721219,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / allianceB · exec-7a50242d-5e5d-448d-b4c1-e6d45101c949.png · prompts/allianceB.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "allianceB.png"
+      },
+      "created": "2026-12-16T18:25:21.913Z"
+    },
+    "96aa29997cd03481c2ed6e8909b6ece11d44578b7ff3c0a6f79155d47faf6d86": {
+      "id": "f02",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "f02-ba5dac18133de395.png",
+          "sha256": "ba5dac18133de39592e03a65f6d6f5f754258695a675c9fc8da71b9cfc1b5271",
+          "bytes": 2676417,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / f02 · exec-6f12cd07-9e73-430a-83e3-3232148cf4ef.png · prompts/f02.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "f02.png"
+      },
+      "created": "2026-12-16T18:25:21.921Z"
+    },
+    "f9adcf0c8d3ce970ddfee8ec482e07b859469e4a261750ace98260d6d7feb0ea": {
+      "id": "a03b",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "a03b-534006189f435539.png",
+          "sha256": "534006189f4355392094a80f5f72c97e89e0bd388c840b43b416d896ae82f5da",
+          "bytes": 2580077,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / a03b · exec-492af1bd-8388-4763-ba75-ff7b3adadeb6.png · prompts/a03b.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "a03b.png"
+      },
+      "created": "2026-12-16T18:25:21.931Z"
+    },
+    "dbdd289d81900949cc80692298fc9334257eaacfef024262c3844e03c26ac41c": {
+      "id": "bgWell",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgWell-e4b6f1f59fbd8aa5.png",
+          "sha256": "e4b6f1f59fbd8aa5e0f731c17e6a8d2d9df1568985b1d57323e1970811590da9",
+          "bytes": 2141093,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgWell · exec-ad5dd38c-66c7-45b5-a8e1-c6eedd44a77f.png · prompts/bgWell.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgWell.png"
+      },
+      "created": "2026-12-16T18:25:21.939Z"
+    },
+    "a3c4f78d4e9a7df79f8c5655e31b571980716a2b3a3f81b9a251835d544ad9d8": {
+      "id": "duel",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "duel-83eb1864c16f54f0.png",
+          "sha256": "83eb1864c16f54f06803ef8d408b770357d0b59a0217f81ff48d7d33f46a85e5",
+          "bytes": 3013421,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / duel · exec-1635e281-054d-4eb3-b0ca-d5b6a58bc997.png · prompts/duel.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "duel.png"
+      },
+      "created": "2026-12-16T18:25:21.950Z"
+    },
+    "0a355e43180447e560c4c2b6fbfa926b141caf90d5d246620520c7de7153f10f": {
+      "id": "f03b",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "f03b-087d4efce6f958ec.png",
+          "sha256": "087d4efce6f958ec1006a334fd056092cad6981cd57be3a0234708a556daf57f",
+          "bytes": 2299299,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / f03b · exec-5caa7909-a945-48f2-b072-2cdc0aad717c.png · prompts/f03b.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "f03b.png"
+      },
+      "created": "2026-12-16T18:25:21.958Z"
+    },
+    "642bbb54ab17645697c7095aaee29535c094d763bfc7d6afbca1e6e96460e39a": {
+      "id": "moorB",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "moorB-f8465aad4df9cd3a.png",
+          "sha256": "f8465aad4df9cd3acd0f97fad2b26dfe5d4f527ba57c16a93e7bfdb3f491c977",
+          "bytes": 2289762,
+          "width": 1671,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / moorB · exec-b6536a27-7564-48d2-a814-9dddfcb8ce49.png · prompts/moorB.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "moorB.png"
+      },
+      "created": "2026-12-17T03:00:58.292Z"
+    },
+    "33802b6c817a010238880e53effdaa14de87322117738a508dff817e06620832": {
+      "id": "a04",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "a04-a55aa6058c1363d8.png",
+          "sha256": "a55aa6058c1363d83036d0253c76c1864ddd5dc31096f666caabff3e795f316a",
+          "bytes": 2624257,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / a04 · exec-00043e22-4dc8-4e48-9b45-fecc4f6274a1.png · prompts/a04.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "a04.png"
+      },
+      "created": "2026-12-16T18:25:21.969Z"
+    },
+    "88fcf05654d690dc319df7533f835f67574e76cf39d708921f788e617b91b5db": {
+      "id": "c05",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "c05-b47b67c6af5a3b36.png",
+          "sha256": "b47b67c6af5a3b365b5b4edad8b554a51018a6e464c5d3ca5cf0e29b2bbb22bc",
+          "bytes": 2405036,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / c05 · exec-b6e3926a-f55a-41c6-890d-116f2e86a251.png · prompts/c05.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "c05.png"
+      },
+      "created": "2026-12-16T18:25:21.978Z"
+    },
+    "f977aa932f41dfba8e38c972194f2bb0a8f7df52748f33646447424f5e328e8a": {
+      "id": "f04",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "f04-288e495f5dd9c9e2.png",
+          "sha256": "288e495f5dd9c9e274807652c3d435d2c4614e793636074591a0939a5897969b",
+          "bytes": 2764490,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / f04 · exec-ca2bce7d-00c0-4e78-8a8c-3226a634e6d5.png · prompts/f04.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "f04.png"
+      },
+      "created": "2026-12-16T18:25:21.986Z"
+    },
+    "116e630156333c29743a24d363e9395b1eb63b4b5e88659c2c4e594019ecae74": {
+      "id": "palimpsest",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "palimpsest-e5103e0c07d3fbbd.png",
+          "sha256": "e5103e0c07d3fbbd4745d89ef61f01ad5082a389b4bfcaab81bbb8ca980c768a",
+          "bytes": 2766595,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / palimpsest · exec-4ed4176e-0ff6-448e-bda4-f010235f799e.png · prompts/palimpsest.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "palimpsest.png"
+      },
+      "created": "2026-12-16T18:25:21.996Z"
+    },
+    "c1b897c398851c67d0f1151131d1ff4b0340e6e80da9ceb1290ddc68f8add545": {
+      "id": "paperSpanB",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "paperSpanB-9ce092c5840c0578.png",
+          "sha256": "9ce092c5840c05782e7f08a0cb2a110cad133cebbcd920658d09e05e18a6b63f",
+          "bytes": 2852843,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / paperSpanB · exec-c8e1dcd3-929c-48a0-a49e-6f0136c00d96.png · prompts/paperSpanB.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "paperSpanB.png"
+      },
+      "created": "2026-12-17T03:00:58.301Z"
+    },
+    "023c179cff4c1f858c929fcb9d8d0ef572a11a1c5afc8de3d46dc1065ac17215": {
+      "id": "bgUnfold",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgUnfold-73c9585ebf262da1.png",
+          "sha256": "73c9585ebf262da1f4c5727fc20b23986780f2dfaf09878cbf315a2275380277",
+          "bytes": 2316342,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgUnfold · exec-69a82811-16a5-4cd0-888c-7663a386daf0.png · prompts/bgUnfold.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgUnfold.png"
+      },
+      "created": "2026-12-16T18:25:22.004Z"
+    },
+    "188c5350599600f0ebee5f6ed27f361e74948517aa681fbb14da16d8f215d5e8": {
+      "id": "a05",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "a05-f402c3329b43ad64.png",
+          "sha256": "f402c3329b43ad64d480fa31258b66e9913f6a6c5643b55b633706a6d2d74c4a",
+          "bytes": 2191609,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / a05 · exec-203070bd-174d-4d04-ba71-70edf1252bae.png · prompts/a05.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "a05.png"
+      },
+      "created": "2026-12-16T18:25:22.011Z"
+    },
+    "1f4e8a12f769559165c261bea79ce5a43705e81d2c4258fffc14e9caa541b8cd": {
+      "id": "c06b",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "c06b-cf7d686cfbc86f5a.png",
+          "sha256": "cf7d686cfbc86f5ace41d7b56ff80e397d74a4e205902410e140b97ef8f4bda1",
+          "bytes": 2330044,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / c06b · exec-436109bb-a18c-4998-a578-3bae05eda808.png · prompts/c06b.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "c06b.png"
+      },
+      "created": "2026-12-16T18:25:22.019Z"
+    },
+    "4f0fb00608111d85461043e69fe9ac2618d36eb80098e832b96f3f7fe3746521": {
+      "id": "bgBough",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgBough-a24162002dba2e88.png",
+          "sha256": "a24162002dba2e88b8480117a19c6509d6fed975df5051c3ddcd9120279b390d",
+          "bytes": 2573330,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgBough · exec-8e13ff90-8d46-413c-9d54-fd9f59d38d85.png · prompts/bgBough.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgBough.png"
+      },
+      "created": "2026-12-16T18:25:22.028Z"
+    },
+    "5630c6a3b337761c29196caa46e5d45889124d620a217644a10bcc231f5b1178": {
+      "id": "keeper",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "keeper-c33514ced1f7af39.png",
+          "sha256": "c33514ced1f7af39beeec0d52e0f2374dcffc6f07f09030d6989d40d711a1c27",
+          "bytes": 2982764,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / keeper · exec-fb644595-e95c-479a-af4b-3e38447c8a90.png · prompts/keeper.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "keeper.png"
+      },
+      "created": "2026-12-17T03:00:58.312Z"
+    },
+    "f7663f9c32e1a4331b70649671ac5e5517c40c3799ecb805a7664bef8e724235": {
+      "id": "bgCrown",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgCrown-eabddb2aaab90207.png",
+          "sha256": "eabddb2aaab902077b43c09436acaa93ef431883fcdec87b6361112a00ca2d2a",
+          "bytes": 3264004,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgCrown · exec-3c08e132-e7dd-4e32-8218-c6084a061092.png · prompts/bgCrown.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgCrown.png"
+      },
+      "created": "2026-12-16T18:25:22.047Z"
+    },
+    "8d5d7f6b7dd90b21121beb8f80293fd53b78a78dfdb667c78d30cefe6a41aceb": {
+      "id": "bgBeyond",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgBeyond-648f3ba0b0e74684.png",
+          "sha256": "648f3ba0b0e74684e7178094034a7d399c320776eef91431fbf5ef54751fa598",
+          "bytes": 2298832,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgBeyond · exec-427c972c-b9b3-403f-be46-36b2dae1dc98.png · prompts/bgBeyond.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgBeyond.png"
+      },
+      "created": "2026-12-16T18:25:22.056Z"
+    },
+    "72fba844ee2c73941e9bd7675989c7ca519d2e82f623c9382d65d6f3efaab4e2": {
+      "id": "rivalsB",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "rivalsB-697990b6405f9534.png",
+          "sha256": "697990b6405f953483e0ac5d2823c51118bb2a3093a7e7f2910061e387b3b37d",
+          "bytes": 3059222,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / rivalsB · exec-2a5d640d-216e-422d-adf7-e2ee9517f85e.png · prompts/rivalsB.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "rivalsB.png"
+      },
+      "created": "2026-12-16T18:25:22.066Z"
+    },
+    "f96193aa66ef0c2f086761db45a6ac2f8e5e07104673b1b44d81078dcdcce8e5": {
+      "id": "together",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "together-14a923d0c1fcea61.png",
+          "sha256": "14a923d0c1fcea61f0322960f8968d9bf347cf80909d22bd3cda1929e6e2469f",
+          "bytes": 3015758,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / together · exec-b5358091-bd88-4fb2-a015-20fa6a2ce92a.png · prompts/together.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "together.png"
+      },
+      "created": "2026-12-17T03:00:58.321Z"
+    },
+    "79535a8189e12629a6042a3ee63bc9bc17d6f713f109d8156ed6105644cf19bc": {
+      "id": "bgInfinity",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "bgInfinity-20e4930ca523c8e9.png",
+          "sha256": "20e4930ca523c8e9ebfed10d0ac3bb01a2a71ead9dd4d10b63ee5dd8aa369f0b",
+          "bytes": 2629941,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / bgInfinity · exec-0499f0c3-c960-4bbf-83ec-7a9517fefafe.png · prompts/bgInfinity.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "bgInfinity.png"
+      },
+      "created": "2026-12-16T18:25:22.074Z"
+    },
+    "0edbf3bc6171f9612c789995691e43b15996d65712e23c8cb668dc9d386ec1cf": {
+      "id": "afterword",
+      "op": "import",
+      "parents": [],
+      "files": [
+        {
+          "name": "afterword-4a6f4f7e48b4fdda.png",
+          "sha256": "4a6f4f7e48b4fdda61817d2eca1e28c9bd6df24e0ee4c3b06cc098a7119f0443",
+          "bytes": 2533021,
+          "width": 1672,
+          "height": 941,
+          "alpha": false
+        }
+      ],
+      "origin": {
+        "method": "OpenAI ImageGen · built-in image_gen",
+        "source": "The Arena / afterword · exec-1decab96-8d76-40ed-8803-847e0d18466b.png · prompts/afterword.json",
+        "rights": "受托为本片制作的插画或场景，限本项目使用。原设由委托人提供，未另行审查他方权利。",
+        "original": "afterword.png"
+      },
+      "created": "2026-12-16T18:25:22.083Z"
+    }
+  }
+}

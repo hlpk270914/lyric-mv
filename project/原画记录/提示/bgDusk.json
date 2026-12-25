@@ -1,0 +1,10 @@
+{
+  "name": "bgDusk",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/c04.png",
+    "studio/art/bgIce.png"
+  ],
+  "prompt": "16:9 landscape widescreen edge-to-edge, an exquisite hand-painted background plate for an original high-budget Japanese theatrical anime. Watercolor and opaque gouache on finely grained illustration board, nuanced colored line, sharp, irregular edges where lit, gorgeous translucent atmospheric perspective, quiet darks, strong luminous midtones, selective fine specks. A convincing sense of extreme scale. No hard 3D modeling or render, no plastic, no image borders, no signature, no text or logo, NO people or creatures anywhere. Create a NEW EMPTY environment for the next scene in this film. Magic-hour indigo air & sea of storm clouds, matching the darkness, breathless depth and vertiginous ruins of the FIRST image: a view from high above the collapsed section of an impossibly large alabaster aqueduct winding through a void, indigo fading to glowing violet and pink at dawn. Leftmost and rightmost edges: decorative ancient ivory-with-gold slender pointed arches on incredibly tall piers, thin waterfalls falling past them and dissolving to mist. Broken and missing sections. Distant crystalline icy mountains like the second reference at far right faint on horizon. Seen slightly from above, diagonal receding arc, narrow line of dim silver light grazing the edges. Centre 65% is left as interesting but quiet violet and blue cloud and abyss, softer lower contrast than the bright detail at edges, so luminous characters can be added by the animator in front later. Distant pink thread of lightning buried in the clouds at top left. No person or character, no figures or hair, no large central objects, no glowing shapes.",
+  "transparent": false
+}

@@ -1,0 +1,10 @@
+{
+  "name": "bgGate",
+  "method": "built-in image_gen",
+  "references": [
+    "studio/art/eyes.png",
+    "studio/art/bgVault.png"
+  ],
+  "prompt": "16:9 landscape widescreen edge-to-edge, an exquisite hand-painted background plate for an original high-budget Japanese theatrical anime. Watercolor and opaque gouache on finely grained illustration board, nuanced colored line, sharp, irregular edges where lit, gorgeous translucent atmospheric perspective, quiet darks, strong luminous midtones, selective fine specks. A convincing sense of extreme scale. No hard 3D modeling or render, no plastic, no image borders, no signature, no text or logo, NO people or creatures anywhere. Same world and architectural design as references. A breathtaking CLOSE view of the ONE floating openwork armillary star gate in the first reference, from up between the fragile gold orbits and the twilight sky far above the lake. The camera is perpendicular to this main ring. Sensation of a dark sky full of constellations and tall glowing cloud mountains in deep violet, cobalt and periwinkle, a single distant streak of pale coral on the low horizon only. A giant impossibly fine gold leaf armillary ring is suspended in the air, fills the frame with richly embellished eroded ancient handmade gold astrolabe detail, fine etching of tangled botanical vines and constellation points, delicate antique gems. In the EXACT CENTER of the canvas (50% 50%), its heart is cut out in the shape of one large elegant HOLLOW FOUR-POINT STAR, with long concave swooping sides curving inward, thin luminous champagne gold rim, each of its FOUR points reaches to a radius one quarter picture height, top, bottom, right, left. The large star is deep navy blue empty space inside, with a few tiny stars and one white pinprick in its center, NO other object inside. The orbits are fine, weighted and complex, with faraway airy structures at edges, layered depth. Slightly asymmetrical golden light grazing from upper right. Keep the interior dark, slight indigo haze with golden atmospheric dust. No foreground ground, no text, no borders, no scale figures.",
+  "transparent": false
+}
